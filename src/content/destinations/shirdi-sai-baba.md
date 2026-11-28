@@ -13,6 +13,16 @@ nearestRail: "Sainagar Shirdi"
 stayCity: Shirdi
 featured: false
 order: 7
+shop:
+  - name: "Slip-on shoes"
+    query: "slip on walking shoes"
+    why: "Easy off and on for the Samadhi Mandir."
+  - name: "Power bank"
+    query: "20000mAh power bank fast charging"
+    why: "Queues on Thursdays can run for hours."
+  - name: "Travel neck pillow"
+    query: "travel neck pillow memory foam"
+    why: "Overnight trains and buses from Mumbai or Pune."
 ---
 
 ## Why go

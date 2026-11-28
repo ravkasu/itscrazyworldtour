@@ -18,6 +18,7 @@ const destinations = defineCollection({
     stayCity: z.string(),
     featured: z.boolean().default(false),
     order: z.number().default(99),
+    shop: z.array(z.object({ name: z.string(), query: z.string(), why: z.string() })).default([]),
   }),
 });
 

@@ -13,6 +13,16 @@ nearestRail: "Varanasi Junction or Banaras"
 stayCity: Varanasi
 featured: true
 order: 6
+shop:
+  - name: "Cotton kurta or dupatta"
+    query: "cotton kurta"
+    why: "Modest, cool clothing for temple darshan."
+  - name: "Anti-theft neck pouch"
+    query: "travel neck pouch anti theft"
+    why: "Crowded ghats and lanes; keep valuables close."
+  - name: "Mosquito repellent"
+    query: "mosquito repellent lotion"
+    why: "Evenings by the Ganga get buzzy."
 ---
 
 ## Why go
