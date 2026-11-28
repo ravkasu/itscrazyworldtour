@@ -26,6 +26,9 @@ shop:
   - name: "Rain poncho"
     query: "rain poncho with backpack cover"
     why: "Mountain weather turns fast."
+  - name: "Anti-theft neck pouch"
+    link: "neck-pouch"
+    why: "Keeps ID and cash dry and safe on the trek and at registration checks."
 ---
 
 ## Why go

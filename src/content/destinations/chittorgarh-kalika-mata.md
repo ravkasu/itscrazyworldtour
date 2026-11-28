@@ -23,6 +23,9 @@ shop:
   - name: "Rajasthan travel guidebook"
     query: "Rajasthan travel guide book"
     why: "Plan Udaipur and Chittorgarh together."
+  - name: "Anti-theft neck pouch"
+    link: "neck-pouch"
+    why: "Fort crowds at festival time; keep phone and cash hidden."
 ---
 
 ## Why go

@@ -18,7 +18,7 @@ shop:
     query: "cotton kurta"
     why: "Modest, cool clothing for temple darshan."
   - name: "Anti-theft neck pouch"
-    query: "travel neck pouch anti theft"
+    link: "neck-pouch"
     why: "Crowded ghats and lanes; keep valuables close."
   - name: "Mosquito repellent"
     query: "mosquito repellent lotion"

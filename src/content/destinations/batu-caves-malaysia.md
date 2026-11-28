@@ -23,6 +23,9 @@ shop:
   - name: "Foldable daypack"
     query: "foldable lightweight daypack"
     why: "Hands free for 272 steps (and the monkeys)."
+  - name: "Anti-theft neck pouch"
+    link: "neck-pouch"
+    why: "Passport and cards stay under your clothes, safe from crowds and cheeky monkeys."
 ---
 
 ## Why go
