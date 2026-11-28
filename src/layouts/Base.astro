@@ -12,7 +12,8 @@ const nav = [
   ['/travel-resources/', 'Plan a trip'],
   ['/about/', 'About'],
 ];
-const canonical = new URL(path, Astro.site).href;
+const siteRoot = String(Astro.site).replace(/\/$/, '');
+const canonical = siteRoot + path;
 const socials = Object.entries(SITE.social).filter(([, u]) => u);
 ---
 <!doctype html>

@@ -23,8 +23,8 @@ const ld = {
   '@graph': [
     { '@type': 'TouristAttraction', name: d.place, description: d.summary, address: { '@type': 'PostalAddress', addressRegion: d.region, addressCountry: d.country } },
     { '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Destinations', item: new URL('/destinations/', Astro.site).href },
-      { '@type': 'ListItem', position: 2, name: d.title, item: new URL(`/destinations/${guide.id}/`, Astro.site).href },
+      { '@type': 'ListItem', position: 1, name: 'Destinations', item: String(Astro.site).replace(/\/$/, '') + '/destinations/' },
+      { '@type': 'ListItem', position: 2, name: d.title, item: String(Astro.site).replace(/\/$/, '') + `/destinations/${guide.id}/` },
     ] },
   ],
 };
