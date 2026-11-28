@@ -1,0 +1,12 @@
+---
+// Our own brand-style product illustration (no Amazon photos) with a price-tier badge.
+import { ICONS, TIER_LABEL, TIER_SIGN, artFor } from '../data/product-art';
+import { tone } from '../data/tones';
+interface Props { name: string; size?: 'sm' | 'lg'; }
+const { name, size = 'lg' } = Astro.props;
+const { icon, tier } = artFor(name);
+---
+<span class={`p-art p-art-${size}`} style={tone(name)} aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" set:html={ICONS[icon]} />
+  <span class="p-tier" title={TIER_LABEL[tier]}>{TIER_SIGN[tier]}</span>
+</span>

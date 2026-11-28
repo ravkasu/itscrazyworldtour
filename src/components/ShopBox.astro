@@ -1,11 +1,13 @@
 ---
-// "Pack for this trip": Amazon.in links carrying the Associates tag.
+// "Pack for this trip": Amazon.in links carrying the Associates tag, cheapest tier first.
 import Affiliate from './Affiliate.astro';
+import ProductArt from './ProductArt.astro';
 import { amazon, LINKS } from '../data/affiliates';
+import { artFor, byTier, TIER_LABEL } from '../data/product-art';
 interface Props { items: { name: string; query?: string; link?: string; why: string }[]; place: string; }
 const { items, place } = Astro.props;
 const always = { name: 'The drone behind these aerial shots', query: 'DJI Mini drone', why: 'Under 250 g, the easiest way to film views like this one.' };
-const list = [...items, always];
+const list = byTier([...items, always]);
 const hrefOf = (i: { query?: string; link?: string; name: string }) => {
   if (i.link) { const l = LINKS[i.link]; if (!l) throw new Error(`Unknown saved link "${i.link}"`); return l.url; }
   return amazon(i.query ?? i.name);
@@ -13,11 +15,11 @@ const hrefOf = (i: { query?: string; link?: string; name: string }) => {
 ---
 <div class="shop">
   <h3>Pack for {place}</h3>
-  <p class="shop-sub">Handy picks on Amazon.in</p>
+  <p class="shop-sub">Handy picks on Amazon.in, budget to premium</p>
   <ul>
     {list.map((i) => (
-      <li><Affiliate href={hrefOf(i)}><span class="shop-name">{i.name}</span><span class="shop-why">{i.why}</span><span class="shop-cta">View on Amazon →</span></Affiliate></li>
+      <li><Affiliate href={hrefOf(i)}><ProductArt name={i.name} size="sm" /><span class="shop-body"><span class="shop-name">{i.name}</span><span class="shop-why">{i.why}</span><span class="shop-cta">{TIER_LABEL[artFor(i.name).tier]} · Price on Amazon →</span></span></Affiliate></li>
     ))}
   </ul>
-  <p class="shop-note">As an Amazon Associate we earn from qualifying purchases.</p>
+  <p class="shop-note">₹ budget · ₹₹ mid-range · ₹₹₹ premium. Prices change daily, so we link to Amazon for the live price. As an Amazon Associate we earn from qualifying purchases.</p>
 </div>
