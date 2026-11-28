@@ -2,20 +2,27 @@
 import PageHero from '../components/PageHero.astro';
 import Base from '../layouts/Base.astro';
 import Affiliate from '../components/Affiliate.astro';
+import ProductArt from '../components/ProductArt.astro';
 import { GEAR } from '../data/affiliates';
+import { artFor, byTier, TIER_LABEL } from '../data/product-art';
+const items = byTier(GEAR);
 ---
 <Base overHero title="Our drone and travel gear" description="The drone, camera and travel kit used to film ItsCrazyWorldTour’s temple and pilgrimage videos.">
   <PageHero eyebrow="Gear" title="What we film with" lead="The kit behind every aerial shot, and the small things that make temple travel easier."><p class="disclosure">As an Amazon Associate we earn from qualifying purchases. Links on this page are affiliate links. <a href="/disclosure/">Details</a>.</p></PageHero>
   <section class="section">
     <div class="wrap">
+      <p class="gear-legend">Sorted budget to premium: <b>₹</b> budget · <b>₹₹</b> mid-range · <b>₹₹₹</b> premium. Tap any card to see today’s price on Amazon.in.</p>
       <div class="gear-list">
-        {GEAR.map((g) => (
-          <div class="gear-item">
-            <span class="tag">{g.tag}</span>
-            <h3>{g.name}</h3>
-            <p class="muted" style="margin:.2rem 0 .8rem">{g.why}</p>
-            <Affiliate href={g.url} class="btn btn-ghost">Check price →</Affiliate>
-          </div>
+        {items.map((g) => (
+          <Affiliate href={g.url} class="gear-item">
+            <ProductArt name={g.name} />
+            <span class="gear-body">
+              <span class="gear-meta"><span class="tag">{g.tag}</span><span class="gear-tier">{TIER_LABEL[artFor(g.name).tier]}</span></span>
+              <h3>{g.name}</h3>
+              <p class="muted">{g.why}</p>
+              <span class="btn btn-ghost">See price on Amazon →</span>
+            </span>
+          </Affiliate>
         ))}
       </div>
       <div class="prose">
