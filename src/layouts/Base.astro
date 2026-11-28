@@ -71,6 +71,21 @@ const socials = Object.entries(SITE.social).filter(([, u]) => u);
       </div>
     </footer>
     <script>
+      // Transparent header over the banner; background returns after scrolling past it.
+      const header = document.querySelector('.site-header.over-hero');
+      if (header) {
+        const hero = document.querySelector('main > .sky');
+        const setHeight = () => document.documentElement.style.setProperty('--hdr', header.offsetHeight + 'px');
+        const onScroll = () => {
+          const limit = hero ? hero.offsetTop + hero.offsetHeight - header.offsetHeight : 0;
+          header.classList.toggle('scrolled', window.scrollY > limit);
+        };
+        setHeight(); onScroll();
+        window.addEventListener('resize', () => { setHeight(); onScroll(); });
+        window.addEventListener('scroll', onScroll, { passive: true });
+      }
+    </script>
+    <script>
       // Click-to-play YouTube embeds (keeps pages fast; no YouTube code loads until a visitor clicks).
       document.querySelectorAll('[data-yt]').forEach((el) => {
         el.addEventListener('click', () => {
