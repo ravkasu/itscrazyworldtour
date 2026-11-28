@@ -16,6 +16,13 @@ for (const file of files) {
     let rel = posix.relative(dir === '.' ? '' : dir.split('\\').join('/'), target) || 'index.html';
     return `${attr}="${rel}${rest}"`;
   });
+  // srcset="/a.webp 1200w, /b.webp 2400w"
+  html = html.replace(/srcset="([^"]*)"/g, (_, list) => 'srcset="' + list.split(',').map((part) => {
+    const [url, ...rest] = part.trim().split(/\s+/);
+    if (!url.startsWith('/') || url.startsWith('//')) return part.trim();
+    const rel = posix.relative(dir === '.' ? '' : dir.split('\\').join('/'), url.slice(1));
+    return [rel, ...rest].join(' ');
+  }).join(', ') + '"');
   writeFileSync(file, html);
 }
 console.log(`relativized ${files.length} pages`);
