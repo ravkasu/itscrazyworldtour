@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import DestinationCard from '../components/DestinationCard.astro';
+import Signup from '../components/Signup.astro';
+import Skyline from '../components/Skyline.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../data/site';
+import { VIDEOS } from '../data/videos';
+import { tone } from '../data/tones';
+const guides = (await getCollection('destinations')).sort((a, b) => a.data.order - b.data.order);
+const featured = guides.filter((g) => g.data.featured).slice(0, 6);
+const top = VIDEOS[0];
+const places = ['Kedarnath', 'Kashi Vishwanath', 'Batu Caves', 'Statue of Unity', 'Dwarka', 'Chittorgarh', 'Shirdi', 'Arunachala', 'Somnath', 'Badrinath', 'Ujjain', 'Rishikesh'];
+---
+<Base overHero>
+  <section class="sky">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><b>NEW</b> 7 drone travel guides are live</span>
+        <h1>India’s sacred places, <span class="grad-text">seen from the sky.</span></h1>
+        <p class="lead">Watch the 4K aerial video, then plan the trip: when to go, how to get there, where to stay and what to know before darshan.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/destinations/">Explore destinations →</a>
+          <a class="btn btn-glass" href={SITE.youtubeSubscribe} rel="noopener">▶ Subscribe on YouTube</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>8.5K+</strong><span>subscribers</span></div>
+          <div class="stat"><strong>127</strong><span>drone videos</span></div>
+          <div class="stat"><strong>250K+</strong><span>views on one Short</span></div>
+        </div>
+      </div>
+      <div class="phone">
+        <a class="phone-screen" href={`/destinations/${top.guide}/`} style={tone('phone')}>
+          <img src={`https://i.ytimg.com/vi/${top.id}/oar2.jpg`} alt="" onerror="this.remove()" />
+          <Skyline class="skyline-sm" />
+          <span class="play-big" aria-hidden="true">▶</span>
+          <span class="eyebrow" style="color:#ffd2b0">Most watched</span>
+          <span class="views">{top.views} views</span>
+          <span style="font-weight:600">{top.title}</span>
+        </a>
+      </div>
+    </div>
+    <Skyline />
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">{[...places, ...places].map((p) => <span>{p}</span>)}</div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="eyebrow">Destination guides</span><h2 style="margin-top:.3rem">Most-watched destinations</h2></div>
+        <a href="/destinations/">All guides →</a>
+      </div>
+      <div class="grid">
+        {featured.map((g) => <DestinationCard slug={g.id} title={g.data.title} place={g.data.place} summary={g.data.summary} videoId={g.data.videoId} views={g.data.views} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="tiles">
+        <a class="tile" href="/travel-resources/" style={tone('plan-a')}><span class="eyebrow">Plan</span><h3>Book your pilgrimage</h3><p>The hotel, train, tour and insurance sites we use for temple trips.</p></a>
+        <a class="tile" href="/gear/" style={tone('gear-x')}><span class="eyebrow">Gear</span><h3>What we film with</h3><p>The drone, cameras and travel kit behind every video.</p></a>
+        <a class="tile" href="/videos/" style={tone('watch3')}><span class="eyebrow">Watch</span><h3>All videos</h3><p>Every Short, each linked to its travel guide.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><Signup /></div>
+</Base>

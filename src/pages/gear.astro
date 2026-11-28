@@ -1,0 +1,31 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Base from '../layouts/Base.astro';
+import Affiliate from '../components/Affiliate.astro';
+import { GEAR } from '../data/affiliates';
+---
+<Base overHero title="Our drone and travel gear" description="The drone, camera and travel kit used to film Crazy World Tour’s temple and pilgrimage videos.">
+  <PageHero eyebrow="Gear" title="What we film with" lead="The kit behind every aerial shot, and the small things that make temple travel easier."><p class="disclosure">As an Amazon Associate we earn from qualifying purchases. Links on this page are affiliate links. <a href="/disclosure/">Details</a>.</p></PageHero>
+  <section class="section">
+    <div class="wrap">
+      <div class="gear-list">
+        {GEAR.map((g) => (
+          <div class="gear-item">
+            <span class="tag">{g.tag}</span>
+            <h3>{g.name}</h3>
+            <p class="muted" style="margin:.2rem 0 .8rem">{g.why}</p>
+            <Affiliate href={g.url} class="btn btn-ghost">Check price →</Affiliate>
+          </div>
+        ))}
+      </div>
+      <div class="prose">
+        <h2>Flying a drone in India: the short version</h2>
+        <ul>
+          <li>Register your drone and check airspace on the government’s <strong>Digital Sky</strong> platform before you fly.</li>
+          <li>Many temples, forts and anything near airports or military areas are no-fly zones. Always ask temple management and local police.</li>
+          <li>Never fly over crowds during festivals or aartis.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>

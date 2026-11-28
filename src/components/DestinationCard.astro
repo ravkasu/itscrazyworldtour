@@ -1,0 +1,17 @@
+---
+import { tone } from '../data/tones';
+interface Props { slug: string; title: string; place: string; summary: string; videoId: string; views?: string; }
+const { slug, title, place, summary, videoId, views } = Astro.props;
+---
+<a class="card" href={`/destinations/${slug}/`}>
+  <div class="thumb" style={tone(slug)}>
+    <span class="thumb-place">{place}</span>
+    <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()" />
+    {views && <span class="badge">{views} views</span>}
+  </div>
+  <div class="card-body">
+    <div class="eyebrow">{place}</div>
+    <h3>{title}</h3>
+    <p>{summary}</p>
+  </div>
+</a>

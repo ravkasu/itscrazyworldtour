@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base title="Affiliate disclosure" description="How Crazy World Tour uses affiliate links.">
+  <div class="wrap prose" style="padding:2.5rem 16px 1rem">
+    <h1>Affiliate disclosure</h1>
+    <p>{SITE.name} is reader-supported. Some links on this website, in our YouTube video descriptions and on our social media are <strong>affiliate links</strong>. If you click one and then book or buy something, we may earn a small commission. It costs you nothing extra.</p>
+    <h2>Programs we take part in</h2>
+    <ul>
+      <!-- TODO: keep only the programs you have actually joined -->
+      <li><strong>Amazon Associates:</strong> As an Amazon Associate we earn from qualifying purchases.</li>
+      <li>Hotel booking partners such as Booking.com and Agoda</li>
+      <li>Tour and activity partners such as GetYourGuide</li>
+      <li>Travel booking partners such as MakeMyTrip</li>
+    </ul>
+    <h2>Our promise</h2>
+    <ul>
+      <li>We only recommend hotels, tours and products we would use ourselves.</li>
+      <li>Commissions never change our opinion or the order we list things in.</li>
+      <li>Sponsored videos or posts are always clearly labelled as paid partnerships.</li>
+    </ul>
+    <p>This disclosure follows the advertising guidelines of the ASCI (India) and the FTC (United States).</p>
+    <p class="muted">Last updated: 28 November 2026</p>
+  </div>
+</Base>
