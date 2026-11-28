@@ -57,7 +57,14 @@ h3 { font-size: 1.2rem; margin: 1.4rem 0 .4rem; font-weight: 600; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 80%, transparent); backdrop-filter: blur(14px) saturate(1.4); border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent); }
 .site-header .wrap { display: flex; align-items: center; gap: 1rem; min-height: 64px; flex-wrap: wrap; }
-.site-header.over-hero { background: color-mix(in srgb, var(--night) 70%, transparent); border-bottom-color: rgba(255,255,255,.08); }
+.site-header.over-hero { position: fixed; left: 0; right: 0; top: 0; background: transparent; border-bottom-color: transparent; backdrop-filter: none; transition: background .3s ease, border-color .3s ease, backdrop-filter .3s ease; }
+/* Once the visitor scrolls past the banner, the bar gets its background back */
+.site-header.over-hero.scrolled { background: color-mix(in srgb, var(--night) 82%, transparent); border-bottom-color: rgba(255,255,255,.08); backdrop-filter: blur(14px) saturate(1.4); }
+/* Leave room for the fixed header; the banner's gradient paints under this transparent border */
+main > .sky:first-child { padding-top: calc(var(--hdr, 64px) + var(--sky-pt, 4.5rem)); }
+.page-hero { --sky-pt: 3.2rem; }
+.guide-hero { --sky-pt: 3rem; }
+.hub-page { --sky-pt: 0rem; }
 .site-header.over-hero .brand, .site-header.over-hero .nav a { color: var(--night-ink); }
 .site-header.over-hero .nav a { opacity: .78; }
 .site-header.over-hero .nav a:hover { opacity: 1; background: rgba(255,255,255,.12); }
