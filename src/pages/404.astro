@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+// GitHub Pages serves this file for any missing path, so pin links to the site root.
+const siteRoot = String(Astro.site).replace(/\/$/, '');
 ---
-<Base title="Page not found">
-  <div class="wrap prose" style="padding:3rem 16px">
+<Base title="Page not found" noindex>
+  <base slot="head" href={siteRoot + '/'} />
+  <div class="wrap prose" style="padding-block:3rem">
     <h1>This path leads nowhere</h1>
     <p>Try the <a href="/destinations/">destination guides</a> or head back <a href="/">home</a>.</p>
   </div>

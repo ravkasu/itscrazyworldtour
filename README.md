@@ -22,11 +22,13 @@ npm run dev        # http://localhost:4321
 
 To add a guide, copy any file in `src/content/destinations/`, change the details at the top (title, videoId, best time, airport...) and write the guide below. It appears on the home page if `featured: true`.
 
-## Go live for free
+## Go live (GitHub Pages)
 
-1. Push this folder to a GitHub repository.
-2. In Netlify or Cloudflare Pages, choose "Import from GitHub", pick the repo. Build command `npm run build`, output folder `dist`.
-3. Buy your domain and connect it in the host's domain settings. Update `site` in `astro.config.mjs`.
+The site deploys automatically from `.github/workflows/deploy.yml` on every push to `master`.
+
+- Live address: **https://ravkasu.github.io/itscrazyworldtour/**
+- One-time setup: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+- Custom domain later: add it under Settings → Pages, then change `SITE_URL` in the workflow.
 
 `npm run build:preview` makes a version with relative links that opens without a server (used for the shareable preview).
 
