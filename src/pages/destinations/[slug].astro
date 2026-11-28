@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+import ShortEmbed from '../../components/ShortEmbed.astro';
+import Affiliate from '../../components/Affiliate.astro';
+import Signup from '../../components/Signup.astro';
+import { getCollection, render } from 'astro:content';
+import { PARTNERS } from '../../data/affiliates';
+import { SITE } from '../../data/site';
+import Skyline from '../../components/Skyline.astro';
+import { tone } from '../../data/tones';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('destinations');
+  return guides.map((g) => ({ params: { slug: g.id }, props: { guide: g } }));
+}
+const { guide } = Astro.props;
+const d = guide.data;
+const { Content } = await render(guide);
+const stay = PARTNERS.booking.search ? PARTNERS.booking.search(d.stayCity) : PARTNERS.booking.url;
+const tours = PARTNERS.getyourguide.search ? PARTNERS.getyourguide.search(d.stayCity) : PARTNERS.getyourguide.url;
+const ld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'TouristAttraction', name: d.place, description: d.summary, address: { '@type': 'PostalAddress', addressRegion: d.region, addressCountry: d.country } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Destinations', item: new URL('/destinations/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: d.title, item: new URL(`/destinations/${guide.id}/`, Astro.site).href },
+    ] },
+  ],
+};
+---
+<Base overHero title={d.title} description={d.summary}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="sky guide-hero">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="crumbs" style="margin:0"><a href="/destinations/">Destinations</a> › {d.region}</p>
+      <span class="eyebrow" style="margin-top:1rem">{d.place}</span>
+      <h1 style="font-size:clamp(2rem,5vw,3.6rem);max-width:900px">{d.title}</h1>
+      <p class="lead">{d.summary}</p>
+    </div>
+    <Skyline />
+  </section>
+  <div class="wrap">
+    <div class="guide">
+      <article class="prose">
+        <p class="disclosure">This guide contains affiliate links. If you book through them we may earn a small commission at no extra cost to you. <a href="/disclosure/">Details</a>.</p>
+        <div style={tone(guide.id)}>
+        <ShortEmbed id={d.videoId} title={d.videoTitle} /></div>
+        <p class="muted" style="font-size:.9rem">▶ {d.videoTitle}{d.views ? ` · ${d.views} views` : ''} · <a href={SITE.youtubeSubscribe} rel="noopener">Subscribe for more</a></p>
+        <Content />
+        <p class="note">Timings, fees and rules change. Check the temple’s or tourism board’s official site before you travel.</p>
+        <Signup />
+      </article>
+      <aside class="sticky">
+        <div class="facts">
+          <dl>
+            <div><dt>Location</dt><dd>{d.place}, {d.region}, {d.country}</dd></div>
+            <div><dt>Best time to visit</dt><dd>{d.bestTime}</dd></div>
+            <div><dt>Nearest airport</dt><dd>{d.nearestAirport}</dd></div>
+            {d.nearestRail && <div><dt>Nearest railway station</dt><dd>{d.nearestRail}</dd></div>}
+            <div><dt>Base for your stay</dt><dd>{d.stayCity}</dd></div>
+          </dl>
+        </div>
+        <div class="book">
+          <h3>Book this trip</h3>
+          <ul>
+            <li><Affiliate href={stay}>Hotels in {d.stayCity} <span>Booking.com</span></Affiliate></li>
+            <li><Affiliate href={tours}>Tours &amp; tickets <span>GetYourGuide</span></Affiliate></li>
+            <li><Affiliate href={PARTNERS.makemytrip.url}>Trains &amp; flights <span>MakeMyTrip</span></Affiliate></li>
+            <li><Affiliate href={PARTNERS.insurance.url}>Travel insurance <span>Compare</span></Affiliate></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</Base>

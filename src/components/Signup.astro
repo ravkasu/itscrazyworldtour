@@ -1,0 +1,14 @@
+---
+// Email signup. Replace `action` with your email provider's form URL
+// (Kit, Mailchimp, Beehiiv, Brevo...). Until then it does nothing.
+---
+<section class="signup" id="signup">
+  <div class="eyebrow">Free download</div>
+  <h2 style="margin:.3rem 0">The 12 Jyotirlingas trip planner</h2>
+  <p class="muted" style="margin:0">Map, best months, nearest airports and stations for all 12 Jyotirlingas, plus new drone videos by email. No spam.</p>
+  <form action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Connect your email tool first';">
+    <label class="sr" for="email" style="position:absolute;left:-9999px">Email</label>
+    <input id="email" type="email" name="email" placeholder="you@example.com" required />
+    <button class="btn btn-primary" type="submit">Send me the planner</button>
+  </form>
+</section>

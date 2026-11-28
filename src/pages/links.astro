@@ -1,0 +1,30 @@
+---
+// Link-in-bio hub. Put /links/ in your YouTube, Instagram and other bios.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+import { VIDEOS } from '../data/videos';
+const latest = VIDEOS[0];
+const socials = Object.entries(SITE.social).filter(([, u]) => u);
+---
+<Base overHero title="Links" description="All Crazy World Tour links in one place.">
+  <section class="sky hub-page" style="padding-block:0">
+  <div class="orb" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hub">
+      <div class="avatar" aria-hidden="true">✦</div>
+      <h1>{SITE.name}</h1>
+      <p>{SITE.tagline}</p>
+      <ul>
+        <li><a class="big primary" href={SITE.youtubeSubscribe} rel="noopener">▶ Subscribe on YouTube</a></li>
+        <li><a class="big" href="/destinations/">🛕 Temple &amp; pilgrimage guides</a></li>
+        {latest.guide && <li><a class="big" href={`/destinations/${latest.guide}/`}>🔥 Most watched: {latest.title}</a></li>}
+        <li><a class="big" href="/travel-resources/">🧳 Book your pilgrimage</a></li>
+        <li><a class="big" href="/gear/">🎥 Our drone &amp; camera gear</a></li>
+        <li><a class="big" href="/#signup">📩 Free 12 Jyotirlingas planner</a></li>
+        {socials.map(([name, url]) => <li><a class="big" href={url} rel="noopener">{name[0].toUpperCase() + name.slice(1)}</a></li>)}
+      </ul>
+      <p class="small" style="font-size:.85rem">Some links are affiliate links. <a href="/disclosure/">Disclosure</a></p>
+    </div>
+  </div>
+</section>
+</Base>

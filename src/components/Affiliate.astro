@@ -1,0 +1,6 @@
+---
+// Renders an affiliate link with the correct rel attributes.
+interface Props { href: string; class?: string; }
+const { href, class: cls } = Astro.props;
+---
+<a href={href} class={cls} rel="sponsored nofollow noopener" target="_blank"><slot /></a>

@@ -1,0 +1,204 @@
+---
+// Owner-only earnings dashboard.
+// PREVIEW: the sign-in below is a front-end mock and the numbers are SAMPLE DATA.
+// For real use: protect /dashboard/ with Cloudflare Access (free) or Netlify password protection,
+// and feed it from GA4 (visitors, affiliate clicks), YouTube Analytics (reach) and each
+// affiliate network's reports (commission). See README.
+import Base from '../layouts/Base.astro';
+---
+<Base title="Earnings dashboard" noindex>
+  <style is:global>
+    .dash { padding-block: 2rem 3rem; }
+    .login { max-width: 420px; margin: 3rem auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow); }
+    .login h1 { font-size: 2rem; }
+    .login label { display: block; font-weight: 600; font-size: .9rem; margin: 1rem 0 .35rem; }
+    .login input { width: 100%; padding: .8rem 1rem; border-radius: 12px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font: inherit; }
+    .login button { width: 100%; justify-content: center; margin-top: 1.4rem; border: 0; cursor: pointer; font: inherit; }
+    .sample { display: inline-flex; gap: .4rem; align-items: center; background: var(--accent-soft); color: var(--link); font-weight: 700; font-size: .78rem; padding: .3rem .7rem; border-radius: 999px; }
+    .dash-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+    .dash-head h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: .3rem 0 0; }
+    .range { display: flex; gap: .3rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: .25rem; }
+    .range button { border: 0; background: none; color: var(--muted); font: inherit; font-weight: 700; font-size: .85rem; padding: .4rem .85rem; border-radius: 999px; cursor: pointer; }
+    .range button[aria-pressed="true"] { background: var(--grad); color: #fff; }
+    .kpis { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.1rem; min-width: 0; }
+    .kpi.hero { color: #fff; border: 0; background: linear-gradient(150deg, #ff7a18, #e6007a 60%, #8e54e9); }
+    .kpi .label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; opacity: .75; }
+    .kpi .value { font-family: var(--font-display); font-size: 1.9rem; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; margin-top: .2rem; }
+    .kpi .delta { font-size: .82rem; font-weight: 700; }
+    .up { color: #0f9d58; } .kpi.hero .up { color: #d9ffe8; }
+    .down { color: #d93025; }
+    .panels { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
+    @media (min-width: 900px) { .panels { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 1.2rem; min-width: 0; }
+    .panel h2 { font-size: 1.15rem; margin: 0 0 .2rem; }
+    .panel .sub { color: var(--muted); font-size: .85rem; margin: 0 0 .8rem; }
+    .chart { width: 100%; height: auto; display: block; }
+    .chart text { fill: var(--muted); font-size: 11px; font-family: var(--font-body); }
+    .legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .82rem; color: var(--muted); margin-top: .5rem; }
+    .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .35rem; vertical-align: middle; }
+    .bars { display: grid; gap: .7rem; }
+    .bar-row { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: .6rem; align-items: center; font-size: .9rem; }
+    .bar-track { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: var(--grad); }
+    .bar-row b { font-variant-numeric: tabular-nums; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: right; padding: .6rem .5rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th:first-child, td:first-child { text-align: left; white-space: normal; }
+    th { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    .status { font-size: .75rem; font-weight: 700; padding: .15rem .55rem; border-radius: 999px; }
+    .status.paid { background: #e6f6ec; color: #0b7a3e; } .status.pending { background: #fff4d6; color: #8a5a00; }
+    .src-note { color: var(--muted); font-size: .85rem; margin-top: 1.5rem; }
+    .signout { background: none; border: 1px solid var(--border); color: var(--text); border-radius: 999px; padding: .45rem .9rem; font: inherit; font-weight: 600; cursor: pointer; }
+  </style>
+
+  <div class="wrap dash">
+    <section id="login" class="login">
+      <span class="sample">● Preview sign-in</span>
+      <h1>Owner dashboard</h1>
+      <p class="muted" style="margin:0">Reach, clicks and affiliate commission in one place. Only you can see this page.</p>
+      <form id="login-form">
+        <label for="dash-email">Email</label>
+        <input id="dash-email" type="email" value="owner@example.com" autocomplete="off" />
+        <label for="dash-pass">Password</label>
+        <input id="dash-pass" type="password" value="preview" autocomplete="off" />
+        <button class="btn btn-primary" type="submit">Sign in</button>
+      </form>
+      <p class="muted" style="font-size:.82rem;margin-top:1rem">Preview only: this sign-in is not real and nothing is sent anywhere. On the live site this page is protected by your hosting provider’s login (e.g. Cloudflare Access), not by this form.</p>
+    </section>
+
+    <section id="dash" hidden>
+      <div class="dash-head">
+        <div>
+          <span class="sample">● Sample data, not real earnings</span>
+          <h1>Earnings dashboard</h1>
+        </div>
+        <div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap">
+          <div class="range" role="group" aria-label="Date range">
+            <button type="button" data-days="7" aria-pressed="false">7 days</button>
+            <button type="button" data-days="30" aria-pressed="true">30 days</button>
+            <button type="button" data-days="90" aria-pressed="false">90 days</button>
+          </div>
+          <button class="signout" id="signout" type="button">Sign out</button>
+        </div>
+      </div>
+
+      <div class="kpis" id="kpis"></div>
+
+      <div class="panels">
+        <div class="panel">
+          <h2>Commission and affiliate clicks</h2>
+          <p class="sub">Daily, in ₹. Bars are clicks, the line is commission.</p>
+          <svg class="chart" id="trend" viewBox="0 0 640 240" role="img" aria-label="Daily commission and clicks"></svg>
+          <div class="legend"><span><i style="background:#ff5e1a"></i>Commission (₹)</span><span><i style="background:#8e54e9;opacity:.45"></i>Affiliate clicks</span></div>
+        </div>
+        <div class="panel">
+          <h2>Commission by partner</h2>
+          <p class="sub">Share of earnings this period</p>
+          <div class="bars" id="partners"></div>
+        </div>
+      </div>
+
+      <div class="panels">
+        <div class="panel">
+          <h2>Top earning pages</h2>
+          <p class="sub">Where visitors click affiliate links</p>
+          <div class="table-wrap"><table id="pages"></table></div>
+        </div>
+        <div class="panel">
+          <h2>Where visitors come from</h2>
+          <p class="sub">Site sessions by source</p>
+          <div class="bars" id="sources"></div>
+        </div>
+      </div>
+
+      <div class="panels" style="grid-template-columns:minmax(0,1fr)">
+        <div class="panel">
+          <h2>Payouts</h2>
+          <p class="sub">Approved commission per program</p>
+          <div class="table-wrap"><table id="payouts"></table></div>
+        </div>
+      </div>
+
+      <p class="src-note">When live, these numbers come from YouTube Analytics (reach), Google Analytics 4 (visitors and affiliate clicks) and each affiliate network’s reports (commission). Commission is usually confirmed 30 to 60 days after a booking.</p>
+    </section>
+  </div>
+
+  <script is:inline>
+  (() => {
+    const $ = (s) => document.querySelector(s);
+    const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+    const num = (n) => n >= 1e5 ? (n / 1e5).toFixed(1) + ' L' : Math.round(n).toLocaleString('en-IN');
+    // Seeded random so sample numbers stay the same on every load.
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const DAYS = 90;
+    const days = Array.from({ length: DAYS }, (_, i) => {
+      const growth = 0.6 + i / DAYS;            // gentle upward trend
+      const spike = (i % 17 === 5) ? 1.8 : 1;    // a viral Short now and then
+      const views = Math.round((9000 + rnd() * 5000) * growth * spike);
+      const visitors = Math.round(views * (0.018 + rnd() * 0.006));
+      const clicks = Math.round(visitors * (0.11 + rnd() * 0.05));
+      const conv = Math.round(clicks * (0.035 + rnd() * 0.02));
+      const commission = conv * (260 + rnd() * 220);
+      return { views, visitors, clicks, conv, commission };
+    });
+    const partners = [['Booking.com', .41], ['Amazon.in', .22], ['GetYourGuide', .17], ['MakeMyTrip', .13], ['Insurance', .07]];
+    const sources = [['YouTube', .58], ['Google search', .21], ['Instagram', .11], ['Direct', .07], ['Other', .03]];
+    const pages = [['Char Dham Yatra guide', .27, 1.2], ['Statue of Unity guide', .19, 1.05], ['Kashi Vishwanath guide', .15, .9], ['Dwarka & Nageshwar guide', .13, .95], ['Gear page', .11, 1.5], ['Batu Caves guide', .08, .8], ['Shirdi guide', .07, .7]];
+
+    function sum(arr, k) { return arr.reduce((a, d) => a + d[k], 0); }
+    function render(n) {
+      const cur = days.slice(-n), prev = days.slice(-2 * n, -n);
+      const pct = (k) => prev.length ? ((sum(cur, k) - sum(prev, k)) / sum(prev, k)) * 100 : 0;
+      const tot = { views: sum(cur, 'views'), visitors: sum(cur, 'visitors'), clicks: sum(cur, 'clicks'), conv: sum(cur, 'conv'), commission: sum(cur, 'commission') };
+      const delta = (k) => { const p = pct(k); return `<span class="delta ${p >= 0 ? 'up' : 'down'}">${p >= 0 ? '▲' : '▼'} ${Math.abs(p).toFixed(0)}% vs previous ${n} days</span>`; };
+      const kpis = [
+        ['Commission earned', inr(tot.commission), 'commission', true],
+        ['YouTube reach (views)', num(tot.views), 'views'],
+        ['Site visitors', num(tot.visitors), 'visitors'],
+        ['Affiliate clicks', num(tot.clicks), 'clicks'],
+        ['Bookings / sales', num(tot.conv), 'conv'],
+        ['Earnings per click', inr(tot.commission / tot.clicks), 'commission'],
+      ];
+      $('#kpis').innerHTML = kpis.map(([l, v, k, hero]) => `<div class="kpi${hero ? ' hero' : ''}"><div class="label">${l}</div><div class="value">${v}</div>${delta(k)}</div>`).join('');
+
+      // Trend chart
+      const W = 640, H = 240, L = 52, R = 12, T = 12, B = 28;
+      const maxC = Math.max(...cur.map((d) => d.commission)) * 1.1, maxK = Math.max(...cur.map((d) => d.clicks)) * 1.1;
+      const x = (i) => L + (i + 0.5) * (W - L - R) / cur.length;
+      const y = (v) => T + (H - T - B) * (1 - v / maxC);
+      const bw = Math.max(2, (W - L - R) / cur.length - 2);
+      let svg = '';
+      for (let g = 0; g <= 4; g++) { const v = maxC * g / 4; svg += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".08"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${inr(v)}</text>`; }
+      cur.forEach((d, i) => { const h = (H - T - B) * d.clicks / maxK; svg += `<rect x="${x(i) - bw / 2}" y="${H - B - h}" width="${bw}" height="${h}" rx="2" fill="#8e54e9" opacity=".28"/>`; });
+      const pts = cur.map((d, i) => `${x(i)},${y(d.commission)}`).join(' ');
+      svg += `<defs><linearGradient id="ar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff5e1a" stop-opacity=".35"/><stop offset="1" stop-color="#ff5e1a" stop-opacity="0"/></linearGradient></defs>`;
+      svg += `<polygon points="${x(0)},${H - B} ${pts} ${x(cur.length - 1)},${H - B}" fill="url(#ar)"/><polyline points="${pts}" fill="none" stroke="#ff5e1a" stroke-width="2.5" stroke-linejoin="round"/>`;
+      const li = cur.length - 1; svg += `<circle cx="${x(li)}" cy="${y(cur[li].commission)}" r="4.5" fill="#e6007a" stroke="#fff" stroke-width="2"/>`;
+      [0, Math.floor(li / 2), li].forEach((i) => { svg += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${i === li ? 'Today' : `${cur.length - i} days ago`}</text>`; });
+      $('#trend').innerHTML = svg; $('#trend').style.color = 'var(--text)';
+
+      const bars = (el, rows, total, fmt) => { $(el).innerHTML = rows.map(([name, share]) => `<div class="bar-row"><span>${name}</span><div class="bar-track"><div class="bar-fill" style="width:${share * 100 / rows[0][1]}%"></div></div><b>${fmt(total * share)}</b></div>`).join(''); };
+      bars('#partners', partners, tot.commission, inr);
+      bars('#sources', sources, tot.visitors, num);
+
+      $('#pages').innerHTML = '<thead><tr><th>Page</th><th>Visitors</th><th>Clicks</th><th>Click rate</th><th>Commission</th></tr></thead><tbody>' +
+        pages.map(([p, s, f]) => { const v = tot.visitors * s * 0.8, c = tot.clicks * s * f; return `<tr><td>${p}</td><td>${num(v)}</td><td>${num(c)}</td><td>${(c / v * 100).toFixed(1)}%</td><td>${inr(tot.commission * s)}</td></tr>`; }).join('') + '</tbody>';
+
+      $('#payouts').innerHTML = '<thead><tr><th>Program</th><th>Approved</th><th>Next payout</th><th>Status</th></tr></thead><tbody>' +
+        partners.map(([p, s], i) => `<tr><td>${p}</td><td>${inr(tot.commission * s * 0.62)}</td><td>${['15 Dec', '31 Dec', '10 Dec', '20 Dec', '5 Jan'][i]}</td><td><span class="status ${i % 2 ? 'pending' : 'paid'}">${i % 2 ? 'Pending' : 'Ready'}</span></td></tr>`).join('') + '</tbody>';
+    }
+
+    const show = (on) => { $('#login').hidden = on; $('#dash').hidden = !on; if (on) render(30); };
+    let signedIn = false; try { signedIn = sessionStorage.getItem('cwt-preview') === '1'; } catch (e) {}
+    show(signedIn);
+    $('#login-form').addEventListener('submit', (e) => { e.preventDefault(); try { sessionStorage.setItem('cwt-preview', '1'); } catch (er) {} show(true); });
+    $('#signout').addEventListener('click', () => { try { sessionStorage.removeItem('cwt-preview'); } catch (er) {} show(false); });
+    document.querySelectorAll('.range button').forEach((b) => b.addEventListener('click', () => {
+      document.querySelectorAll('.range button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      render(+b.dataset.days);
+    }));
+  })();
+  </script>
+</Base>

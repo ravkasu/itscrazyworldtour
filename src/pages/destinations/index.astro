@@ -1,0 +1,21 @@
+---
+import PageHero from '../../components/PageHero.astro';
+import Base from '../../layouts/Base.astro';
+import DestinationCard from '../../components/DestinationCard.astro';
+import { getCollection } from 'astro:content';
+const guides = (await getCollection('destinations')).sort((a, b) => a.data.order - b.data.order);
+const regions = [...new Set(guides.map((g) => g.data.region))];
+---
+<Base overHero title="Destination guides" description="Travel guides to India’s great temples and pilgrimage sites, each with a drone video, best time to visit, how to reach and where to stay.">
+  <PageHero eyebrow="Destinations" title="Destination guides" lead="Each guide starts with our drone video, then gives you everything you need to go yourself."></PageHero>
+  {regions.map((r) => (
+    <section class="section">
+      <div class="wrap">
+        <h2>{r}</h2>
+        <div class="grid">
+          {guides.filter((g) => g.data.region === r).map((g) => <DestinationCard slug={g.id} title={g.data.title} place={g.data.place} summary={g.data.summary} videoId={g.data.videoId} views={g.data.views} />)}
+        </div>
+      </div>
+    </section>
+  ))}
+</Base>

@@ -1,0 +1,87 @@
+---
+import '../styles/global.css';
+import { SITE } from '../data/site';
+interface Props { title?: string; description?: string; overHero?: boolean; noindex?: boolean; }
+const { title, description = SITE.description } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`;
+const path = Astro.url.pathname;
+const nav = [
+  ['/destinations/', 'Destinations'],
+  ['/videos/', 'Videos'],
+  ['/gear/', 'Gear'],
+  ['/travel-resources/', 'Plan a trip'],
+  ['/about/', 'About'],
+];
+const canonical = new URL(path, Astro.site).href;
+const socials = Object.entries(SITE.social).filter(([, u]) => u);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {Astro.props.noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+    <slot name="head" />
+  </head>
+  <body>
+    <header class={`site-header${Astro.props.overHero ? ' over-hero' : ''}`}>
+      <div class="wrap">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✦</span>{SITE.name}</a>
+        <nav class="nav" aria-label="Main">
+          {nav.map(([href, label]) => (
+            <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <strong>{SITE.name}</strong><br />
+            {SITE.tagline}<br />
+            <a href={SITE.youtube} rel="noopener">YouTube</a>
+            {socials.map(([name, url]) => <> · <a href={url} rel="noopener">{name[0].toUpperCase() + name.slice(1)}</a></>)}
+          </div>
+          <nav aria-label="Footer">
+            <a href="/links/">Links</a>
+            <a href="/disclosure/">Affiliate disclosure</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/about/">About</a>
+            <a href="/dashboard/">Owner login</a>
+          </nav>
+        </div>
+        <p style="margin-top:1.2rem">Some links on this site are affiliate links. If you book or buy through them we may earn a small commission at no extra cost to you. <a href="/disclosure/">Learn more</a>.</p>
+        <p>© {new Date().getFullYear()} {SITE.name}</p>
+      </div>
+    </footer>
+    <script>
+      // Click-to-play YouTube embeds (keeps pages fast; no YouTube code loads until a visitor clicks).
+      document.querySelectorAll('[data-yt]').forEach((el) => {
+        el.addEventListener('click', () => {
+          const id = el.getAttribute('data-yt');
+          const iframe = document.createElement('iframe');
+          iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+          iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+          iframe.allowFullscreen = true;
+          iframe.title = el.getAttribute('aria-label') || 'YouTube video';
+          el.replaceChildren(iframe);
+        }, { once: true });
+      });
+    </script>
+  </body>
+</html>

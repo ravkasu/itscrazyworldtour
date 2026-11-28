@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base title="Privacy policy" description="Privacy policy for Crazy World Tour.">
+  <div class="wrap prose" style="padding:2.5rem 16px 1rem">
+    <h1>Privacy policy</h1>
+    <p class="note">Template: review it (or have it reviewed) before launch, and update it when you add analytics or an email tool.</p>
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Email address</strong>, only if you sign up for our newsletter or planner. We use it to send those emails and you can unsubscribe at any time.</li>
+      <li><strong>Anonymous usage data</strong> (pages viewed, country, device) through analytics, to understand which guides are useful.</li>
+    </ul>
+    <h2>Cookies and third parties</h2>
+    <ul>
+      <li>YouTube videos load only when you press play, using YouTube’s privacy-enhanced mode.</li>
+      <li>Affiliate partners (such as Amazon, Booking.com and GetYourGuide) may set cookies when you click their links, so they can credit us for a booking. Their own privacy policies apply on their sites.</li>
+    </ul>
+    <h2>Your rights</h2>
+    <p>You can ask us to see or delete any personal data we hold about you{SITE.email ? <> by emailing <a href={`mailto:${SITE.email}`}>{SITE.email}</a></> : ''}. This applies under India’s Digital Personal Data Protection Act and the GDPR for visitors from Europe.</p>
+    <p class="muted">Last updated: 28 November 2026</p>
+  </div>
+</Base>

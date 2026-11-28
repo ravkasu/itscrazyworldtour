@@ -1,0 +1,33 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Base from '../layouts/Base.astro';
+import Affiliate from '../components/Affiliate.astro';
+import { PARTNERS } from '../data/affiliates';
+const labels = { stay: 'Where to stay', tours: 'Tours and tickets', transport: 'Getting around', insurance: 'Insurance', connectivity: 'Staying connected', gear: 'Gear' };
+const groups = Object.entries(labels).map(([k, label]) => ({ label, items: Object.values(PARTNERS).filter((p) => p.category === k) })).filter((g) => g.items.length);
+---
+<Base overHero title="Plan your pilgrimage" description="The hotel, transport, tour and insurance sites we use to plan temple and pilgrimage trips in India.">
+  <PageHero eyebrow="Plan a trip" title="Plan your pilgrimage" lead="The sites we use ourselves to book hotels, trains, tours and insurance for temple trips."><p class="disclosure">These are affiliate links: if you book through them we may earn a small commission at no extra cost to you. <a href="/disclosure/">Details</a>.</p></PageHero>
+  <section class="section">
+    <div class="wrap">
+      {groups.map((g) => (
+        <>
+          <h2>{g.label}</h2>
+          <div class="grid">
+            {g.items.map((p) => (
+              <div class="card"><div class="card-body">
+                <h3>{p.name}</h3>
+                <p>{p.blurb}</p>
+                <div class="btn-row" style="margin-top:.8rem"><Affiliate href={p.url} class="btn btn-ghost">Visit {p.name} →</Affiliate></div>
+              </div></div>
+            ))}
+          </div>
+        </>
+      ))}
+      <div class="prose">
+        <h2>Official booking sites</h2>
+        <p>Some things are best booked directly (no commission): Indian Railways tickets on <strong>IRCTC</strong>, Char Dham registration on the <strong>Uttarakhand Tourism</strong> portal, and darshan or aarti passes on each temple trust’s own website.</p>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,11 @@
+---
+// Temple-and-hills silhouette drawn as SVG, used at the bottom of hero sections.
+interface Props { class?: string }
+const { class: cls = 'skyline' } = Astro.props;
+---
+<svg class={cls} viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path fill="currentColor" opacity=".35" d="M0 150 L120 110 L260 140 L380 90 L520 135 L640 100 L780 140 L900 95 L1040 130 L1180 85 L1300 120 L1440 100 V220 H0Z"/>
+  <path fill="currentColor" d="M0 220 V180 H90 V160 H110 L130 120 L150 160 H170 V180 H300 V150 H320 L335 125 L350 90 L365 125 L380 150 H400 V180 H560 V140 H575 L590 110 L605 70 L612 40 L619 70 L634 110 L649 140 H664 V180 H760 V165 H780 Q800 130 820 165 H840 V180 H980 V150 H995 L1010 120 L1025 85 L1040 120 L1055 150 H1070 V180 H1200 V160 H1215 L1230 135 L1245 160 H1260 V180 H1440 V220Z"/>
+  <rect x="610" y="22" width="4" height="20" fill="currentColor"/>
+  <path d="M614 22 L632 28 L614 34Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,31 @@
+---
+import PageHero from '../components/PageHero.astro';
+import Base from '../layouts/Base.astro';
+import { VIDEOS } from '../data/videos';
+import { SITE } from '../data/site';
+import { tone } from '../data/tones';
+---
+<Base overHero title="Videos" description="Every Crazy World Tour drone Short, from Jyotirlingas to Char Dham, with links to the full travel guide.">
+  <PageHero eyebrow="Watch" title="Videos" lead="Our most-watched Shorts. Where there’s a guide, the button takes you straight to it."><div class="btn-row"><a class="btn btn-primary" href={SITE.youtubeSubscribe} rel="noopener">▶ Subscribe on YouTube</a></div></PageHero>
+  <section class="section">
+    <div class="wrap">
+      <div class="grid">
+        {VIDEOS.map((v) => (
+          <div class="card">
+            <a class="thumb" style={tone(v.id)} href={`https://www.youtube.com/shorts/${v.id}`} rel="noopener">
+              <span class="thumb-place">{v.topic}</span>
+              <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()" />
+              <span class="play"><span aria-hidden="true">▶</span></span>
+              <span class="badge">{v.views} views</span>
+            </a>
+            <div class="card-body">
+              <div class="eyebrow">{v.topic}</div>
+              <h3>{v.title}</h3>
+              {v.guide ? <p><a href={`/destinations/${v.guide}/`}>Read the travel guide →</a></p> : <p>Guide coming soon</p>}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

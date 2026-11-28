@@ -1,0 +1,15 @@
+---
+import Skyline from './Skyline.astro';
+interface Props { eyebrow: string; title: string; lead?: string; }
+const { eyebrow, title, lead } = Astro.props;
+---
+<section class="sky page-hero">
+  <div class="orb" aria-hidden="true"></div>
+  <div class="wrap prose" style="max-width:var(--max)">
+    <span class="eyebrow">{eyebrow}</span>
+    <h1 style="font-size:clamp(2.1rem,5vw,3.6rem)">{title}</h1>
+    {lead && <p class="lead">{lead}</p>}
+    <slot />
+  </div>
+  <Skyline />
+</section>

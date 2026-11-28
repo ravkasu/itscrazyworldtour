@@ -1,0 +1,8 @@
+---
+interface Props { id: string; title: string; }
+const { id, title } = Astro.props;
+---
+<button class="short-embed" data-yt={id} aria-label={`Play: ${title}`}>
+  <img src={`https://i.ytimg.com/vi/${id}/oar2.jpg`} alt="" loading="lazy" onerror={`this.onerror=null;this.onerror=()=>this.remove();this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'`} />
+  <span class="play"><span aria-hidden="true">▶</span></span>
+</button>
