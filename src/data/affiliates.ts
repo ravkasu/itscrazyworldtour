@@ -5,6 +5,12 @@
 // Links render with rel="sponsored nofollow noopener" automatically.
 // ─────────────────────────────────────────────────────────────
 
+// Amazon Associates India tracking ID. Every Amazon link built below carries it.
+export const AMAZON_TAG = 'itscrazyworld-21';
+/** Amazon.in search link with your tag, e.g. amazon('DJI Mini 4 Pro'). Swap for exact product links (SiteStripe) when you can. */
+export const amazon = (query: string) =>
+  `https://www.amazon.in/s?k=${encodeURIComponent(query)}&tag=${AMAZON_TAG}`;
+
 export type Partner = {
   name: string;
   url: string;
@@ -55,15 +61,15 @@ export const PARTNERS: Record<string, Partner> = {
   },
 };
 
-// Gear you actually use. Replace `url` with your Amazon Associates links
-// (amazon.in tag=YOURTAG-21) and update names to your exact models.
+// Gear you actually use. Links are Amazon.in searches carrying your tag.
+// Tip: replace each with the exact product link from Amazon SiteStripe once you pick models.
 export const GEAR = [
-  { name: 'Your drone (e.g. DJI Mini series)', why: 'Under 250 g, easier to carry and fly legally in more places. Most of the channel’s aerial shots start here.', url: '#', tag: 'Drone' },
-  { name: 'Spare drone batteries', why: 'Temple sites are big; one battery is never enough for sunrise and sunset.', url: '#', tag: 'Drone' },
-  { name: 'Action camera or phone gimbal', why: 'For walkthroughs inside temple complexes where drones are not allowed.', url: '#', tag: 'Camera' },
-  { name: 'ND filter set', why: 'Smooth, cinematic motion in harsh Indian midday light.', url: '#', tag: 'Camera' },
-  { name: 'Fast microSD cards (V30 or better)', why: '4K footage fills cards quickly; carry two.', url: '#', tag: 'Camera' },
-  { name: '20,000 mAh power bank', why: 'Long darshan queues and train rides drain phones.', url: '#', tag: 'Travel' },
-  { name: 'Light rain jacket', why: 'Essential for the hills: Char Dham, Himachal and the Western Ghats.', url: '#', tag: 'Travel' },
-  { name: 'Slip-on shoes', why: 'You remove footwear at every temple. Laces get old fast.', url: '#', tag: 'Travel' },
+  { name: 'DJI Mini series drone', why: 'Under 250 g, easier to carry and fly legally in more places. Most of the channel’s aerial shots start here.', url: amazon('DJI Mini drone'), tag: 'Drone' },
+  { name: 'Spare drone batteries', why: 'Temple sites are big; one battery is never enough for sunrise and sunset.', url: amazon('DJI Mini intelligent flight battery'), tag: 'Drone' },
+  { name: 'Action camera or phone gimbal', why: 'For walkthroughs inside temple complexes where drones are not allowed.', url: amazon('smartphone gimbal stabilizer'), tag: 'Camera' },
+  { name: 'ND filter set', why: 'Smooth, cinematic motion in harsh Indian midday light.', url: amazon('DJI Mini ND filter set'), tag: 'Camera' },
+  { name: 'Fast microSD cards (V30 or better)', why: '4K footage fills cards quickly; carry two.', url: amazon('microSD card V30 128GB'), tag: 'Camera' },
+  { name: '20,000 mAh power bank', why: 'Long darshan queues and train rides drain phones.', url: amazon('20000mAh power bank fast charging'), tag: 'Travel' },
+  { name: 'Light rain jacket', why: 'Essential for the hills: Char Dham, Himachal and the Western Ghats.', url: amazon('lightweight rain jacket packable'), tag: 'Travel' },
+  { name: 'Slip-on shoes', why: 'You remove footwear at every temple. Laces get old fast.', url: amazon('slip on walking shoes'), tag: 'Travel' },
 ];
