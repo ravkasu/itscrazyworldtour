@@ -23,6 +23,9 @@ shop:
   - name: "Power bank"
     query: "20000mAh power bank fast charging"
     why: "Long darshan queues drain your phone."
+  - name: "Anti-theft neck pouch"
+    link: "neck-pouch"
+    why: "Busy temple lanes and aarti crowds; keep valuables close."
 ---
 
 ## Why go

@@ -11,6 +11,23 @@ export const AMAZON_TAG = 'itscrazyworld-21';
 export const amazon = (query: string) =>
   `https://www.amazon.in/s?k=${encodeURIComponent(query)}&tag=${AMAZON_TAG}`;
 
+// ─────────────────────────────────────────────────────────────
+// SAVED PRODUCT LINKS (from Amazon SiteStripe). Reuse anywhere:
+// on the site via `LINKS.<id>.url`, in YouTube descriptions via `short`.
+// Add new ones here and reference them from a guide's shop list with `link: <id>`.
+// ─────────────────────────────────────────────────────────────
+export type SavedLink = { name: string; url: string; short?: string; why: string; tag: string; added: string };
+export const LINKS: Record<string, SavedLink> = {
+  'neck-pouch': {
+    name: 'Anti-theft travel neck pouch',
+    url: 'https://www.amazon.in/s?k=travel+neck+pouch+anti+theft&linkCode=ll2&tag=itscrazyworld-21&linkId=4dbe44f69edafaeff2cdf8d68f16e68a&ref_=as_li_ss_tl',
+    short: 'https://amzn.to/3XwsWGg', // for YouTube descriptions and social bios
+    why: 'Keeps phone, cash and ID under your clothes in crowded darshan queues and ghats.',
+    tag: 'Travel',
+    added: '2026-11-28',
+  },
+};
+
 export type Partner = {
   name: string;
   url: string;
@@ -71,5 +88,6 @@ export const GEAR = [
   { name: 'Fast microSD cards (V30 or better)', why: '4K footage fills cards quickly; carry two.', url: amazon('microSD card V30 128GB'), tag: 'Camera' },
   { name: '20,000 mAh power bank', why: 'Long darshan queues and train rides drain phones.', url: amazon('20000mAh power bank fast charging'), tag: 'Travel' },
   { name: 'Light rain jacket', why: 'Essential for the hills: Char Dham, Himachal and the Western Ghats.', url: amazon('lightweight rain jacket packable'), tag: 'Travel' },
+  { name: LINKS['neck-pouch'].name, why: LINKS['neck-pouch'].why, url: LINKS['neck-pouch'].url, tag: LINKS['neck-pouch'].tag },
   { name: 'Slip-on shoes', why: 'You remove footwear at every temple. Laces get old fast.', url: amazon('slip on walking shoes'), tag: 'Travel' },
 ];

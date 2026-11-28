@@ -23,6 +23,9 @@ shop:
   - name: "Travel neck pillow"
     query: "travel neck pillow memory foam"
     why: "Overnight trains and buses from Mumbai or Pune."
+  - name: "Anti-theft neck pouch"
+    link: "neck-pouch"
+    why: "Darshan queues are long and packed; keep phone and cash safe."
 ---
 
 ## Why go
