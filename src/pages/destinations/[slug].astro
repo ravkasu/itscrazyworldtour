@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import ShortEmbed from '../../components/ShortEmbed.astro';
 import Affiliate from '../../components/Affiliate.astro';
 import Signup from '../../components/Signup.astro';
+import ShopBox from '../../components/ShopBox.astro';
 import { getCollection, render } from 'astro:content';
 import { PARTNERS } from '../../data/affiliates';
 import { SITE } from '../../data/site';
@@ -43,16 +44,14 @@ const ld = {
   </section>
   <div class="wrap">
     <div class="guide">
-      <article class="prose">
-        <p class="disclosure">This guide contains affiliate links. If you book through them we may earn a small commission at no extra cost to you. <a href="/disclosure/">Details</a>.</p>
+      <div class="g-video">
+        <p class="disclosure">This guide contains affiliate links. If you book or buy through them we may earn a small commission at no extra cost to you. <a href="/disclosure/">Details</a>.</p>
         <div style={tone(guide.id)}>
-        <ShortEmbed id={d.videoId} title={d.videoTitle} /></div>
+          <ShortEmbed id={d.videoId} title={d.videoTitle} />
+        </div>
         <p class="muted" style="font-size:.9rem">▶ {d.videoTitle}{d.views ? ` · ${d.views} views` : ''} · <a href={SITE.youtubeSubscribe} rel="noopener">Subscribe for more</a></p>
-        <Content />
-        <p class="note">Timings, fees and rules change. Check the temple’s or tourism board’s official site before you travel.</p>
-        <Signup />
-      </article>
-      <aside class="sticky">
+      </div>
+      <aside class="g-aside">
         <div class="facts">
           <dl>
             <div><dt>Location</dt><dd>{d.place}, {d.region}, {d.country}</dd></div>
@@ -62,6 +61,7 @@ const ld = {
             <div><dt>Base for your stay</dt><dd>{d.stayCity}</dd></div>
           </dl>
         </div>
+        <ShopBox items={d.shop} place={d.place.split(',')[0]} />
         <div class="book">
           <h3>Book this trip</h3>
           <ul>
@@ -72,6 +72,11 @@ const ld = {
           </ul>
         </div>
       </aside>
+      <article class="g-content prose">
+        <Content />
+        <p class="note">Timings, fees and rules change. Check the temple’s or tourism board’s official site before you travel.</p>
+        <Signup />
+      </article>
     </div>
   </div>
 </Base>

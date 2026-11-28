@@ -13,6 +13,16 @@ nearestRail: "Dwarka"
 stayCity: Dwarka
 featured: true
 order: 4
+shop:
+  - name: "Sun hat and sunglasses"
+    query: "sun hat polarized sunglasses"
+    why: "Coastal Gujarat sun is strong all year."
+  - name: "Slip-on sandals"
+    query: "slip on sandals"
+    why: "Temple-hopping between Dwarka, Nageshwar and Bet Dwarka."
+  - name: "Power bank"
+    query: "20000mAh power bank fast charging"
+    why: "Long darshan queues drain your phone."
 ---
 
 ## Why go

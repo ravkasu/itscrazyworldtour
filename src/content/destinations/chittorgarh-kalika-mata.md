@@ -13,6 +13,16 @@ nearestRail: "Chittorgarh Junction"
 stayCity: Chittorgarh
 featured: true
 order: 1
+shop:
+  - name: "Sun hat and sunscreen"
+    query: "sun hat sunscreen SPF 50"
+    why: "The fort is huge and mostly unshaded."
+  - name: "Slip-on sandals"
+    query: "slip on sandals"
+    why: "Off and on at every temple inside the fort."
+  - name: "Rajasthan travel guidebook"
+    query: "Rajasthan travel guide book"
+    why: "Plan Udaipur and Chittorgarh together."
 ---
 
 ## Why go

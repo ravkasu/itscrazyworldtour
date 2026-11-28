@@ -13,6 +13,19 @@ nearestRail: "Haridwar or Rishikesh"
 stayCity: Rishikesh
 featured: true
 order: 5
+shop:
+  - name: "Waterproof trekking shoes"
+    query: "waterproof trekking shoes"
+    why: "The Kedarnath and Yamunotri treks are steep, wet and rocky."
+  - name: "Down or fleece jacket"
+    query: "lightweight down jacket"
+    why: "Nights at 3,000 m are cold, even in June."
+  - name: "Trekking poles"
+    query: "trekking pole pair"
+    why: "Save your knees on the long Kedarnath descent."
+  - name: "Rain poncho"
+    query: "rain poncho with backpack cover"
+    why: "Mountain weather turns fast."
 ---
 
 ## Why go

@@ -13,6 +13,16 @@ nearestRail: "Ekta Nagar (Kevadia)"
 stayCity: Vadodara
 featured: true
 order: 3
+shop:
+  - name: "Sun hat and sunscreen"
+    query: "sun hat sunscreen SPF 50"
+    why: "Lots of open walking around the statue and dam."
+  - name: "Insulated water bottle"
+    query: "insulated steel water bottle 1 litre"
+    why: "Stay hydrated in the Gujarat heat."
+  - name: "Comfortable walking shoes"
+    query: "lightweight walking shoes"
+    why: "Expect a full day on your feet."
 ---
 
 ## Why go

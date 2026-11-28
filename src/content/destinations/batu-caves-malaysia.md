@@ -13,6 +13,16 @@ nearestRail: "Batu Caves KTM Komuter station"
 stayCity: Kuala Lumpur
 featured: true
 order: 2
+shop:
+  - name: "Universal travel adapter"
+    query: "universal travel adapter"
+    why: "Malaysia uses UK-style type G sockets."
+  - name: "Sarong or light wrap"
+    query: "cotton sarong wrap"
+    why: "Knees and shoulders must be covered at the temple."
+  - name: "Foldable daypack"
+    query: "foldable lightweight daypack"
+    why: "Hands free for 272 steps (and the monkeys)."
 ---
 
 ## Why go
