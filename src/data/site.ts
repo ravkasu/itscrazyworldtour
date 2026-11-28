@@ -1,6 +1,6 @@
 // Central settings. Edit these and every page updates.
 export const SITE = {
-  name: 'Crazy World Tour',
+  name: 'ItsCrazyWorldTour',
   tagline: 'Temples, pilgrimages and wonders of India, seen from the sky.',
   description:
     'Drone-filmed travel guides to India’s great temples and pilgrimage sites, with practical tips on when to go, how to reach and where to stay.',
