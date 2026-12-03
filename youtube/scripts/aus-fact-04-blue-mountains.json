@@ -1,0 +1,168 @@
+{
+  "id": "aus-fact-04-blue-mountains",
+  "format": "short",
+  "topic": "blue mountains",
+  "angle": "Australia tour fact Short: where, one surprising fact, how and when to visit.",
+  "language": "en",
+  "hook": "Why are these mountains BLUE?",
+  "voice": true,
+  "music_mood": "light uplifting",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 4,
+      "heading": "Hook",
+      "on_screen_text": [
+        "Why are these",
+        "mountains BLUE? 💙"
+      ],
+      "narration": "Why are these mountains actually blue?",
+      "footage_query": [
+        "blue mountains australia",
+        "three sisters katoomba",
+        "eucalyptus forest valley",
+        "mountain valley haze",
+        "blue mountains aerial"
+      ],
+      "photo_query": {
+        "query": "Three Sisters Blue Mountains",
+        "must_contain": "blue mountains",
+        "exclude": []
+      }
+    },
+    {
+      "id": "where",
+      "duration": 6,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Blue Mountains",
+        "~2 hrs west of Sydney 🇦🇺"
+      ],
+      "narration": "This is the Blue Mountains, about two hours west of Sydney.",
+      "footage_query": [
+        "blue mountains australia",
+        "three sisters katoomba",
+        "eucalyptus forest valley",
+        "mountain valley haze",
+        "blue mountains aerial"
+      ],
+      "photo_query": {
+        "query": "Three Sisters Blue Mountains",
+        "must_contain": "blue mountains",
+        "exclude": []
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 10,
+      "heading": "Fact",
+      "on_screen_text": [
+        "Millions of eucalyptus trees 🌿",
+        "release oil into the air",
+        "→ it scatters blue light"
+      ],
+      "narration": "Millions of eucalyptus trees release tiny drops of oil into the air, and they scatter blue light. That's the haze you see.",
+      "footage_query": [
+        "blue mountains australia",
+        "three sisters katoomba",
+        "eucalyptus forest valley",
+        "mountain valley haze",
+        "blue mountains aerial"
+      ],
+      "photo_query": {
+        "query": "Three Sisters Blue Mountains",
+        "must_contain": "blue mountains",
+        "exclude": []
+      }
+    },
+    {
+      "id": "sisters",
+      "duration": 8,
+      "heading": "Sisters",
+      "on_screen_text": [
+        "The Three Sisters 🪨",
+        "Echo Point, Katoomba"
+      ],
+      "narration": "The famous rock formation is the Three Sisters, best seen from Echo Point in Katoomba.",
+      "footage_query": [
+        "blue mountains australia",
+        "three sisters katoomba",
+        "eucalyptus forest valley",
+        "mountain valley haze",
+        "blue mountains aerial"
+      ],
+      "photo_query": {
+        "query": "Three Sisters Blue Mountains",
+        "must_contain": "blue mountains",
+        "exclude": []
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 8,
+      "heading": "Visit",
+      "on_screen_text": [
+        "🚆 Train from Sydney to Katoomba",
+        "UNESCO World Heritage since 2000"
+      ],
+      "narration": "Take the train from Sydney to Katoomba. It's been UNESCO World Heritage listed since 2000.",
+      "footage_query": [
+        "blue mountains australia",
+        "three sisters katoomba",
+        "eucalyptus forest valley",
+        "mountain valley haze",
+        "blue mountains aerial"
+      ],
+      "photo_query": {
+        "query": "Three Sisters Blue Mountains",
+        "must_contain": "blue mountains",
+        "exclude": []
+      }
+    },
+    {
+      "id": "close",
+      "duration": 5,
+      "heading": "Close",
+      "on_screen_text": [
+        "Australia tour 🇦🇺 continues",
+        "Follow for the next stop 🌍"
+      ],
+      "narration": "Follow for the next stop on our Australia tour.",
+      "footage_query": [
+        "blue mountains australia",
+        "three sisters katoomba",
+        "eucalyptus forest valley",
+        "mountain valley haze",
+        "blue mountains aerial"
+      ],
+      "photo_query": {
+        "query": "Three Sisters Blue Mountains",
+        "must_contain": "blue mountains",
+        "exclude": []
+      }
+    }
+  ],
+  "title": "Blue Mountains 🇦🇺 Why Are These Mountains Blue? | NSW 4K #shorts",
+  "thumbnail_text": "Why are these mountains BLUE?",
+  "description": "Blue Mountains 🇦🇺 Why Are These Mountains Blue? | NSW 4K\n\n📍 Blue Mountains, New South Wales, Australia\n\nEucalyptus trees release tiny oil droplets that scatter blue light, which makes the famous blue haze. See the Three Sisters from Echo Point, Katoomba, about 2 hours by train from Sydney. UNESCO World Heritage since 2000.\n\nTravel • Nature • Adventure • Wildlife\n\n🔔 Subscribe to ItsCrazyWorldTour for the world, one country at a time 🌍\nPlanning a trip? Guides, hotels and gear: https://ravkasu.github.io/itscrazyworldtour/\n\n#BlueMountains #ThreeSisters #Sydney #Australia #Travel #Shorts #4K #WorldTour",
+  "tags": [
+    "bluemountains",
+    "threesisters",
+    "sydney",
+    "australia",
+    "travel",
+    "shorts",
+    "4k",
+    "worldtour"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Blue haze from eucalyptus oil scattering light; World Heritage 2000; Three Sisters at Echo Point",
+      "url": "https://en.wikipedia.org/wiki/Blue_Mountains_(New_South_Wales)"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-03"
+}

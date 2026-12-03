@@ -1,0 +1,168 @@
+{
+  "id": "aus-fact-03-twelve-apostles",
+  "format": "short",
+  "topic": "twelve apostles",
+  "angle": "Australia tour fact Short: where, one surprising fact, how and when to visit.",
+  "language": "en",
+  "hook": "There were NEVER 12",
+  "voice": true,
+  "music_mood": "light uplifting",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 4,
+      "heading": "Hook",
+      "on_screen_text": [
+        "The Twelve Apostles",
+        "were NEVER 12 🤯"
+      ],
+      "narration": "The Twelve Apostles were never actually twelve.",
+      "footage_query": [
+        "twelve apostles",
+        "great ocean road",
+        "limestone stacks ocean",
+        "great ocean road aerial",
+        "ocean cliffs sunset"
+      ],
+      "photo_query": {
+        "query": "Twelve Apostles Victoria",
+        "must_contain": "apostles",
+        "exclude": []
+      }
+    },
+    {
+      "id": "where",
+      "duration": 6,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Great Ocean Road",
+        "Victoria, Australia 🇦🇺"
+      ],
+      "narration": "These limestone giants stand off the Great Ocean Road in Victoria.",
+      "footage_query": [
+        "twelve apostles",
+        "great ocean road",
+        "limestone stacks ocean",
+        "great ocean road aerial",
+        "ocean cliffs sunset"
+      ],
+      "photo_query": {
+        "query": "Twelve Apostles Victoria",
+        "must_contain": "apostles",
+        "exclude": []
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 9,
+      "heading": "Fact",
+      "on_screen_text": [
+        "Old name: 'Sow and Piglets' 🐖",
+        "Renamed to attract tourists"
+      ],
+      "narration": "Their old name was the Sow and Piglets. They were renamed to sound grander and attract tourists.",
+      "footage_query": [
+        "twelve apostles",
+        "great ocean road",
+        "limestone stacks ocean",
+        "great ocean road aerial",
+        "ocean cliffs sunset"
+      ],
+      "photo_query": {
+        "query": "Twelve Apostles Victoria",
+        "must_contain": "apostles",
+        "exclude": []
+      }
+    },
+    {
+      "id": "scale",
+      "duration": 8,
+      "heading": "Scale",
+      "on_screen_text": [
+        "Up to ~45 m tall",
+        "Only 8 still stand today 🌊"
+      ],
+      "narration": "Some stand about 45 metres tall, and the ocean keeps eating them. Only eight are left today.",
+      "footage_query": [
+        "twelve apostles",
+        "great ocean road",
+        "limestone stacks ocean",
+        "great ocean road aerial",
+        "ocean cliffs sunset"
+      ],
+      "photo_query": {
+        "query": "Twelve Apostles Victoria",
+        "must_contain": "apostles",
+        "exclude": []
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 9,
+      "heading": "Visit",
+      "on_screen_text": [
+        "🚗 ~4 hrs drive from Melbourne",
+        "Go at sunset 🌅",
+        "Helicopter rides from the viewpoint"
+      ],
+      "narration": "It's about a four hour drive from Melbourne. Go at sunset, or take a helicopter ride from the viewpoint.",
+      "footage_query": [
+        "twelve apostles",
+        "great ocean road",
+        "limestone stacks ocean",
+        "great ocean road aerial",
+        "ocean cliffs sunset"
+      ],
+      "photo_query": {
+        "query": "Twelve Apostles Victoria",
+        "must_contain": "apostles",
+        "exclude": []
+      }
+    },
+    {
+      "id": "close",
+      "duration": 5,
+      "heading": "Close",
+      "on_screen_text": [
+        "Australia tour 🇦🇺 continues",
+        "Follow for the next stop 🌍"
+      ],
+      "narration": "Follow for the next stop on our Australia tour.",
+      "footage_query": [
+        "twelve apostles",
+        "great ocean road",
+        "limestone stacks ocean",
+        "great ocean road aerial",
+        "ocean cliffs sunset"
+      ],
+      "photo_query": {
+        "query": "Twelve Apostles Victoria",
+        "must_contain": "apostles",
+        "exclude": []
+      }
+    }
+  ],
+  "title": "Twelve Apostles 🇦🇺 There Were Never 12! | Great Ocean Road 4K #shorts",
+  "thumbnail_text": "There were NEVER 12",
+  "description": "Twelve Apostles 🇦🇺 There Were Never 12! | Great Ocean Road 4K\n\n📍 Twelve Apostles, Great Ocean Road, Victoria, Australia\n\nThey were once called the \"Sow and Piglets\" and renamed to attract tourists. Some stacks are about 45 m tall, and only 8 still stand. About a 4-hour drive from Melbourne; go at sunset.\n\nTravel • Nature • Adventure • Wildlife\n\n🔔 Subscribe to ItsCrazyWorldTour for the world, one country at a time 🌍\nPlanning a trip? Guides, hotels and gear: https://ravkasu.github.io/itscrazyworldtour/\n\n#TwelveApostles #GreatOceanRoad #Victoria #Australia #Travel #Shorts #4K #WorldTour",
+  "tags": [
+    "twelveapostles",
+    "greatoceanroad",
+    "victoria",
+    "australia",
+    "travel",
+    "shorts",
+    "4k",
+    "worldtour"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Formerly Sow and Piglets, renamed 1922 for tourism; up to ~45 m; 8 remain",
+      "url": "https://en.wikipedia.org/wiki/The_Twelve_Apostles_(Victoria)"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-03"
+}
