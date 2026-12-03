@@ -9,7 +9,7 @@ import { VIDEOS } from '../data/videos';
 import { tone } from '../data/tones';
 const guides = (await getCollection('destinations')).sort((a, b) => a.data.order - b.data.order);
 const featured = guides.filter((g) => g.data.featured).slice(0, 6);
-const top = VIDEOS[0];
+const top = VIDEOS.find((v) => v.views) ?? VIDEOS[0];
 const places = ['Kedarnath', 'Kashi Vishwanath', 'Batu Caves', 'Statue of Unity', 'Dwarka', 'Chittorgarh', 'Shirdi', 'Arunachala', 'Somnath', 'Badrinath', 'Ujjain', 'Rishikesh'];
 ---
 <Base overHero>
