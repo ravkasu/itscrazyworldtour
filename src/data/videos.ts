@@ -1,8 +1,13 @@
-// Channel Shorts shown on /videos/. Snapshot from the channel on 2026-11-28.
+// Channel Shorts shown on /videos/. Snapshot from the channel on 2026-11-28, Australia tour added 2026-12-03. `views` is optional (new uploads show 'New').
 // Add new uploads at the top. `guide` links a video to its destination guide.
-export type Video = { id: string; title: string; views: string; topic: string; guide?: string };
+export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'crqShR3s6eE', title: 'Great Barrier Reef, Australia: world’s largest coral reef', topic: 'Australia' },
+  { id: 'rc4bE8epDj4', title: 'Uluru from above: the heart of Australia', topic: 'Australia' },
+  { id: 'cjQavKnAlvs', title: 'Sydney Opera House from above', topic: 'Australia' },
+  { id: 'o0zpU3bN1G4', title: 'Australia from Above: temples, beaches and wonders (4K)', topic: 'Australia' },
+  { id: '7EIuZk9FPrY', title: 'Sri Venkateswara Temple, Helensburgh: a South Indian temple in Australia', topic: 'Australia' },
   { id: 'emiTGLUwd-U', title: 'Kalika Mata Temple, Chittorgarh Fort', views: '251K', topic: 'Rajasthan', guide: 'chittorgarh-kalika-mata' },
   { id: 'Z5h82ELSlSw', title: 'Batu Caves, Malaysia: the golden Lord Murugan statue', views: '122K', topic: 'Abroad', guide: 'batu-caves-malaysia' },
   { id: 'RFzSYPEG0EA', title: 'Statue of Unity, Gujarat: world’s tallest statue', views: '106K', topic: 'Gujarat', guide: 'statue-of-unity' },

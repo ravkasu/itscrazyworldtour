@@ -16,7 +16,7 @@ import { tone } from '../data/tones';
               <span class="thumb-place">{v.topic}</span>
               <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()" />
               <span class="play"><span aria-hidden="true">▶</span></span>
-              <span class="badge">{v.views} views</span>
+              <span class="badge">{v.views ? `${v.views} views` : 'New'}</span>
             </a>
             <div class="card-body">
               <div class="eyebrow">{v.topic}</div>
