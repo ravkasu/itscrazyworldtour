@@ -1,0 +1,189 @@
+{
+  "id": "aus-fact-07-bondi",
+  "format": "short",
+  "topic": "bondi beach",
+  "angle": "Australia tour fact Short: where, one surprising fact, how and when to visit.",
+  "language": "en",
+  "hook": "A pool INSIDE the ocean",
+  "voice": true,
+  "music_mood": "light uplifting",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 4,
+      "heading": "Hook",
+      "on_screen_text": [
+        "A swimming pool",
+        "INSIDE the ocean 🌊"
+      ],
+      "narration": "This swimming pool sits right inside the ocean.",
+      "footage_query": [
+        "bondi beach aerial",
+        "bondi icebergs pool",
+        "sydney beach surf",
+        "coastal walk sydney",
+        "ocean pool"
+      ],
+      "photo_query": {
+        "query": "Bondi Beach",
+        "must_contain": "bondi",
+        "exclude": []
+      }
+    },
+    {
+      "id": "where",
+      "duration": 6,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Bondi Beach",
+        "Sydney, New South Wales 🇦🇺"
+      ],
+      "narration": "Welcome to Bondi Beach in Sydney.",
+      "footage_query": [
+        "bondi beach aerial",
+        "bondi icebergs pool",
+        "sydney beach surf",
+        "coastal walk sydney",
+        "ocean pool"
+      ],
+      "photo_query": {
+        "query": "Bondi Beach",
+        "must_contain": "bondi",
+        "exclude": []
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 9,
+      "heading": "Fact",
+      "on_screen_text": [
+        "Bondi Icebergs pool",
+        "waves crash right over it 🏊"
+      ],
+      "narration": "The famous Bondi Icebergs ocean pool sits on the rocks, and waves crash right over the edge.",
+      "footage_query": [
+        "bondi beach aerial",
+        "bondi icebergs pool",
+        "sydney beach surf",
+        "coastal walk sydney",
+        "ocean pool"
+      ],
+      "photo_query": {
+        "query": "Bondi Beach",
+        "must_contain": "bondi",
+        "exclude": []
+      }
+    },
+    {
+      "id": "walk",
+      "duration": 8,
+      "heading": "Walk",
+      "on_screen_text": [
+        "Bondi to Coogee walk",
+        "about 6 km of cliffs 🥾"
+      ],
+      "narration": "Start the Bondi to Coogee coastal walk, about six kilometres of cliffs and beaches.",
+      "footage_query": [
+        "bondi beach aerial",
+        "bondi icebergs pool",
+        "sydney beach surf",
+        "coastal walk sydney",
+        "ocean pool"
+      ],
+      "photo_query": {
+        "query": "Bondi Beach",
+        "must_contain": "bondi",
+        "exclude": []
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 9,
+      "heading": "Visit",
+      "on_screen_text": [
+        "🚌 About 7 km from Sydney city",
+        "Surf school, sunrise swims 🌅"
+      ],
+      "narration": "It's only about seven kilometres from Sydney city. Learn to surf or catch a sunrise swim.",
+      "footage_query": [
+        "bondi beach aerial",
+        "bondi icebergs pool",
+        "sydney beach surf",
+        "coastal walk sydney",
+        "ocean pool"
+      ],
+      "photo_query": {
+        "query": "Bondi Beach",
+        "must_contain": "bondi",
+        "exclude": []
+      }
+    },
+    {
+      "id": "close",
+      "duration": 5,
+      "heading": "Close",
+      "on_screen_text": [
+        "Australia tour 🇦🇺 continues",
+        "Follow for the next stop 🌍"
+      ],
+      "narration": "Follow for the next stop on our Australia tour.",
+      "footage_query": [
+        "bondi beach aerial",
+        "bondi icebergs pool",
+        "sydney beach surf",
+        "coastal walk sydney",
+        "ocean pool"
+      ],
+      "photo_query": {
+        "query": "Bondi Beach",
+        "must_contain": "bondi",
+        "exclude": []
+      }
+    }
+  ],
+  "title": "🇦🇺 Bondi Beach Australia 🏄 | A Swimming Pool Inside the Ocean | 4K Cinematic Aerial Views #4k",
+  "thumbnail_text": "A pool INSIDE the ocean",
+  "description": "Discover Bondi Beach, Sydney's most famous beach! 🏄🌊\n\nExplore golden sand, surfing waves, the iconic Bondi Icebergs ocean pool and one of the world's best coastal walks.\n\nWaves crash right over the Bondi Icebergs pool, and the Bondi to Coogee walk follows about 6 km of cliffs, just 7 km from Sydney city.\n\nExperience the magic of the coast through stunning cinematic aerial views.\n\n📍 Location: Sydney, New South Wales, Australia 🇦🇺\n\n🌍 Travel • Nature • Adventure • Wildlife\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#BondiBeach #Australia #Sydney #4KTravel #Nature",
+  "tags": [
+    "BondiBeach",
+    "Australia",
+    "Sydney",
+    "NewSouthWales",
+    "BondiIcebergs",
+    "BondiToCoogee",
+    "SurfLife",
+    "BeachVibes",
+    "OceanPool",
+    "CoastalWalk",
+    "ExploreAustralia",
+    "AustraliaTravel",
+    "TravelTheWorld",
+    "TravelGram",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "WorldWonders",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "CONTENTCREATOR",
+    "MONETIZATION",
+    "CREATOR",
+    "VIRALREELS"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Bondi Icebergs ocean pool; Bondi to Coogee walk ~6 km; ~7 km from Sydney CBD",
+      "url": "https://en.wikipedia.org/wiki/Bondi_Beach"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-04"
+}

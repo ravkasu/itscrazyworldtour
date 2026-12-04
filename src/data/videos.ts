@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'sC8WnTIzmzU', title: 'Sydney Harbour Bridge: why it’s called the Coathanger', topic: 'Australia' },
+  { id: '1OjK1_Zh4UE', title: 'Twelve Apostles, Great Ocean Road: there were never 12', topic: 'Australia' },
+  { id: 'PcZE47NJASk', title: 'Blue Mountains, NSW: why are these mountains blue?', topic: 'Australia' },
   { id: 'crqShR3s6eE', title: 'Great Barrier Reef, Australia: world’s largest coral reef', topic: 'Australia' },
   { id: 'rc4bE8epDj4', title: 'Uluru from above: the heart of Australia', topic: 'Australia' },
   { id: 'cjQavKnAlvs', title: 'Sydney Opera House from above', topic: 'Australia' },

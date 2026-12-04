@@ -1,0 +1,189 @@
+{
+  "id": "aus-fact-06-whitsundays",
+  "format": "short",
+  "topic": "whitsundays",
+  "angle": "Australia tour fact Short: where, one surprising fact, how and when to visit.",
+  "language": "en",
+  "hook": "Sand so pure it SQUEAKS",
+  "voice": true,
+  "music_mood": "light uplifting",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 4,
+      "heading": "Hook",
+      "on_screen_text": [
+        "This sand",
+        "literally SQUEAKS 👂"
+      ],
+      "narration": "The sand on this beach actually squeaks when you walk on it.",
+      "footage_query": [
+        "whitsundays aerial",
+        "whitehaven beach",
+        "hill inlet",
+        "turquoise ocean sand",
+        "tropical island aerial"
+      ],
+      "photo_query": {
+        "query": "Whitehaven Beach",
+        "must_contain": "whitehaven",
+        "exclude": []
+      }
+    },
+    {
+      "id": "where",
+      "duration": 6,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Whitehaven Beach",
+        "Whitsunday Islands, Queensland 🇦🇺"
+      ],
+      "narration": "This is Whitehaven Beach in the Whitsunday Islands, Queensland.",
+      "footage_query": [
+        "whitsundays aerial",
+        "whitehaven beach",
+        "hill inlet",
+        "turquoise ocean sand",
+        "tropical island aerial"
+      ],
+      "photo_query": {
+        "query": "Whitehaven Beach",
+        "must_contain": "whitehaven",
+        "exclude": []
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 9,
+      "heading": "Fact",
+      "on_screen_text": [
+        "About 98% pure silica 🤍",
+        "It stays cool even in the sun"
+      ],
+      "narration": "The sand is about 98 percent pure silica, so it's bright white and stays cool even in the hot sun.",
+      "footage_query": [
+        "whitsundays aerial",
+        "whitehaven beach",
+        "hill inlet",
+        "turquoise ocean sand",
+        "tropical island aerial"
+      ],
+      "photo_query": {
+        "query": "Whitehaven Beach",
+        "must_contain": "whitehaven",
+        "exclude": []
+      }
+    },
+    {
+      "id": "swirl",
+      "duration": 8,
+      "heading": "Swirl",
+      "on_screen_text": [
+        "Hill Inlet: sand + sea",
+        "swirl with every tide 🌊"
+      ],
+      "narration": "At Hill Inlet, the white sand and turquoise water swirl into new patterns with every tide.",
+      "footage_query": [
+        "whitsundays aerial",
+        "whitehaven beach",
+        "hill inlet",
+        "turquoise ocean sand",
+        "tropical island aerial"
+      ],
+      "photo_query": {
+        "query": "Whitehaven Beach",
+        "must_contain": "whitehaven",
+        "exclude": []
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 9,
+      "heading": "Visit",
+      "on_screen_text": [
+        "⛵ Boat or seaplane from Airlie Beach",
+        "74 islands to explore 🏝️"
+      ],
+      "narration": "Take a boat or seaplane from Airlie Beach. There are 74 islands to explore.",
+      "footage_query": [
+        "whitsundays aerial",
+        "whitehaven beach",
+        "hill inlet",
+        "turquoise ocean sand",
+        "tropical island aerial"
+      ],
+      "photo_query": {
+        "query": "Whitehaven Beach",
+        "must_contain": "whitehaven",
+        "exclude": []
+      }
+    },
+    {
+      "id": "close",
+      "duration": 5,
+      "heading": "Close",
+      "on_screen_text": [
+        "Australia tour 🇦🇺 continues",
+        "Follow for the next stop 🌍"
+      ],
+      "narration": "Follow for the next stop on our Australia tour.",
+      "footage_query": [
+        "whitsundays aerial",
+        "whitehaven beach",
+        "hill inlet",
+        "turquoise ocean sand",
+        "tropical island aerial"
+      ],
+      "photo_query": {
+        "query": "Whitehaven Beach",
+        "must_contain": "whitehaven",
+        "exclude": []
+      }
+    }
+  ],
+  "title": "🇦🇺 Whitehaven Beach Australia 🏝️ | Sand So Pure It Squeaks | 4K Cinematic Aerial Views #4k",
+  "thumbnail_text": "Sand so pure it SQUEAKS",
+  "description": "Discover Whitehaven Beach, one of the most beautiful beaches on Earth! 🏝️💙\n\nExplore bright white sand, turquoise water and the famous swirling patterns of Hill Inlet in Australia's Whitsunday Islands.\n\nThe sand is about 98% pure silica, so white and fine that it squeaks underfoot and stays cool in the sun. The Whitsundays have 74 islands to explore.\n\nExperience the magic of nature through stunning cinematic aerial views of the islands.\n\n📍 Location: Whitsunday Islands, Queensland, Australia 🇦🇺\n\n🌍 Travel • Nature • Adventure • Wildlife\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Whitsundays #Australia #Queensland #4KTravel #Nature",
+  "tags": [
+    "Whitsundays",
+    "Australia",
+    "Queensland",
+    "WhitehavenBeach",
+    "HillInlet",
+    "AirlieBeach",
+    "TropicalParadise",
+    "BeachVibes",
+    "IslandLife",
+    "OceanViews",
+    "ExploreAustralia",
+    "AustraliaTravel",
+    "TravelTheWorld",
+    "TravelGram",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "WorldWonders",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "CONTENTCREATOR",
+    "MONETIZATION",
+    "CREATOR",
+    "VIRALREELS"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Whitehaven ~98% silica; Hill Inlet; 74 Whitsunday Islands; gateway Airlie Beach",
+      "url": "https://en.wikipedia.org/wiki/Whitehaven_Beach"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-04"
+}
