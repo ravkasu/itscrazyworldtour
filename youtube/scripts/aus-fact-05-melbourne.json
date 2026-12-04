@@ -1,0 +1,193 @@
+{
+  "id": "aus-fact-05-melbourne",
+  "format": "short",
+  "topic": "melbourne",
+  "angle": "Australia tour fact Short: where, one surprising fact, how and when to visit.",
+  "language": "en",
+  "hook": "Australia's FIRST city railway station",
+  "voice": true,
+  "music_mood": "light uplifting",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 4,
+      "heading": "Hook",
+      "on_screen_text": [
+        "Australia's FIRST",
+        "city railway station 🚉"
+      ],
+      "narration": "This was Australia's first city railway station.",
+      "footage_query": [
+        "melbourne city aerial",
+        "flinders street station",
+        "melbourne tram",
+        "hosier lane street art",
+        "melbourne skyline"
+      ],
+      "photo_query": {
+        "query": "Flinders Street Station Melbourne",
+        "must_contain": "flinders",
+        "exclude": []
+      }
+    },
+    {
+      "id": "where",
+      "duration": 6,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Flinders Street Station",
+        "Melbourne, Victoria 🇦🇺"
+      ],
+      "narration": "This is Flinders Street Station in Melbourne.",
+      "footage_query": [
+        "melbourne city aerial",
+        "flinders street station",
+        "melbourne tram",
+        "hosier lane street art",
+        "melbourne skyline"
+      ],
+      "photo_query": {
+        "query": "Flinders Street Station Melbourne",
+        "must_contain": "flinders",
+        "exclude": []
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 9,
+      "heading": "Fact",
+      "on_screen_text": [
+        "Station here since 1854",
+        "Today's building: 1910 🏛️"
+      ],
+      "narration": "Trains have run from here since 1854, and today's golden building opened in 1910.",
+      "footage_query": [
+        "melbourne city aerial",
+        "flinders street station",
+        "melbourne tram",
+        "hosier lane street art",
+        "melbourne skyline"
+      ],
+      "photo_query": {
+        "query": "Flinders Street Station Melbourne",
+        "must_contain": "flinders",
+        "exclude": []
+      }
+    },
+    {
+      "id": "art",
+      "duration": 9,
+      "heading": "Art",
+      "on_screen_text": [
+        "Hosier Lane is across the road 🎨",
+        "Every wall is street art"
+      ],
+      "narration": "Right across the road is Hosier Lane, where every wall is covered in street art.",
+      "footage_query": [
+        "melbourne city aerial",
+        "flinders street station",
+        "melbourne tram",
+        "hosier lane street art",
+        "melbourne skyline"
+      ],
+      "photo_query": {
+        "query": "Flinders Street Station Melbourne",
+        "must_contain": "flinders",
+        "exclude": []
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 8,
+      "heading": "Visit",
+      "on_screen_text": [
+        "🚋 Trams are FREE in the city centre",
+        "Go at night for the lights ✨"
+      ],
+      "narration": "Trams are free inside the city centre, so hop on. Come at night when the station lights up.",
+      "footage_query": [
+        "melbourne city aerial",
+        "flinders street station",
+        "melbourne tram",
+        "hosier lane street art",
+        "melbourne skyline"
+      ],
+      "photo_query": {
+        "query": "Flinders Street Station Melbourne",
+        "must_contain": "flinders",
+        "exclude": []
+      }
+    },
+    {
+      "id": "close",
+      "duration": 5,
+      "heading": "Close",
+      "on_screen_text": [
+        "Australia tour 🇦🇺 continues",
+        "Follow for the next stop 🌍"
+      ],
+      "narration": "Follow for the next stop on our Australia tour.",
+      "footage_query": [
+        "melbourne city aerial",
+        "flinders street station",
+        "melbourne tram",
+        "hosier lane street art",
+        "melbourne skyline"
+      ],
+      "photo_query": {
+        "query": "Flinders Street Station Melbourne",
+        "must_contain": "flinders",
+        "exclude": []
+      }
+    }
+  ],
+  "title": "🇦🇺 Melbourne Australia 🚋 | Australia's First City Railway Station | 4K Cinematic Aerial Views #4k",
+  "thumbnail_text": "Australia's FIRST city railway station",
+  "description": "Discover Melbourne, Australia's cultural capital! 🚋🎨\n\nExplore the golden Flinders Street Station, colourful street-art laneways, historic trams and one of the world's most liveable cities.\n\nTrains have run from Flinders Street since 1854, making it Australia's first city railway station. Across the road, Hosier Lane is covered wall to wall in street art.\n\nExperience the magic of the city through stunning cinematic aerial views.\n\n📍 Location: Melbourne, Victoria, Australia 🇦🇺\n\n🌍 Travel • Nature • Adventure • Wildlife\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Melbourne #Australia #Victoria #4KTravel #Nature",
+  "tags": [
+    "Melbourne",
+    "Australia",
+    "Victoria",
+    "FlindersStreetStation",
+    "HosierLane",
+    "StreetArt",
+    "MelbourneTrams",
+    "CityViews",
+    "Architecture",
+    "CityLife",
+    "ExploreAustralia",
+    "AustraliaTravel",
+    "TravelTheWorld",
+    "TravelGram",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "WorldWonders",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "CONTENTCREATOR",
+    "MONETIZATION",
+    "CREATOR",
+    "VIRALREELS"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "First city railway station 1854; current building 1910",
+      "url": "https://en.wikipedia.org/wiki/Flinders_Street_railway_station"
+    },
+    {
+      "claim": "Free Tram Zone in the CBD",
+      "url": "https://www.ptv.vic.gov.au/tickets/myki/train-tram-bus/free-tram-zone/"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-04"
+}
