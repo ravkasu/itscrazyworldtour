@@ -37,7 +37,7 @@ def probe_duration(path):
     return float(json.loads(out)["format"]["duration"])
 
 
-def pixabay_search(query, key):
+def pixabay_search(query, key, portrait=True):
     r = requests.get("https://pixabay.com/api/videos/", params={
         "key": key, "q": query, "per_page": 20, "safesearch": "true", "order": "popular"}, timeout=30)
     r.raise_for_status()
@@ -49,13 +49,14 @@ def pixabay_search(query, key):
         if v.get("url") and h.get("duration", 0) >= 4:
             portrait = v.get("height", 0) > v.get("width", 1)
             hits.append({"id": h["id"], "url": v["url"], "portrait": portrait, "w": v.get("width"), "h": v.get("height")})
-    hits.sort(key=lambda x: (not x["portrait"], -(x["h"] or 0)))
+    hits.sort(key=lambda x: (x["portrait"] != portrait, -(x["h"] or 0)))
     return hits
 
 
-def pick_clips(script, key, tmp):
+def pick_clips(script, key, tmp, portrait=True, used=None, prefix="clip"):
     """One distinct clip per section, trying that section's queries in order."""
-    used, clips, cache = set(), [], {}
+    used = set() if used is None else used
+    clips, cache = [], {}
     for i, sec in enumerate(script["sections"]):
         queries = sec.get("footage_query") or [script.get("topic", "")]
         # rotate the query list so sections start from different searches
@@ -63,7 +64,7 @@ def pick_clips(script, key, tmp):
         choice = None
         for q in queries:
             if q not in cache:
-                cache[q] = pixabay_search(q, key)
+                cache[q] = pixabay_search(q, key, portrait)
             for hit in cache[q]:
                 if hit["id"] not in used:
                     choice = hit
@@ -75,7 +76,7 @@ def pick_clips(script, key, tmp):
         if not choice:
             raise RuntimeError(f"No Pixabay footage for section {sec['id']} ({queries})")
         used.add(choice["id"])
-        path = tmp / f"clip{i}.mp4"
+        path = tmp / f"{prefix}{i}.mp4"
         with requests.get(choice["url"], stream=True, timeout=120) as r:
             r.raise_for_status()
             with open(path, "wb") as fh:
@@ -95,11 +96,11 @@ def clean(text):
     return re.sub(r"\s+", " ", EMOJI.sub("", text)).strip()
 
 
-def render_section(sec, clip, voice, dur, tmp, i):
+def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300):
     lines = [clean(t) for t in sec.get("on_screen_text", []) if clean(t)]
     vf = [
-        f"scale={W}:{H}:force_original_aspect_ratio=increase",
-        f"crop={W}:{H}",
+        f"scale={w}:{h}:force_original_aspect_ratio=increase",
+        f"crop={w}:{h}",
         f"fps={FPS}",
         "setsar=1",
         "eq=saturation=1.12:contrast=1.04",
@@ -108,8 +109,8 @@ def render_section(sec, clip, voice, dur, tmp, i):
         tf = tmp / f"text{i}_{n}.txt"
         tf.write_text(line, encoding="utf-8")
         base = 72 if n == 0 else 58
-        size = min(base, int(960 / (0.64 * max(len(line), 1))))  # keep long lines inside the frame
-        y = 300 + n * 110
+        size = min(base, int((w - 120) / (0.64 * max(len(line), 1))))  # keep long lines inside the frame
+        y = text_top + n * 110
         vf.append(
             f"drawtext=fontfile={FONT}:textfile={tf}:fontsize={size}:fontcolor=white"
             f":borderw=5:bordercolor=black@0.85:box=1:boxcolor=black@0.35:boxborderw=18"

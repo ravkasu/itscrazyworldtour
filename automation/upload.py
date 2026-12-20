@@ -4,9 +4,15 @@ Needs secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (the channel
 account trendyrocks23 signs in once to make the refresh token).
 Marks each script "uploaded" and records it in youtube/uploads.json.
 
-Usage: python upload.py --dir out [--dry-run]
+Every Short's description also gets a link to the latest long-form tour of
+its country (long-form watch hours are what count for monetization).
+With --long, uploads the weekly tour (out/*.meta.json from longform.py) plus
+its thumbnail, and marks its chapter scripts "in_long".
+
+Usage: python upload.py --dir out [--long] [--dry-run]
 """
 import argparse
+import json
 import os
 import pathlib
 from datetime import datetime, timezone
@@ -31,9 +37,75 @@ def youtube_client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
+def long_link(uploads, country):
+    longs = [u for u in uploads if u.get("format") == "long" and u.get("country") == country]
+    return f"https://youtu.be/{longs[-1]['youtube_id']}" if longs else None
+
+
+def with_tour_link(description, link, country):
+    if not link or link in description:
+        return description
+    line = f"▶️ Watch the full {country} tour in 4K: {link}"
+    head, sep, rest = description.partition("\n\n")
+    return f"{head}\n\n{line}{sep}{rest}" if sep else f"{description}\n\n{line}"
+
+
+def send(yt, body, mp4):
+    from googleapiclient.http import MediaFileUpload
+
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(mp4), mimetype="video/mp4", chunksize=-1, resumable=True))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    return resp["id"]
+
+
+def upload_long(args, yt, uploads, publish_iso):
+    done = {u["script_id"] for u in uploads}
+    for mf in sorted(pathlib.Path(args.dir).glob("*.meta.json")):
+        meta = json.loads(mf.read_text(encoding="utf-8"))
+        if meta["id"] in done:
+            print(f"skip {meta['id']}: already uploaded")
+            continue
+        body = {
+            "snippet": {"title": meta["title"][:100], "description": meta["description"][:5000],
+                        "tags": meta["tags"], "categoryId": TRAVEL_CATEGORY, "defaultLanguage": "en"},
+            "status": {"privacyStatus": "private", "publishAt": publish_iso,
+                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
+        }
+        print(f"{meta['id']}: publish at {publish_iso} | {meta['title']} | {meta['duration']}s")
+        if args.dry_run:
+            continue
+        mp4 = mf.with_name(meta["id"] + ".mp4")
+        vid = send(yt, body, mp4)
+        print(f"  uploaded: https://youtu.be/{vid}")
+        jpg = mf.with_name(meta["id"] + ".jpg")
+        if jpg.exists():
+            from googleapiclient.http import MediaFileUpload
+            try:
+                yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(jpg), mimetype="image/jpeg")).execute()
+                print("  thumbnail set")
+            except Exception as e:  # channel may not be verified for custom thumbnails
+                print(f"::warning::thumbnail not set: {e}")
+        for sid in meta["chapters"]:
+            spath = SCRIPTS / f"{sid}.json"
+            if spath.exists():
+                sc = load_script(spath)
+                sc["in_long"] = meta["id"]
+                save_script(spath, sc)
+        uploads.append({
+            "script_id": meta["id"], "youtube_id": vid, "publish_at": publish_iso, "format": "long",
+            "title": meta["title"], "country": meta["country"], "site_title": meta["site_title"],
+            "on_site": False, "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        })
+        save_uploads(uploads)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default="out")
+    ap.add_argument("--long", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -44,9 +116,9 @@ def main():
         raise SystemExit("No rendered videos found.")
     yt = None if args.dry_run else youtube_client()
     uploads = load_uploads()
+    if args.long:
+        return upload_long(args, yt, uploads, publish_iso)
     done = {u["script_id"] for u in uploads}
-
-    from googleapiclient.http import MediaFileUpload  # noqa: E402 (only needed for real runs)
 
     for mp4 in videos:
         sid = mp4.stem
@@ -58,7 +130,8 @@ def main():
         body = {
             "snippet": {
                 "title": script["title"][:100],
-                "description": script["description"][:5000],
+                "description": with_tour_link(script["description"], long_link(uploads, script.get("country", "Australia")),
+                                              script.get("country", "Australia"))[:5000],
                 "tags": script.get("tags", []),
                 "categoryId": TRAVEL_CATEGORY,
                 "defaultLanguage": script.get("language", "en"),
@@ -73,12 +146,7 @@ def main():
         print(f"{sid}: publish at {publish_iso} | {body['snippet']['title']}")
         if args.dry_run:
             continue
-        req = yt.videos().insert(part="snippet,status", body=body,
-                                 media_body=MediaFileUpload(str(mp4), mimetype="video/mp4", chunksize=-1, resumable=True))
-        resp = None
-        while resp is None:
-            _, resp = req.next_chunk()
-        vid = resp["id"]
+        vid = send(yt, body, mp4)
         print(f"  uploaded: https://youtube.com/shorts/{vid}")
         script.update(status="uploaded", youtube_id=vid, publish_at=publish_iso)
         save_script(spath, script)

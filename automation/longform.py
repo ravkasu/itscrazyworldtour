@@ -1,0 +1,192 @@
+"""Build the weekly long-form country tour (16:9) from the week's Short scripts.
+
+Why: YouTube Partner Program counts long-form watch hours (4,000 in 12 months),
+not Shorts views. Each week this stitches every Short script uploaded since the
+last tour into one horizontal 1920x1080 video with chapters, fresh landscape
+footage (not the Shorts' own clips) and the full narration, then Shorts link
+to it so their viewers move on to watch-time.
+
+Writes out/<id>.mp4 and out/<id>.meta.json (title, description, tags, chapter
+script ids). Exits 0 with ids= "" when there are too few new chapters.
+
+Usage: python longform.py [--country Australia] [--min-chapters 5] [--max-chapters 24]
+"""
+import argparse
+import asyncio
+import json
+import os
+import pathlib
+import tempfile
+from datetime import datetime
+
+from common import IST, SCRIPTS, gh_output, load_script
+from render import clean, pick_clips, pick_music, probe_duration, render_section, run, tts
+
+W, H = 1920, 1080
+FLAGS = {"Australia": "🇦🇺", "Dubai": "🇦🇪", "UAE": "🇦🇪", "India": "🇮🇳"}
+
+
+def country_of(s):
+    return s.get("country") or "Australia"
+
+
+def place_of(s):
+    """'🇦🇺 Melbourne Australia 🚉 | hook | ...' -> 'Melbourne'."""
+    head = s["title"].split("|")[0]
+    head = "".join(ch for ch in head if ch.isascii()).strip()
+    c = country_of(s)
+    return head[: -len(c)].strip() if head.endswith(c) else head
+
+
+def chapters_for(country, min_n, max_n):
+    rows = []
+    for p in sorted(SCRIPTS.glob("*.json")):
+        s = load_script(p)
+        if s.get("format", "short") != "short" or country_of(s) != country:
+            continue
+        if s.get("status") == "uploaded" and not s.get("in_long"):
+            rows.append(s)
+    return rows[:max_n] if len(rows) >= min_n else []
+
+
+def stamp(sec):
+    sec = int(sec)
+    return f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}" if sec >= 3600 else f"{sec // 60}:{sec % 60:02d}"
+
+
+def build_meta(country, chapters, marks, vid_id, total):
+    flag = FLAGS.get(country, "🌍")
+    places = [place_of(s) for s in chapters]
+    n = len(places)
+    title = f"{flag} {country} in 4K 🌏 | {n} Places You Must See | Cinematic Aerial Travel Tour #4k"
+    lines = [
+        f"{flag} {n} of {country}'s most incredible places in one cinematic 4K tour, "
+        f"from {places[0]} to {places[-1]}.",
+        "",
+        "Every stop comes with where it is, a fact most people don't know, and the best time to visit.",
+        "",
+        "⏱️ Chapters",
+    ]
+    lines += [f"{stamp(t)} {name}" for t, name in marks]
+    lines += [
+        "",
+        "Experience the magic of travel from above. Sit back and explore the world with us.",
+        "",
+        f"📍 Location: {', '.join(places)}, {country}",
+        "🌍 Travel • Nature • Adventure • Wildlife",
+        "",
+        "Subscribe to itscrazyworldtour for more incredible destinations around the world!",
+        "",
+        "#travel #4k #viral #travelvlog",
+        f"#{country.lower().replace(' ', '')} #{country.lower().replace(' ', '')}travel "
+        + " ".join("#" + "".join(ch for ch in p.lower() if ch.isalnum()) for p in places[:8]),
+    ]
+    tags = [f"{country} travel", f"{country} 4k", f"{country} tour", f"places to visit in {country}",
+            f"{country} travel guide", f"{country} aerial", "4k travel", "cinematic travel video",
+            "drone footage", "travel documentary", "itscrazyworldtour"]
+    tags += [f"{p} {country}" for p in places]
+    total_len, kept = 0, []
+    for t in tags:  # YouTube caps tags at 500 characters
+        if total_len + len(t) + 1 > 480:
+            break
+        kept.append(t)
+        total_len += len(t) + 1
+    return {
+        "id": vid_id, "format": "long", "country": country, "title": title[:100],
+        "description": "\n".join(lines)[:5000], "tags": kept, "duration": round(total, 1),
+        "chapters": [s["id"] for s in chapters], "places": places,
+        "site_title": f"{country} in 4K: {n} places you must see",
+    }
+
+
+def thumbnail(mp4, jpg, country, n, marks):
+    """1280x720 frame from the first place with big bold text (custom thumbnails lift CTR)."""
+    at = (marks[1][0] + 2) if len(marks) > 1 else 5
+    big = country.upper()
+    small = f"{n} PLACES IN 4K"
+    font = os.environ.get("FONT_FILE", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+    vf = (f"scale=1280:720,eq=saturation=1.3:contrast=1.1,"
+          f"drawtext=fontfile={font}:text='{big}':fontsize={min(170, int(1150 / (0.62 * len(big))))}:fontcolor=yellow"
+          f":borderw=10:bordercolor=black:x=60:y=50,"
+          f"drawtext=fontfile={font}:text='{small}':fontsize=84:fontcolor=white:borderw=8:bordercolor=black:x=64:y=250")
+    run(["ffmpeg", "-y", "-ss", f"{at:.1f}", "-i", str(mp4), "-frames:v", "1", "-vf", vf, "-q:v", "2", str(jpg)])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--country", default="Australia")
+    ap.add_argument("--min-chapters", type=int, default=5)
+    ap.add_argument("--max-chapters", type=int, default=24)
+    ap.add_argument("--out", default="../out")
+    args = ap.parse_args()
+
+    chapters = chapters_for(args.country, args.min_chapters, args.max_chapters)
+    if not chapters:
+        print(f"::notice::Fewer than {args.min_chapters} new {args.country} Shorts since the last tour; nothing to build.")
+        gh_output("ids", "")
+        return
+    key = os.environ["PIXABAY_API_KEY"]
+    vid_id = f"{args.country.lower()[:3]}-long-{datetime.now(IST):%Y%m%d}"
+    out = pathlib.Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+
+    with tempfile.TemporaryDirectory() as t:
+        tmp = pathlib.Path(t)
+        parts, marks, used, clock, k = [], [], set(), 0.0, 0
+        intro = {"id": "intro", "on_screen_text": [f"{args.country} in 4K", f"{len(chapters)} places you must see"],
+                 "narration": f"Here are {len(chapters)} places in {args.country} you have to see at least once. "
+                              f"Stay to the end for the most surprising one.",
+                 "footage_query": [f"{args.country} aerial", f"{args.country} landscape", f"{args.country} drone"]}
+        for n, s in enumerate([{"id": "intro", "sections": [intro]}] + chapters):
+            if n:
+                marks.append((clock, place_of(s)))
+            else:
+                marks.append((0, "Intro"))
+            secs = [x for x in s["sections"] if x.get("narration")]
+            if n:  # chapter title card text on the first section of each place
+                secs = [dict(secs[0], on_screen_text=[f"{n}. {place_of(s)}"] + secs[0].get("on_screen_text", [])[1:2])] + secs[1:]
+            clips = pick_clips({"sections": secs, "topic": place_of(s)}, key, tmp, portrait=False, used=used, prefix=f"c{n}_")
+            for i, sec in enumerate(secs):
+                voice = tmp / f"v{k}.mp3"
+                asyncio.run(tts(sec["narration"], voice))
+                dur = probe_duration(voice) + 0.45
+                parts.append(render_section(sec, clips[i]["path"], voice, dur, tmp, k, w=W, h=H, text_top=760))
+                clock += dur
+                k += 1
+            print(f"chapter {n}: {place_of(s) if n else 'Intro'} ends {stamp(clock)}")
+        outro = {"id": "outro", "on_screen_text": ["Subscribe for the next country", "itscrazyworldtour"],
+                 "narration": "Which one would you visit first? Tell us in the comments, "
+                              "and subscribe to it's crazy world tour for the next country.",
+                 "footage_query": [f"{args.country} sunset aerial", f"{args.country} beach sunset"]}
+        clips = pick_clips({"sections": [outro]}, key, tmp, portrait=False, used=used, prefix="outro")
+        voice = tmp / "vout.mp3"
+        asyncio.run(tts(outro["narration"], voice))
+        dur = probe_duration(voice) + 1.5
+        parts.append(render_section(outro, clips[0]["path"], voice, dur, tmp, k, w=W, h=H, text_top=760))
+        clock += dur
+
+        lst = tmp / "list.txt"
+        lst.write_text("".join(f"file '{p}'\n" for p in parts))
+        joined = tmp / "joined.mp4"
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
+        total = probe_duration(joined)
+        music = pick_music({"id": vid_id})
+        mp4 = out / f"{vid_id}.mp4"
+        if music:
+            run(["ffmpeg", "-y", "-i", str(joined), "-stream_loop", "-1", "-i", str(music), "-filter_complex",
+                 f"[1:a]volume=0.12,afade=t=out:st={max(total - 3, 0):.2f}:d=3[m];"
+                 "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                 "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)])
+        else:
+            run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(mp4)])
+
+    thumbnail(mp4, out / f"{vid_id}.jpg", args.country, len(chapters), marks)
+    meta = build_meta(args.country, chapters, marks, vid_id, total)
+    (out / f"{vid_id}.meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
+    print(f"rendered {mp4} ({stamp(total)}) with {len(chapters)} chapters")
+    gh_output("ids", vid_id)
+
+
+if __name__ == "__main__":
+    main()
