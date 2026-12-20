@@ -48,3 +48,9 @@ In the GitHub mobile app: Profile › Settings › Notifications, make sure **Ac
 - Run now instead of waiting: Actions › Daily Shorts › Run workflow.
 
 Note: the preview videos are public GitHub release files (the repo is public), visible to anyone with the link until they're cleaned up after 7 days.
+
+## Weekly long-form tour (monetization)
+
+The Partner Program counts **long-form watch hours** (4,000 in 12 months), not Shorts views, so Shorts alone won't monetize the channel.
+`weekly-tour.yml` runs every Sunday at 3:30 PM IST. It stitches that week's uploaded Shorts of the current country into one 16:9 tour with chapters, new landscape footage and a thumbnail. It posts a `tour-*` preview release and waits for your Approve on the same `youtube-upload` environment, then schedules the tour for 9:00 AM IST.
+From then on, every new Short's description links to the latest tour of its country, which moves Shorts viewers on to watch time. It needs at least 5 new Shorts. To run it now: Actions → Weekly long-form tour → Run workflow, and set min_chapters lower if needed.

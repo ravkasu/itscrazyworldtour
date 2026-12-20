@@ -1,0 +1,109 @@
+name: Weekly long-form tour
+
+# Monetization: YouTube counts long-form watch hours (not Shorts views) toward
+# the Partner Program. Every Sunday 3:30 PM IST this stitches the week's
+# uploaded Shorts of the current country into one 16:9 tour with chapters and
+# a thumbnail, posts a preview, and after the owner taps Approve uploads it
+# private to go live 9:00 AM IST next morning. Later Shorts link to it.
+on:
+  schedule:
+    - cron: "0 10 * * 0" # Sunday 10:00 UTC = 3:30 PM IST
+  workflow_dispatch:
+    inputs:
+      country:
+        description: "Country"
+        default: "Australia"
+      min_chapters:
+        description: "Build only if at least this many new Shorts"
+        default: "5"
+
+concurrency:
+  group: weekly-tour
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      ids: ${{ steps.build.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: automation/requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r automation/requirements.txt
+      - name: Build the tour
+        id: build
+        working-directory: automation
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: python longform.py --country "${{ inputs.country || 'Australia' }}" --min-chapters "${{ inputs.min_chapters || '5' }}" --out ../out
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outputs.ids != ''
+        with:
+          name: tour
+          path: out/
+          retention-days: 7
+      - name: Post preview you can watch on the phone
+        if: steps.build.outputs.ids != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id="${{ steps.build.outputs.ids }}"
+          tag="tour-$id-${{ github.run_number }}"
+          python - "$id" > notes.md <<'PY'
+          import json, sys
+          m = json.load(open(f"out/{sys.argv[1]}.meta.json"))
+          print("Watch the tour and its thumbnail, then approve the run to schedule it for 9:00 AM IST.\n")
+          print(f"**{m['title']}** ({int(m['duration']) // 60} min {int(m['duration']) % 60} s)\n")
+          print("```\n" + m["description"] + "\n```")
+          PY
+          gh release create "$tag" out/*.mp4 out/*.jpg --prerelease --title "Long tour preview $(TZ=Asia/Kolkata date '+%d %b')" --notes-file notes.md
+          { echo "## Tour ready for review"; echo "Watch: ${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag"; } >> "$GITHUB_STEP_SUMMARY"
+
+  upload:
+    needs: render
+    if: needs.render.outputs.ids != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # Same gate as the daily Shorts: nothing uploads until the owner taps Approve.
+    environment: youtube-upload
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: automation/requirements.txt
+      - run: pip install -r automation/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: tour
+          path: out/
+      - name: Upload to YouTube (private, goes live 9:00 AM IST)
+        working-directory: automation
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python upload.py --long --dir ../out | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Record upload
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain youtube/)" ]; then
+            git config user.name "itscrazyworldtour-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add youtube/
+            git commit -m "Record weekly tour upload"
+            git pull --rebase
+            git push
+          fi
