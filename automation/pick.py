@@ -37,7 +37,11 @@ Rules:
 - narration per section: one true sentence (used later in the long-form tour, not spoken in the Short).
 - footage_query: 5 Pixabay search terms that return real AERIAL/DRONE footage of this exact place
   (place + "aerial", place + "drone", landmark names); fall back to fitting generic aerial terms last.
-- The hook must be a true, surprising fact or superlative. Put a Wikipedia or official URL in "sources".
+- For temples and pilgrim sites: the hook is a short devotional chant or a true superlative
+  (e.g. "Har Har Mahadev 🙏🕉️", "Jai Shri Ram 🚩", "Jai Mata Di 🙏"), the closing question asks viewers to
+  comment the deity's chant, and footage prefers aarti, diyas, bells, ghats and the temple from above.
+  Be respectful; never mock rituals.
+- Otherwise the hook must be a true, surprising fact or superlative. Put a Wikipedia or official URL in "sources".
 - Title, description and tags MUST follow the example's style exactly (flag emoji, "| hook |",
   "4K Cinematic Aerial Views #4k", the fixed lines, the two hashtag lines, 30 tags with place-specific first).
 - status: "ready". contains_synthetic_media: false. music_file: "".
@@ -84,7 +88,8 @@ def next_id(topic):
 def write_with_gemini(topic):
     key = os.environ["GEMINI_API_KEY"]
     if SHORT_STYLE == "aerial":
-        prompt, example = AERIAL_PROMPT, (SCRIPTS.parent / "examples" / "aerial-example.json").read_text(encoding="utf-8")
+        ex = "india-temple-example.json" if topic.lower().startswith("india") else "aerial-example.json"
+        prompt, example = AERIAL_PROMPT, (SCRIPTS.parent / "examples" / ex).read_text(encoding="utf-8")
     else:
         prompt, example = PROMPT, (SCRIPTS / "aus-fact-05-melbourne.json").read_text(encoding="utf-8")
     sid = next_id(topic)

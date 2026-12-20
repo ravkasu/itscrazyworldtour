@@ -12,7 +12,7 @@ on:
     inputs:
       country:
         description: "Country"
-        default: "Australia"
+        default: "India"
       min_chapters:
         description: "Build only if at least this many new Shorts"
         default: "5"
@@ -51,7 +51,7 @@ jobs:
         working-directory: automation
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: python longform.py --country "${{ inputs.country || 'Australia' }}" --min-chapters "${{ inputs.min_chapters || '5' }}" --out ../out
+        run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '5' }}" --out ../out
       - uses: actions/upload-artifact@v4
         if: steps.build.outputs.ids != ''
         with:
