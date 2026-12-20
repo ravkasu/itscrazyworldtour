@@ -1,0 +1,50 @@
+# Daily Shorts on GitHub: one-time setup
+
+After this, GitHub renders 3 Shorts every afternoon (3:00 PM IST). You get a
+notification, watch them, tap **Approve**, and they go live at **9:00 AM IST**
+next morning. Nothing uploads without your approval. No Mac, no Claude.
+
+Do these in your phone's browser (github.com, not the GitHub app, for steps 1–5).
+Keys go only into GitHub Secrets. Never paste them in chat or commit them.
+
+## 1. Pixabay key (stock footage)
+Copy your key from https://pixabay.com/api/docs/ (it's also in the Mac's `.env` as `PIXABAY_API_KEY`).
+Add it at https://github.com/ravkasu/itscrazyworldtour/settings/secrets/actions/new
+- Name: `PIXABAY_API_KEY`  Value: the key
+
+## 2. YouTube sign-in (one time, about 5 minutes)
+In https://console.cloud.google.com, pick the **itscrazyworldtour-uploads** project.
+1. **Google Auth Platform › Audience**: tap **Publish app** (so the sign-in never expires; in Testing it dies every 7 days).
+2. **Clients › Create client**: type **Web application**. Under *Authorized redirect URIs* add
+   `https://developers.google.com/oauthplayground` and create. Copy the **Client ID** and **Client secret**.
+3. Add two secrets (same page as step 1): `YT_CLIENT_ID` and `YT_CLIENT_SECRET`.
+4. Open https://developers.google.com/oauthplayground
+   - Gear icon (top right) › tick **Use your own OAuth credentials** › paste the Client ID and secret.
+   - Step 1 box: type `https://www.googleapis.com/auth/youtube.upload` › **Authorize APIs**.
+   - Sign in as **trendyrocks23**, choose the **Itscrazyworldtour** channel. On "Google hasn't verified this app" tap **Advanced › Go to … (unsafe)** (it's your own app) › Continue.
+   - Step 2: **Exchange authorization code for tokens**. Copy the **Refresh token**.
+5. Add secret `YT_REFRESH_TOKEN` with that value.
+
+## 3. Your Approve button
+https://github.com/ravkasu/itscrazyworldtour/settings/environments/new
+- Name: `youtube-upload` › Configure
+- Tick **Required reviewers**, add `ravkasu`, **Save protection rules**.
+
+In the GitHub mobile app: Profile › Settings › Notifications, make sure **Actions** / deployment reviews are on.
+
+## 4. Optional
+- **Music**: upload 2–3 safe library tracks (Pixabay / YouTube Audio Library mp3) to `youtube/music/`
+  (repo › youtube › music › Add file › Upload files). Without music the Shorts have voice only.
+- **Auto-written scripts**: free key from https://aistudio.google.com/apikey as secret `GEMINI_API_KEY`.
+  Then the job writes new scripts itself from `youtube/topics.txt` when the queue runs low.
+  Without it, only the ready scripts in `youtube/scripts/` are used.
+
+## Daily use
+- 3:00 PM IST: notification "Review pending deployment". Open it, tap the **Watch** link in the summary to see the 3 Shorts.
+- Tap **Review deployments › youtube-upload › Approve and deploy**. They upload private and go live 9:00 AM IST.
+- Don't like them? **Reject**. Nothing uploads; the same scripts come back tomorrow (edit or delete them first).
+- 9:30 AM IST: the website's Videos page gets the new Shorts automatically.
+- Change topics: edit `youtube/topics.txt` (one `Country: Place` per line, top goes first).
+- Run now instead of waiting: Actions › Daily Shorts › Run workflow.
+
+Note: the preview videos are public GitHub release files (the repo is public), visible to anyone with the link until they're cleaned up after 7 days.
