@@ -1,0 +1,123 @@
+{
+  "id": "aus-fact-05-melbourne-20s",
+  "format": "short",
+  "topic": "melbourne",
+  "angle": "20-second test: 2-second hook, one big fact, one bonus fact, loop-friendly close.",
+  "language": "en",
+  "hook": "This ride costs $0",
+  "voice": true,
+  "music_mood": "light uplifting",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 2,
+      "heading": "Hook",
+      "on_screen_text": [
+        "This ride costs $0 🚋"
+      ],
+      "narration": "This ride costs zero dollars.",
+      "footage_query": [
+        "melbourne tram",
+        "melbourne city"
+      ]
+    },
+    {
+      "id": "fact",
+      "duration": 6,
+      "heading": "Fact",
+      "on_screen_text": [
+        "World's BIGGEST tram network",
+        "Melbourne, Australia 🇦🇺"
+      ],
+      "narration": "Melbourne has the biggest tram network on Earth, and in the city centre it's free.",
+      "footage_query": [
+        "melbourne city aerial",
+        "melbourne skyline",
+        "melbourne tram"
+      ]
+    },
+    {
+      "id": "bonus",
+      "duration": 7,
+      "heading": "Bonus",
+      "on_screen_text": [
+        "Flinders Street Station",
+        "Australia's 1st city station · 1854"
+      ],
+      "narration": "Hop off at Flinders Street, Australia's first city railway station, running since 1854.",
+      "footage_query": [
+        "flinders street station",
+        "melbourne city",
+        "melbourne skyline"
+      ]
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "heading": "Close",
+      "on_screen_text": [
+        "Next stop? 🌍",
+        "Follow the Australia tour 🇦🇺"
+      ],
+      "narration": "Where should we ride next? Follow the tour.",
+      "footage_query": [
+        "melbourne city night",
+        "melbourne skyline",
+        "melbourne city aerial"
+      ]
+    }
+  ],
+  "title": "🇦🇺 Melbourne Australia 🚋 | The Free Ride on the World's Biggest Tram Network | 4K Cinematic Aerial Views #4k",
+  "thumbnail_text": "This ride costs $0",
+  "description": "This ride in Australia costs $0! 🚋✨\n\nMelbourne runs the biggest tram network in the world, and inside the city centre every tram ride is free. Hop off at the golden Flinders Street Station, Australia's first city railway station.\n\nMelbourne sits in Victoria in south-east Australia, and trains have run from Flinders Street since 1854.\n\nExperience the magic of the city through stunning cinematic aerial views.\n\n📍 Location: Melbourne, Victoria, Australia 🇦🇺\n\n🌍 Travel • Nature • Adventure • Wildlife\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Melbourne #Australia #Victoria #4KTravel #Nature",
+  "tags": [
+    "MelbourneTrams",
+    "FreeTramZone",
+    "Melbourne",
+    "Australia",
+    "Victoria",
+    "FlindersStreetStation",
+    "HosierLane",
+    "StreetArt",
+    "CityViews",
+    "Architecture",
+    "CityLife",
+    "ExploreAustralia",
+    "AustraliaTravel",
+    "TravelTheWorld",
+    "TravelGram",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "WorldWonders",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "CONTENTCREATOR",
+    "MONETIZATION",
+    "CREATOR"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Largest urban tram network in the world",
+      "url": "https://en.wikipedia.org/wiki/Trams_in_Melbourne"
+    },
+    {
+      "claim": "Free Tram Zone in the CBD",
+      "url": "https://www.ptv.vic.gov.au/tickets/myki/train-tram-bus/free-tram-zone/"
+    },
+    {
+      "claim": "First city railway station, 1854",
+      "url": "https://en.wikipedia.org/wiki/Flinders_Street_railway_station"
+    }
+  ],
+  "status": "sample",
+  "created_at": "2026-12-20"
+}
