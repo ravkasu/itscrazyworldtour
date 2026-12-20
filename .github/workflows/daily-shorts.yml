@@ -49,7 +49,7 @@ jobs:
         working-directory: automation
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python pick.py --count "${{ inputs.count || '3' }}"
+        run: SHORT_STYLE="${{ vars.SHORT_STYLE || 'aerial' }}" python pick.py --count "${{ inputs.count || '3' }}"
 
       - name: Save newly written scripts
         run: |

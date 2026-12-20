@@ -54,3 +54,8 @@ Note: the preview videos are public GitHub release files (the repo is public), v
 The Partner Program counts **long-form watch hours** (4,000 in 12 months), not Shorts views, so Shorts alone won't monetize the channel.
 `weekly-tour.yml` runs every Sunday at 3:30 PM IST. It stitches that week's uploaded Shorts of the current country into one 16:9 tour with chapters, new landscape footage and a thumbnail. It posts a `tour-*` preview release and waits for your Approve on the same `youtube-upload` environment, then schedules the tour for 9:00 AM IST.
 From then on, every new Short's description links to the latest tour of its country, which moves Shorts viewers on to watch time. It needs at least 5 new Shorts. To run it now: Actions → Weekly long-form tour → Run workflow, and set min_chapters lower if needed.
+
+## Short style: viral aerial (default)
+
+The channel's 1M+ view hits (Amarnath and the other temple aerials) are ~10-13 s vertical 4K aerials with music, one hook line and no talking. New scripts now default to that style (`"style": "aerial"`, example in `youtube/examples/aerial-example.json`). Each section still carries one true sentence of narration, which the weekly long tour uses. Set the repo variable `SHORT_STYLE=fact` to go back to 40 s narrated fact Shorts.
+**Music matters for this style:** put 5-10 royalty-free mp3s (YouTube Audio Library, epic or cinematic) in `youtube/music/`. Without music, only the hook line is spoken.

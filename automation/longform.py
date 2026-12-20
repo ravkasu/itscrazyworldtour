@@ -148,7 +148,7 @@ def main():
             clips = pick_clips({"sections": secs, "topic": place_of(s)}, key, tmp, portrait=False, used=used, prefix=f"c{n}_")
             for i, sec in enumerate(secs):
                 voice = tmp / f"v{k}.mp3"
-                asyncio.run(tts(sec["narration"], voice))
+                voice = tts(sec["narration"], voice)
                 dur = probe_duration(voice) + 0.45
                 parts.append(render_section(sec, clips[i]["path"], voice, dur, tmp, k, w=W, h=H, text_top=760))
                 clock += dur
@@ -160,7 +160,7 @@ def main():
                  "footage_query": [f"{args.country} sunset aerial", f"{args.country} beach sunset"]}
         clips = pick_clips({"sections": [outro]}, key, tmp, portrait=False, used=used, prefix="outro")
         voice = tmp / "vout.mp3"
-        asyncio.run(tts(outro["narration"], voice))
+        voice = tts(outro["narration"], voice)
         dur = probe_duration(voice) + 1.5
         parts.append(render_section(outro, clips[0]["path"], voice, dur, tmp, k, w=W, h=H, text_top=760))
         clock += dur
