@@ -36,6 +36,14 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -r automation/requirements.txt
 
+      - name: Download backup voice (used if the Edge voice is refused)
+        run: |
+          mkdir -p ~/piper
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high
+          curl -sSfL -o ~/piper/en_US-ryan-high.onnx "$base/en_US-ryan-high.onnx"
+          curl -sSfL -o ~/piper/en_US-ryan-high.onnx.json "$base/en_US-ryan-high.onnx.json"
+          echo "PIPER_MODEL=$HOME/piper/en_US-ryan-high.onnx" >> "$GITHUB_ENV"
+
       - name: Pick next Shorts (writes new scripts from topics.txt if needed)
         id: pick
         working-directory: automation

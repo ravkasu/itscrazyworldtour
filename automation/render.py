@@ -14,7 +14,9 @@ import pathlib
 import random
 import re
 import subprocess
+import sys
 import tempfile
+import time
 
 import requests
 
@@ -86,9 +88,35 @@ def pick_clips(script, key, tmp):
     return clips
 
 
-async def tts(text, path):
+EDGE_VOICES = [VOICE] + [v for v in ("en-US-GuyNeural", "en-US-ChristopherNeural") if v != VOICE]
+PIPER_MODEL = os.environ.get("PIPER_MODEL", "")
+
+
+async def edge_say(text, path, voice):
     import edge_tts
-    await edge_tts.Communicate(text, VOICE, rate="+4%").save(str(path))
+    await edge_tts.Communicate(text, voice, rate="+4%").save(str(path))
+
+
+def tts(text, path):
+    """Edge voice first; GitHub runner IPs sometimes get refused, so fall back
+    to an offline Piper voice. Returns the audio file written."""
+    for n, voice in enumerate(EDGE_VOICES):
+        try:
+            asyncio.run(edge_say(text, path, voice))
+            if path.exists() and path.stat().st_size > 1000:
+                return path
+        except Exception as e:  # noqa: BLE001
+            print(f"  edge-tts {voice} failed: {type(e).__name__}")
+            time.sleep(3 * (n + 1))
+    if not PIPER_MODEL:
+        raise RuntimeError("edge-tts failed and PIPER_MODEL is not set")
+    wav = path.with_suffix(".wav")
+    txt = path.with_suffix(".txt")
+    txt.write_text(text, encoding="utf-8")
+    subprocess.run([sys.executable, "-m", "piper", "-m", PIPER_MODEL, "-i", str(txt), "-f", str(wav),
+                    "--length-scale", "0.95"], check=True, capture_output=True)
+    print("  used Piper fallback voice")
+    return wav
 
 
 def clean(text):
@@ -153,7 +181,7 @@ def render(script_id, out):
             voice, dur = None, float(sec.get("duration", 6))
             if script.get("voice", True) and sec.get("narration"):
                 voice = tmp / f"voice{i}.mp3"
-                asyncio.run(tts(sec["narration"], voice))
+                voice = tts(sec["narration"], voice)
                 dur = max(dur, probe_duration(voice) + 0.35)
             parts.append(render_section(sec, clips[i]["path"], voice, dur, tmp, i))
         lst = tmp / "list.txt"
