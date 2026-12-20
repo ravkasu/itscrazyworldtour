@@ -3,3 +3,7 @@ dist/
 .astro/
 .DS_Store
 .env
+out/
+picked.txt
+notes.md
+__pycache__/

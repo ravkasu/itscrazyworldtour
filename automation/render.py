@@ -1,0 +1,191 @@
+"""Render one vertical 1080x1920 Short from a script JSON.
+
+Footage: Pixabay video API (PIXABAY_API_KEY). Voice: edge-tts. Music: a file
+from youtube/music/ (the script's music_file if present, else any). Text:
+each section's on_screen_text, burned in with ffmpeg drawtext.
+
+Usage: python render.py <script-id> --out out/<id>.mp4
+"""
+import argparse
+import asyncio
+import json
+import os
+import pathlib
+import random
+import re
+import subprocess
+import tempfile
+
+import requests
+
+from common import MUSIC, SCRIPTS, load_script
+
+W, H, FPS = 1080, 1920, 30
+VOICE = os.environ.get("TTS_VOICE", "en-US-AndrewNeural")
+FONT = os.environ.get("FONT_FILE", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+EMOJI = re.compile("[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F\u200D\u2B50\u2B06\u2194-\u21FF]")
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def probe_duration(path):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)],
+        check=True, capture_output=True, text=True).stdout
+    return float(json.loads(out)["format"]["duration"])
+
+
+def pixabay_search(query, key):
+    r = requests.get("https://pixabay.com/api/videos/", params={
+        "key": key, "q": query, "per_page": 20, "safesearch": "true", "order": "popular"}, timeout=30)
+    r.raise_for_status()
+    hits = []
+    for h in r.json().get("hits", []):
+        v = h["videos"].get("large") or {}
+        if not v.get("url"):
+            v = h["videos"].get("medium") or {}
+        if v.get("url") and h.get("duration", 0) >= 4:
+            portrait = v.get("height", 0) > v.get("width", 1)
+            hits.append({"id": h["id"], "url": v["url"], "portrait": portrait, "w": v.get("width"), "h": v.get("height")})
+    hits.sort(key=lambda x: (not x["portrait"], -(x["h"] or 0)))
+    return hits
+
+
+def pick_clips(script, key, tmp):
+    """One distinct clip per section, trying that section's queries in order."""
+    used, clips, cache = set(), [], {}
+    for i, sec in enumerate(script["sections"]):
+        queries = sec.get("footage_query") or [script.get("topic", "")]
+        # rotate the query list so sections start from different searches
+        queries = queries[i % len(queries):] + queries[: i % len(queries)]
+        choice = None
+        for q in queries:
+            if q not in cache:
+                cache[q] = pixabay_search(q, key)
+            for hit in cache[q]:
+                if hit["id"] not in used:
+                    choice = hit
+                    break
+            if choice:
+                break
+        if not choice:  # reuse a clip rather than fail
+            choice = next(h for q in cache for h in cache[q]) if any(cache.values()) else None
+        if not choice:
+            raise RuntimeError(f"No Pixabay footage for section {sec['id']} ({queries})")
+        used.add(choice["id"])
+        path = tmp / f"clip{i}.mp4"
+        with requests.get(choice["url"], stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(path, "wb") as fh:
+                for chunk in r.iter_content(1 << 20):
+                    fh.write(chunk)
+        clips.append({"path": path, "pixabay_id": choice["id"]})
+        print(f"  section {sec['id']}: pixabay video {choice['id']}")
+    return clips
+
+
+async def tts(text, path):
+    import edge_tts
+    await edge_tts.Communicate(text, VOICE, rate="+4%").save(str(path))
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", EMOJI.sub("", text)).strip()
+
+
+def render_section(sec, clip, voice, dur, tmp, i):
+    lines = [clean(t) for t in sec.get("on_screen_text", []) if clean(t)]
+    vf = [
+        f"scale={W}:{H}:force_original_aspect_ratio=increase",
+        f"crop={W}:{H}",
+        f"fps={FPS}",
+        "setsar=1",
+        "eq=saturation=1.12:contrast=1.04",
+    ]
+    for n, line in enumerate(lines[:3]):
+        tf = tmp / f"text{i}_{n}.txt"
+        tf.write_text(line, encoding="utf-8")
+        base = 72 if n == 0 else 58
+        size = min(base, int(960 / (0.64 * max(len(line), 1))))  # keep long lines inside the frame
+        y = 300 + n * 110
+        vf.append(
+            f"drawtext=fontfile={FONT}:textfile={tf}:fontsize={size}:fontcolor=white"
+            f":borderw=5:bordercolor=black@0.85:box=1:boxcolor=black@0.35:boxborderw=18"
+            f":x=(w-text_w)/2:y={y}:alpha='min(1,t/0.35)'"
+        )
+    out = tmp / f"sec{i}.mp4"
+    cmd = ["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip)]
+    if voice:
+        cmd += ["-i", str(voice)]
+    else:
+        cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+    cmd += [
+        "-filter_complex",
+        f"[0:v]{','.join(vf)}[v];[1:a]aresample=44100,aformat=channel_layouts=stereo,apad[a]",
+        "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", str(out),
+    ]
+    run(cmd)
+    return out
+
+
+def pick_music(script):
+    want = script.get("music_file")
+    if want and (MUSIC / want).exists():
+        return MUSIC / want
+    files = sorted(MUSIC.glob("*.mp3")) + sorted(MUSIC.glob("*.m4a"))
+    return random.Random(script["id"]).choice(files) if files else None
+
+
+def render(script_id, out):
+    script = load_script(SCRIPTS / f"{script_id}.json")
+    key = os.environ["PIXABAY_API_KEY"]
+    out = pathlib.Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as t:
+        tmp = pathlib.Path(t)
+        clips = pick_clips(script, key, tmp)
+        parts = []
+        for i, sec in enumerate(script["sections"]):
+            voice, dur = None, float(sec.get("duration", 6))
+            if script.get("voice", True) and sec.get("narration"):
+                voice = tmp / f"voice{i}.mp3"
+                asyncio.run(tts(sec["narration"], voice))
+                dur = max(dur, probe_duration(voice) + 0.35)
+            parts.append(render_section(sec, clips[i]["path"], voice, dur, tmp, i))
+        lst = tmp / "list.txt"
+        lst.write_text("".join(f"file '{p}'\n" for p in parts))
+        joined = tmp / "joined.mp4"
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
+        total = probe_duration(joined)
+        music = pick_music(script)
+        if music:
+            fade = max(total - 1.5, 0)
+            run(["ffmpeg", "-y", "-i", str(joined), "-stream_loop", "-1", "-i", str(music),
+                 "-filter_complex",
+                 f"[1:a]volume=0.16,afade=t=in:d=0.5,afade=t=out:st={fade:.2f}:d=1.5[m];"
+                 f"[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                 "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)])
+        else:
+            print("::warning::No music in youtube/music/, rendering with voice only.")
+            run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(out)])
+    meta = {"id": script_id, "duration": round(total, 1), "music": music.name if music else None,
+            "pixabay_ids": [c["pixabay_id"] for c in clips]}
+    out.with_suffix(".json").write_text(json.dumps(meta, indent=2))
+    print(f"rendered {out} ({total:.1f}s)")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("script_id")
+    ap.add_argument("--out", required=True)
+    a = ap.parse_args()
+    try:
+        render(a.script_id, a.out)
+    except subprocess.CalledProcessError as e:
+        print(e.stderr.decode(errors="replace")[-3000:])
+        raise

@@ -1,0 +1,33 @@
+# Topic queue for the daily Shorts. One topic per line: "Country: Place".
+# The daily job takes topics from the top when fewer than 3 scripts are ready
+# (needs the GEMINI_API_KEY secret). Edit freely from the GitHub app.
+Australia: Great Ocean Road
+Australia: Uluru at sunrise
+Australia: Sydney Opera House
+Australia: Kangaroo Island
+Australia: Daintree Rainforest
+Australia: Fraser Island (K'gari)
+Australia: Hobart and Mount Wellington, Tasmania
+Australia: Cradle Mountain, Tasmania
+Australia: Kakadu National Park
+Australia: Pinnacles Desert
+Australia: Lake Hillier, the pink lake
+Australia: Gold Coast
+Australia: Byron Bay
+Australia: Perth and Rottnest Island quokkas
+Australia: Wave Rock
+Australia: Karijini National Park
+Australia: Margaret River
+Australia: Canberra
+Australia: Adelaide and Barossa Valley
+Australia: Coober Pedy underground town
+Australia: Kimberley and Horizontal Falls
+Australia: Shark Bay
+Australia: Ningaloo Reef whale sharks
+Australia: Port Douglas
+Australia: Jervis Bay
+Australia: Lord Howe Island
+Australia: Grampians
+Australia: Phillip Island penguin parade
+Australia: Brisbane
+Australia: Darwin
