@@ -176,7 +176,11 @@ def render(script_id, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
-        clips = pick_clips(script, key, tmp)
+        # Reusing the same stock clip across Shorts is what gets channels flagged as
+        # "inauthentic / mass-produced"; skip every clip an uploaded Short already used.
+        used_file = SCRIPTS.parent / "used_clips.json"
+        seen = set(json.loads(used_file.read_text())) if used_file.exists() else set()
+        clips = pick_clips(script, key, tmp, used=seen)
         parts = []
         aerial = script.get("style") == "aerial"
         music = pick_music(script)

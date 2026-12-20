@@ -58,12 +58,19 @@ def build_meta(country, chapters, marks, vid_id, total):
     flag = FLAGS.get(country, "🌍")
     places = [place_of(s) for s in chapters]
     n = len(places)
-    title = f"{flag} {country} in 4K 🌏 | {n} Places You Must See | Cinematic Aerial Travel Tour #4k"
+    sacred = country == "India"
+    if sacred:
+        title = f"{flag} {n} Most Sacred Temples of India in 4K 🕉️ | Divine Aerial Yatra 🙏 #4k"
+    else:
+        title = f"{flag} {country} in 4K 🌏 | {n} Places You Must See | Cinematic Aerial Travel Tour #4k"
     lines = [
-        f"{flag} {n} of {country}'s most incredible places in one cinematic 4K tour, "
-        f"from {places[0]} to {places[-1]}.",
+        (f"{flag} A divine 4K aerial yatra to {n} of India's most sacred temples and pilgrim sites, "
+         f"from {places[0]} to {places[-1]}. 🙏" if sacred else
+         f"{flag} {n} of {country}'s most incredible places in one cinematic 4K tour, "
+         f"from {places[0]} to {places[-1]}."),
         "",
-        "Every stop comes with where it is, a fact most people don't know, and the best time to visit.",
+        ("Every stop comes with its story, where it is and the best time for darshan." if sacred else
+         "Every stop comes with where it is, a fact most people don't know, and the best time to visit."),
         "",
         "⏱️ Chapters",
     ]
@@ -78,10 +85,16 @@ def build_meta(country, chapters, marks, vid_id, total):
         "Subscribe to itscrazyworldtour for more incredible destinations around the world!",
         "",
         "#travel #4k #viral #travelvlog",
-        f"#{country.lower().replace(' ', '')} #{country.lower().replace(' ', '')}travel "
+        ("#harharmahadev #incredibleindia #temple " if sacred else "")
+        + f"#{country.lower().replace(' ', '')} #{country.lower().replace(' ', '')}travel "
         + " ".join("#" + "".join(ch for ch in p.lower() if ch.isalnum()) for p in places[:8]),
     ]
-    tags = [f"{country} travel", f"{country} 4k", f"{country} tour", f"places to visit in {country}",
+    if sacred:
+        tags = ["Indian temples", "sacred temples of India", "temple aerial 4k", "Jyotirlinga", "Har Har Mahadev",
+                "pilgrimage India", "spiritual India", "yatra", "Incredible India", "itscrazyworldtour"]
+    else:
+        tags = []
+    tags += [f"{country} travel", f"{country} 4k", f"{country} tour", f"places to visit in {country}",
             f"{country} travel guide", f"{country} aerial", "4k travel", "cinematic travel video",
             "drone footage", "travel documentary", "itscrazyworldtour"]
     tags += [f"{p} {country}" for p in places]
@@ -95,15 +108,15 @@ def build_meta(country, chapters, marks, vid_id, total):
         "id": vid_id, "format": "long", "country": country, "title": title[:100],
         "description": "\n".join(lines)[:5000], "tags": kept, "duration": round(total, 1),
         "chapters": [s["id"] for s in chapters], "places": places,
-        "site_title": f"{country} in 4K: {n} places you must see",
+        "site_title": f"{n} sacred temples of India in 4K" if sacred else f"{country} in 4K: {n} places you must see",
     }
 
 
 def thumbnail(mp4, jpg, country, n, marks):
     """1280x720 frame from the first place with big bold text (custom thumbnails lift CTR)."""
     at = (marks[1][0] + 2) if len(marks) > 1 else 5
-    big = country.upper()
-    small = f"{n} PLACES IN 4K"
+    big = "SACRED INDIA" if country == "India" else country.upper()
+    small = f"{n} TEMPLES IN 4K" if country == "India" else f"{n} PLACES IN 4K"
     font = os.environ.get("FONT_FILE", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
     vf = (f"scale=1280:720,eq=saturation=1.3:contrast=1.1,"
           f"drawtext=fontfile={font}:text='{big}':fontsize={min(170, int(1150 / (0.62 * len(big))))}:fontcolor=yellow"
@@ -133,10 +146,16 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
         parts, marks, used, clock, k = [], [], set(), 0.0, 0
-        intro = {"id": "intro", "on_screen_text": [f"{args.country} in 4K", f"{len(chapters)} places you must see"],
-                 "narration": f"Here are {len(chapters)} places in {args.country} you have to see at least once. "
-                              f"Stay to the end for the most surprising one.",
-                 "footage_query": [f"{args.country} aerial", f"{args.country} landscape", f"{args.country} drone"]}
+        sacred = args.country == "India"
+        intro = {"id": "intro",
+                 "on_screen_text": ([f"{len(chapters)} sacred temples", "of India in 4K 🙏"] if sacred
+                                    else [f"{args.country} in 4K", f"{len(chapters)} places you must see"]),
+                 "narration": (f"Join us on a divine aerial yatra to {len(chapters)} of India's most sacred temples. "
+                               "Stay to the end for the most breathtaking one." if sacred else
+                               f"Here are {len(chapters)} places in {args.country} you have to see at least once. "
+                               f"Stay to the end for the most surprising one."),
+                 "footage_query": (["india temple aerial", "ganga aarti", "varanasi ghats", "hindu temple"] if sacred else
+                                   [f"{args.country} aerial", f"{args.country} landscape", f"{args.country} drone"])}
         for n, s in enumerate([{"id": "intro", "sections": [intro]}] + chapters):
             if n:
                 marks.append((clock, place_of(s)))
