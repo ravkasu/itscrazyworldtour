@@ -176,16 +176,24 @@ def render(script_id, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
-        # Don't reuse a clip another Short in the same batch already used.
+        # Never reuse a stock clip: not one an uploaded Short used (repeats get channels
+        # flagged as "inauthentic / mass-produced"), nor one another Short in this batch used.
+        hist = SCRIPTS.parent / "used_clips.json"
+        used = set(json.loads(hist.read_text())) if hist.exists() else set()
         used_file = out.parent / ".used_pixabay_ids"
-        used = set(used_file.read_text().split()) if used_file.exists() else set()
-        used = {int(x) for x in used if x.isdigit()}
+        if used_file.exists():
+            used |= {int(x) for x in used_file.read_text().split() if x.isdigit()}
         clips = pick_clips(script, key, tmp, used=used)
         used_file.write_text("\n".join(str(x) for x in sorted(used)) + "\n")
         parts = []
+        aerial = script.get("style") == "aerial"
+        music = pick_music(script)
         for i, sec in enumerate(script["sections"]):
             voice, dur = None, float(sec.get("duration", 6))
-            if script.get("voice", True) and sec.get("narration"):
+            # "aerial" = the channel's viral format (Amarnath 1M+): ~12 s of pure 4K aerial
+            # footage, music, one hook line, no narration. Without music, only the hook is spoken.
+            speak = (not music and i == 0) if aerial else script.get("voice", True)
+            if speak and sec.get("narration"):
                 voice = tmp / f"voice{i}.mp3"
                 voice = tts(sec["narration"], voice)
                 dur = max(dur, probe_duration(voice) + 0.35)
@@ -195,12 +203,11 @@ def render(script_id, out):
         joined = tmp / "joined.mp4"
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
         total = probe_duration(joined)
-        music = pick_music(script)
         if music:
             fade = max(total - 1.5, 0)
             run(["ffmpeg", "-y", "-i", str(joined), "-stream_loop", "-1", "-i", str(music),
                  "-filter_complex",
-                 f"[1:a]volume=0.16,afade=t=in:d=0.5,afade=t=out:st={fade:.2f}:d=1.5[m];"
+                 f"[1:a]volume={0.6 if aerial else 0.16},afade=t=in:d=0.5,afade=t=out:st={fade:.2f}:d=1.5[m];"
                  f"[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
                  "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                  "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)])

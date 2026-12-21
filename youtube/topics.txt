@@ -1,33 +1,75 @@
 # Topic queue for the daily Shorts. One topic per line: "Country: Place".
 # The daily job takes topics from the top when fewer than 3 scripts are ready
 # (needs the GEMINI_API_KEY secret). Edit freely from the GitHub app.
-Australia: Great Ocean Road
-Australia: Uluru at sunrise
-Australia: Sydney Opera House
-Australia: Kangaroo Island
-Australia: Daintree Rainforest
-Australia: Fraser Island (K'gari)
-Australia: Hobart and Mount Wellington, Tasmania
-Australia: Cradle Mountain, Tasmania
-Australia: Kakadu National Park
-Australia: Pinnacles Desert
-Australia: Lake Hillier, the pink lake
-Australia: Gold Coast
-Australia: Byron Bay
-Australia: Perth and Rottnest Island quokkas
-Australia: Wave Rock
-Australia: Karijini National Park
-Australia: Margaret River
-Australia: Canberra
-Australia: Adelaide and Barossa Valley
-Australia: Coober Pedy underground town
-Australia: Kimberley and Horizontal Falls
-Australia: Shark Bay
-Australia: Ningaloo Reef whale sharks
-Australia: Port Douglas
-Australia: Jervis Bay
-Australia: Lord Howe Island
-Australia: Grampians
-Australia: Phillip Island penguin parade
-Australia: Brisbane
-Australia: Darwin
+# 20 Dec: switched to Indian temples and pilgrim sites (all 9.0k November subs came
+# from temple Shorts; Ganga Aarti is the most remixed). Already on the channel, so not
+# repeated here: Amarnath, Kedarnath, Kashi Vishwanath, Mahakaleshwar, Mallikarjuna, Somnath,
+# Baidyanath, Trimbakeshwar, Bhimashankar, Kalika Mata, Ganga Aarti Varanasi, Ayodhya,
+# Statue of Unity, Char Dham.
+India: Har Ki Pauri Ganga Aarti, Haridwar
+India: Tungnath, the world's highest Shiva temple
+India: Golden Temple, Amritsar
+India: Omkareshwar Jyotirlinga on its Om-shaped island
+India: Tirumala Tirupati Balaji Temple
+India: Vaishno Devi Temple, Trikuta hills
+India: Rameshwaram Ramanathaswamy Temple corridor
+India: Triveni Ghat Ganga Aarti, Rishikesh
+India: Badrinath Temple
+India: Kailasa Temple, Ellora (carved from one rock)
+India: Meenakshi Amman Temple, Madurai
+India: Jagannath Temple, Puri
+India: Nageshwar Jyotirlinga and its giant Shiva statue, Dwarka
+India: Kamakhya Temple, Guwahati
+India: Dev Deepawali on the ghats of Varanasi
+India: Grishneshwar Jyotirlinga
+India: Konark Sun Temple
+India: Prem Mandir, Vrindavan at night
+India: Dwarkadhish Temple, Dwarka
+India: Brihadeeswarar Temple, Thanjavur
+India: Yadadri Lakshmi Narasimha Temple, Telangana
+India: Gangotri Temple and the Ganga's source
+India: Hemkund Sahib, Himalayas
+India: Akshardham Temple, Delhi
+India: Virupaksha Temple, Hampi
+India: Srikalahasti Temple, Andhra Pradesh
+India: Siddhivinayak Temple, Mumbai
+India: Karni Mata Temple, Deshnoke
+India: Sri Ranganathaswamy Temple, Srirangam
+India: Yamunotri Temple
+India: Padmanabhaswamy Temple, Thiruvananthapuram
+India: Bhadrachalam Sita Ramachandra Temple
+India: Modhera Sun Temple, Gujarat
+India: Vivekananda Rock Memorial, Kanyakumari
+India: Khajuraho temples
+
+# Australia, paused (remove the leading '# ' to bring a line back):
+# Australia: Great Ocean Road
+# Australia: Uluru at sunrise
+# Australia: Sydney Opera House
+# Australia: Kangaroo Island
+# Australia: Daintree Rainforest
+# Australia: Fraser Island (K'gari)
+# Australia: Hobart and Mount Wellington, Tasmania
+# Australia: Cradle Mountain, Tasmania
+# Australia: Kakadu National Park
+# Australia: Pinnacles Desert
+# Australia: Lake Hillier, the pink lake
+# Australia: Gold Coast
+# Australia: Byron Bay
+# Australia: Perth and Rottnest Island quokkas
+# Australia: Wave Rock
+# Australia: Karijini National Park
+# Australia: Margaret River
+# Australia: Canberra
+# Australia: Adelaide and Barossa Valley
+# Australia: Coober Pedy underground town
+# Australia: Kimberley and Horizontal Falls
+# Australia: Shark Bay
+# Australia: Ningaloo Reef whale sharks
+# Australia: Port Douglas
+# Australia: Jervis Bay
+# Australia: Lord Howe Island
+# Australia: Grampians
+# Australia: Phillip Island penguin parade
+# Australia: Brisbane
+# Australia: Darwin

@@ -157,6 +157,12 @@ def main():
             "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
         save_uploads(uploads)
+        meta = mp4.with_suffix(".json")
+        if meta.exists():
+            used_file = SCRIPTS.parent / "used_clips.json"
+            used = json.loads(used_file.read_text()) if used_file.exists() else []
+            used += [c for c in json.loads(meta.read_text()).get("pixabay_ids", []) if c not in used]
+            used_file.write_text(json.dumps(used) + "\n")
 
 
 if __name__ == "__main__":

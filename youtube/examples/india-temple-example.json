@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-01-kedarnath",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "kedarnath",
+  "angle": "Viral temple aerial Short (Amarnath style): one breathtaking 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Temple standing at 3,583 m in the Himalayas",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Kedarnath Temple 🕉️ | Har Har Mahadev 🙏 | Jyotirlinga at 3,583 m | 4K Cinematic Aerial Views #4k",
+  "description": "Kedarnath Temple 🕉️ high in the Garhwal Himalayas, seen from above in 4K! 🙏✨\n\nOne of the 12 Jyotirlingas of Lord Shiva, standing at 3,583 m beside the Mandakini river, surrounded by snow peaks.\n\nThe temple survived the 2013 floods when a giant boulder stopped the water behind it, the \"Bhim Shila\".\n\nExperience the divine energy of the Himalayas through stunning cinematic aerial views.\n\n📍 Location: Kedarnath, Rudraprayag, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • Himalayas\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Kedarnath #HarHarMahadev #Jyotirlinga #Shiva #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "Kedarnath",
+    "Kedarnath Temple",
+    "Har Har Mahadev",
+    "Jyotirlinga",
+    "Lord Shiva",
+    "Bhole Baba",
+    "Uttarakhand",
+    "Char Dham",
+    "Himalayas",
+    "Kedarnath Yatra",
+    "Mahadev",
+    "Om Namah Shivaya",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🕉️"
+      ],
+      "narration": "Kedarnath Temple stands at 3,583 metres in the Garhwal Himalayas.",
+      "footage_query": [
+        "kedarnath temple",
+        "kedarnath aerial",
+        "kedarnath",
+        "himalaya temple",
+        "uttarakhand mountains aerial"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Kedarnath, Uttarakhand 🇮🇳"
+      ],
+      "narration": "It is one of the twelve Jyotirlingas of Lord Shiva, beside the Mandakini river.",
+      "footage_query": [
+        "kedarnath",
+        "kedarnath temple",
+        "himalayas snow peaks aerial",
+        "uttarakhand drone",
+        "mountain temple india"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "In 2013 a giant boulder, now called Bhim Shila, shielded the temple from the floods.",
+      "footage_query": [
+        "kedarnath temple night",
+        "temple bells india",
+        "hindu temple aarti",
+        "himalaya clouds aerial",
+        "kedarnath"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "The temple opens each year from late April or May until Diwali.",
+      "footage_query": [
+        "kedarnath aerial",
+        "kedarnath temple",
+        "himalaya temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Elevation 3,583 m; one of 12 Jyotirlingas",
+      "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+    }
+  ],
+  "status": "ready"
+}

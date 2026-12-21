@@ -12,7 +12,7 @@ on:
     inputs:
       country:
         description: "Country"
-        default: "Australia"
+        default: "India"
       min_chapters:
         description: "Build only if at least this many new Shorts"
         default: "5"
@@ -39,12 +39,19 @@ jobs:
           cache-dependency-path: automation/requirements.txt
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -r automation/requirements.txt
+      - name: Download backup voice (used if the Edge voice is refused)
+        run: |
+          mkdir -p ~/piper
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high
+          curl -sSfL -o ~/piper/en_US-ryan-high.onnx "$base/en_US-ryan-high.onnx"
+          curl -sSfL -o ~/piper/en_US-ryan-high.onnx.json "$base/en_US-ryan-high.onnx.json"
+          echo "PIPER_MODEL=$HOME/piper/en_US-ryan-high.onnx" >> "$GITHUB_ENV"
       - name: Build the tour
         id: build
         working-directory: automation
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: python longform.py --country "${{ inputs.country || 'Australia' }}" --min-chapters "${{ inputs.min_chapters || '5' }}" --out ../out
+        run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '5' }}" --out ../out
       - uses: actions/upload-artifact@v4
         if: steps.build.outputs.ids != ''
         with:

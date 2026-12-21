@@ -16,6 +16,39 @@ import requests
 from common import SCRIPTS, TOPICS, gh_output, load_script, ready_scripts, save_script
 
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+# "aerial" copies the channel's 1M+ view hits (Amarnath etc.): ~12 s 4K aerial, music, one hook line.
+# "fact" is the older 40 s narrated fact Short.
+SHORT_STYLE = os.environ.get("SHORT_STYLE", "aerial")
+
+AERIAL_PROMPT = """You write scripts for the YouTube channel "itscrazyworldtour".
+Its biggest hits (1M+ views) are ~10-13 second vertical 4K AERIAL Shorts of breathtaking or sacred
+places: an instant jaw-dropping reveal in the first second, almost no text, epic music, no talking,
+and an ending that loops back to the start so people rewatch.
+
+Write ONE script for this topic: {topic}
+
+Return ONLY a JSON object with exactly the same keys and structure as this example.
+Rules:
+- id: "{id}". style: "aerial". voice: false. country: the country part of the topic.
+- 4 sections, durations 2.5-3.5 s, total 11-13 s. First section = the most dramatic aerial shot.
+- on_screen_text: section 1 = ONE hook line (max 30 characters, curiosity or superlative, 1 emoji);
+  section 2 = "📍 <Place>, <Country> <flag>"; section 3 = []; section 4 = one short question
+  that invites comments (e.g. "Would you visit? 👇").
+- narration per section: one true sentence (used later in the long-form tour, not spoken in the Short).
+- footage_query: 5 Pixabay search terms that return real AERIAL/DRONE footage of this exact place
+  (place + "aerial", place + "drone", landmark names); fall back to fitting generic aerial terms last.
+- For temples and pilgrim sites: the hook is a short devotional chant or a true superlative
+  (e.g. "Har Har Mahadev 🙏🕉️", "Jai Shri Ram 🚩", "Jai Mata Di 🙏"), the closing question asks viewers to
+  comment the deity's chant, and footage prefers aarti, diyas, bells, ghats and the temple from above.
+  Be respectful; never mock rituals.
+- Otherwise the hook must be a true, surprising fact or superlative. Put a Wikipedia or official URL in "sources".
+- Title, description and tags MUST follow the example's style exactly (flag emoji, "| hook |",
+  "4K Cinematic Aerial Views #4k", the fixed lines, the two hashtag lines, 30 tags with place-specific first).
+- status: "ready". contains_synthetic_media: false. music_file: "".
+
+Example:
+{example}
+"""
 
 PROMPT = """You write scripts for the YouTube channel "itscrazyworldtour":
 30-50 second vertical travel fact Shorts with stock aerial/cinematic footage,
@@ -48,16 +81,21 @@ def slugify(s):
 def next_id(topic):
     nums = [int(m.group(1)) for p in SCRIPTS.glob("*.json") if (m := re.search(r"-(\d+)-", p.name))]
     prefix = topic.split(":", 1)[0].strip().lower()[:3] if ":" in topic else "aus"
-    return f"{prefix}-fact-{(max(nums) + 1 if nums else 1):02d}-{slugify(topic.split(':')[-1])}"
+    kind = "aerial" if SHORT_STYLE == "aerial" else "fact"
+    return f"{prefix}-{kind}-{(max(nums) + 1 if nums else 1):02d}-{slugify(topic.split(':')[-1])}"
 
 
 def write_with_gemini(topic):
     key = os.environ["GEMINI_API_KEY"]
-    example = (SCRIPTS / "aus-fact-05-melbourne.json").read_text(encoding="utf-8")
+    if SHORT_STYLE == "aerial":
+        ex = "india-temple-example.json" if topic.lower().startswith("india") else "aerial-example.json"
+        prompt, example = AERIAL_PROMPT, (SCRIPTS.parent / "examples" / ex).read_text(encoding="utf-8")
+    else:
+        prompt, example = PROMPT, (SCRIPTS / "aus-fact-05-melbourne.json").read_text(encoding="utf-8")
     sid = next_id(topic)
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     body = {
-        "contents": [{"parts": [{"text": PROMPT.format(topic=topic, id=sid, example=example)}]}],
+        "contents": [{"parts": [{"text": prompt.format(topic=topic, id=sid, example=example)}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.6},
     }
     r = requests.post(url, params={"key": key}, json=body, timeout=120)
