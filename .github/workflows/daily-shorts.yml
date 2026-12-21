@@ -26,7 +26,21 @@ jobs:
     outputs:
       ids: ${{ steps.pick.outputs.ids }}
       tag: ${{ steps.preview.outputs.tag }}
+      approval_env: ${{ steps.gate.outputs.env }}
     steps:
+      - name: Choose approval mode
+        id: gate
+        # Owner asked (21 Dec) for one week of uploads without approval. Until AUTO_UNTIL
+        # the upload job uses the unprotected "youtube-auto" environment; after that it
+        # goes back to "youtube-upload", where the owner must tap Approve.
+        env:
+          AUTO_UNTIL: "2026-12-28"
+        run: |
+          if [ "$(TZ=Asia/Kolkata date +%F)" \< "$AUTO_UNTIL" ]; then
+            echo "env=youtube-auto" >> "$GITHUB_OUTPUT"
+          else
+            echo "env=youtube-upload" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -108,7 +122,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     # The owner is the required reviewer on this environment: nothing uploads until they tap Approve.
-    environment: youtube-upload
+    environment: ${{ needs.render.outputs.approval_env }}
     steps:
       - uses: actions/checkout@v4
         with:
