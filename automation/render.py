@@ -176,11 +176,15 @@ def render(script_id, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
-        # Reusing the same stock clip across Shorts is what gets channels flagged as
-        # "inauthentic / mass-produced"; skip every clip an uploaded Short already used.
-        used_file = SCRIPTS.parent / "used_clips.json"
-        seen = set(json.loads(used_file.read_text())) if used_file.exists() else set()
-        clips = pick_clips(script, key, tmp, used=seen)
+        # Never reuse a stock clip: not one an uploaded Short used (repeats get channels
+        # flagged as "inauthentic / mass-produced"), nor one another Short in this batch used.
+        hist = SCRIPTS.parent / "used_clips.json"
+        used = set(json.loads(hist.read_text())) if hist.exists() else set()
+        used_file = out.parent / ".used_pixabay_ids"
+        if used_file.exists():
+            used |= {int(x) for x in used_file.read_text().split() if x.isdigit()}
+        clips = pick_clips(script, key, tmp, used=used)
+        used_file.write_text("\n".join(str(x) for x in sorted(used)) + "\n")
         parts = []
         aerial = script.get("style") == "aerial"
         music = pick_music(script)
