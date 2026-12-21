@@ -129,6 +129,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        shell: bash # pipefail: a failed upload must turn the run red
         run: python upload.py --dir ../out | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Record uploads
         if: always()
