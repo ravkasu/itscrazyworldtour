@@ -176,7 +176,12 @@ def render(script_id, out):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
-        clips = pick_clips(script, key, tmp)
+        # Don't reuse a clip another Short in the same batch already used.
+        used_file = out.parent / ".used_pixabay_ids"
+        used = set(used_file.read_text().split()) if used_file.exists() else set()
+        used = {int(x) for x in used if x.isdigit()}
+        clips = pick_clips(script, key, tmp, used=used)
+        used_file.write_text("\n".join(str(x) for x in sorted(used)) + "\n")
         parts = []
         for i, sec in enumerate(script["sections"]):
             voice, dur = None, float(sec.get("duration", 6))
