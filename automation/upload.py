@@ -15,7 +15,7 @@ import argparse
 import json
 import os
 import pathlib
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from common import SCRIPTS, load_script, load_uploads, next_publish_time, save_script, save_uploads
 
@@ -102,6 +102,20 @@ def upload_long(args, yt, uploads, publish_iso):
         save_uploads(uploads)
 
 
+SHORTS_PER_DAY = int(os.environ.get("SHORTS_PER_DAY", "3"))
+
+
+def short_slot(uploads):
+    """First 9:00 AM IST slot that still has room for a Short (3 per day)."""
+    slot = next_publish_time()
+    while True:
+        iso = slot.strftime("%Y-%m-%dT%H:%M:%SZ")
+        taken = sum(1 for u in uploads if u.get("format") != "long" and u.get("publish_at") == iso)
+        if taken < SHORTS_PER_DAY:
+            return iso
+        slot += timedelta(days=1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default="out")
@@ -127,6 +141,7 @@ def main():
         if sid in done or script.get("status") != "ready":
             print(f"skip {sid}: already uploaded")
             continue
+        publish_iso = short_slot(uploads)
         body = {
             "snippet": {
                 "title": script["title"][:100],
