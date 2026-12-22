@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: '02i__rut5is', title: 'Bondi Beach Australia: A Swimming Pool Inside the Ocean', topic: 'Australia' },
+  { id: 'uCgOOOxoYKQ', title: 'Whitehaven Beach Australia: Sand So Pure It Squeaks', topic: 'Australia' },
+  { id: 'ss6yu6q7BqY', title: 'Melbourne Australia: Australia’s First City Railway Station', topic: 'Australia' },
   { id: 'sC8WnTIzmzU', title: 'Sydney Harbour Bridge: why it’s called the Coathanger', topic: 'Australia' },
   { id: '1OjK1_Zh4UE', title: 'Twelve Apostles, Great Ocean Road: there were never 12', topic: 'Australia' },
   { id: 'PcZE47NJASk', title: 'Blue Mountains, NSW: why are these mountains blue?', topic: 'Australia' },
