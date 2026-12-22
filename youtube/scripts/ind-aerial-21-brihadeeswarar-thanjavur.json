@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-21-brihadeeswarar-thanjavur",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "brihadeeswarar-thanjavur",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "1,000 Years Old and Still Standing",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Brihadeeswarar Temple 🛕 | 1,000 Years Old and Still Standing | 4K Cinematic Aerial Views #4k",
+  "description": "Brihadeeswarar Temple 🛕 seen from above in 4K! 🙏✨\n\nBrihadeeswarar Temple, the Big Temple of Thanjavur, was completed by the Chola king Raja Raja I in 1010.\n\nIts granite tower rises about 66 m, and the temple is a UNESCO World Heritage Site.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Thanjavur, Tamil Nadu, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Brihadeeswarar #Thanjavur #BigTemple #Chola #TamilNadu #IncredibleIndia",
+  "tags": [
+    "Brihadeeswarar",
+    "Thanjavur",
+    "Big Temple",
+    "Chola",
+    "Raja Raja Chola",
+    "Tamil Nadu",
+    "UNESCO",
+    "Lord Shiva",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🕉️"
+      ],
+      "narration": "Brihadeeswarar Temple, the Big Temple of Thanjavur, was completed by the Chola king Raja Raja I in 1010.",
+      "footage_query": [
+        "thanjavur",
+        "brihadeeswarar",
+        "tamil nadu temple",
+        "south india temple",
+        "chola temple"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Thanjavur, Tamil Nadu 🇮🇳"
+      ],
+      "narration": "Its granite tower rises about 66 m, and the temple is a UNESCO World Heritage Site.",
+      "footage_query": [
+        "brihadeeswarar",
+        "tamil nadu temple",
+        "south india temple",
+        "chola temple",
+        "thanjavur"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "tamil nadu temple",
+        "south india temple",
+        "chola temple",
+        "thanjavur",
+        "brihadeeswarar"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "thanjavur",
+        "brihadeeswarar",
+        "tamil nadu temple",
+        "south india temple",
+        "chola temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Its granite tower rises about 66 m, and the temple is a UNESCO World Heritage Site.",
+      "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-22-yadadri",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "yadadri",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Temple Rebuilt in Black Granite",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Yadadri Temple ✨ | Temple Rebuilt in Black Granite | 4K Cinematic Aerial Views #4k",
+  "description": "Yadadri Temple ✨ seen from above in 4K! 🙏✨\n\nSri Lakshmi Narasimha Temple at Yadadri was rebuilt on its hilltop in carved black granite.\n\nIt reopened in 2022 about 60 km from Hyderabad, with golden gopurams that glow at night.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Yadagirigutta, Telangana, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Yadadri #Yadagirigutta #Narasimha #Telangana #Hyderabad #IncredibleIndia",
+  "tags": [
+    "Yadadri",
+    "Yadagirigutta",
+    "Lakshmi Narasimha",
+    "Narasimha",
+    "Telangana",
+    "Hyderabad",
+    "South India",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Namo Narasimhaya 🙏✨"
+      ],
+      "narration": "Sri Lakshmi Narasimha Temple at Yadadri was rebuilt on its hilltop in carved black granite.",
+      "footage_query": [
+        "telangana",
+        "hyderabad",
+        "south india temple",
+        "temple hill aerial",
+        "temple night lights"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Yadadri, Telangana 🇮🇳"
+      ],
+      "narration": "It reopened in 2022 about 60 km from Hyderabad, with golden gopurams that glow at night.",
+      "footage_query": [
+        "hyderabad",
+        "south india temple",
+        "temple hill aerial",
+        "temple night lights",
+        "telangana"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "south india temple",
+        "temple hill aerial",
+        "temple night lights",
+        "telangana",
+        "hyderabad"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namo Narasimhaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "telangana",
+        "hyderabad",
+        "south india temple",
+        "temple hill aerial",
+        "temple night lights"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Namo Narasimhaya",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "It reopened in 2022 about 60 km from Hyderabad, with golden gopurams that glow at night.",
+      "url": "https://en.wikipedia.org/wiki/Yadagirigutta_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

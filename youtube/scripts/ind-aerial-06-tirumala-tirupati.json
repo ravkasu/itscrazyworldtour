@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-06-tirumala-tirupati",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "tirumala-tirupati",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Most Visited Temple on Earth",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Tirumala Tirupati Balaji 🙏 | Most Visited Temple on Earth | 4K Cinematic Aerial Views #4k",
+  "description": "Tirumala Tirupati Balaji 🙏 seen from above in 4K! 🙏✨\n\nSri Venkateswara Temple crowns the seven hills of Tirumala, home of Lord Balaji.\n\nIt is one of the most visited and richest temples in the world, and the Tirupati laddu is world famous.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Tirumala, Tirupati, Andhra Pradesh, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Tirupati #Tirumala #Balaji #Venkateswara #AndhraPradesh #IncredibleIndia",
+  "tags": [
+    "Tirupati",
+    "Tirumala",
+    "Balaji",
+    "Venkateswara",
+    "Govinda",
+    "Tirupati Balaji",
+    "Srivari",
+    "Andhra Pradesh",
+    "Laddu",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Govinda Govinda 🙏✨"
+      ],
+      "narration": "Sri Venkateswara Temple crowns the seven hills of Tirumala, home of Lord Balaji.",
+      "footage_query": [
+        "tirupati",
+        "tirumala",
+        "andhra pradesh",
+        "south india temple",
+        "temple gopuram"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Tirumala, Andhra Pradesh 🇮🇳"
+      ],
+      "narration": "It is one of the most visited and richest temples in the world, and the Tirupati laddu is world famous.",
+      "footage_query": [
+        "tirumala",
+        "andhra pradesh",
+        "south india temple",
+        "temple gopuram",
+        "tirupati"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "andhra pradesh",
+        "south india temple",
+        "temple gopuram",
+        "tirupati",
+        "tirumala"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Govinda 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "tirupati",
+        "tirumala",
+        "andhra pradesh",
+        "south india temple",
+        "temple gopuram"
+      ]
+    }
+  ],
+  "thumbnail_text": "Govinda Govinda",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "It is one of the most visited and richest temples in the world, and the Tirupati laddu is world famous.",
+      "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

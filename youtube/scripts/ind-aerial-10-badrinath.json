@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-10-badrinath",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "badrinath",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Char Dham Temple at 3,300 m",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Badrinath Temple 🏔️ | Char Dham Temple at 3,300 m | 4K Cinematic Aerial Views #4k",
+  "description": "Badrinath Temple 🏔️ seen from above in 4K! 🙏✨\n\nThe colourful Badrinath Temple stands at about 3,300 m on the Alaknanda river between the Nar and Narayan peaks.\n\nDedicated to Lord Vishnu, it is one of the Char Dham and opens only from about April to November.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Badrinath, Chamoli, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Badrinath #CharDham #JaiBadriVishal #Vishnu #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "Badrinath",
+    "Badrinath Temple",
+    "Jai Badri Vishal",
+    "Char Dham",
+    "Lord Vishnu",
+    "Alaknanda",
+    "Chamoli",
+    "Uttarakhand",
+    "Himalayas",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Badri Vishal 🙏✨"
+      ],
+      "narration": "The colourful Badrinath Temple stands at about 3,300 m on the Alaknanda river between the Nar and Narayan peaks.",
+      "footage_query": [
+        "badrinath",
+        "uttarakhand mountains aerial",
+        "himalaya temple",
+        "alaknanda river",
+        "himalayas snow peaks"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Badrinath, Uttarakhand 🇮🇳"
+      ],
+      "narration": "Dedicated to Lord Vishnu, it is one of the Char Dham and opens only from about April to November.",
+      "footage_query": [
+        "uttarakhand mountains aerial",
+        "himalaya temple",
+        "alaknanda river",
+        "himalayas snow peaks",
+        "badrinath"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "himalaya temple",
+        "alaknanda river",
+        "himalayas snow peaks",
+        "badrinath",
+        "uttarakhand mountains aerial"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Badri Vishal 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "badrinath",
+        "uttarakhand mountains aerial",
+        "himalaya temple",
+        "alaknanda river",
+        "himalayas snow peaks"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Badri Vishal",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Dedicated to Lord Vishnu, it is one of the Char Dham and opens only from about April to November.",
+      "url": "https://en.wikipedia.org/wiki/Badrinath_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

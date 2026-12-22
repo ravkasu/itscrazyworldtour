@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-20-dwarkadhish",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "dwarkadhish",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Lord Krishna's Kingdom by the Sea",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Dwarkadhish Temple 🚩 | Lord Krishna's Kingdom by the Sea | 4K Cinematic Aerial Views #4k",
+  "description": "Dwarkadhish Temple 🚩 seen from above in 4K! 🙏✨\n\nDwarkadhish Temple rises over the Gomti river in Dwarka, the legendary kingdom of Lord Krishna.\n\nIt is one of the Char Dham, and its 52-yard flag on the tower is changed several times every day.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Dwarka, Gujarat, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Dwarkadhish #Dwarka #Krishna #CharDham #Gujarat #IncredibleIndia",
+  "tags": [
+    "Dwarkadhish",
+    "Dwarka",
+    "Jai Dwarkadhish",
+    "Lord Krishna",
+    "Char Dham",
+    "Gomti",
+    "Gujarat",
+    "Krishna",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Dwarkadhish 🙏🚩"
+      ],
+      "narration": "Dwarkadhish Temple rises over the Gomti river in Dwarka, the legendary kingdom of Lord Krishna.",
+      "footage_query": [
+        "dwarka",
+        "dwarkadhish",
+        "gujarat temple",
+        "krishna temple",
+        "india coast"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Dwarka, Gujarat 🇮🇳"
+      ],
+      "narration": "It is one of the Char Dham, and its 52-yard flag on the tower is changed several times every day.",
+      "footage_query": [
+        "dwarkadhish",
+        "gujarat temple",
+        "krishna temple",
+        "india coast",
+        "dwarka"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "gujarat temple",
+        "krishna temple",
+        "india coast",
+        "dwarka",
+        "dwarkadhish"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Shri Krishna 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "dwarka",
+        "dwarkadhish",
+        "gujarat temple",
+        "krishna temple",
+        "india coast"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Dwarkadhish",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "It is one of the Char Dham, and its 52-yard flag on the tower is changed several times every day.",
+      "url": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

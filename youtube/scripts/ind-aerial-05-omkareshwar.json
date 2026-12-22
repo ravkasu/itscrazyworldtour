@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-05-omkareshwar",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "omkareshwar",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Island Shaped Like Om",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Omkareshwar Jyotirlinga 🕉️ | Island Shaped Like Om | 4K Cinematic Aerial Views #4k",
+  "description": "Omkareshwar Jyotirlinga 🕉️ seen from above in 4K! 🙏✨\n\nOmkareshwar sits on Mandhata island in the Narmada river, an island said to be shaped like the sacred Om.\n\nIt is one of the 12 Jyotirlingas of Lord Shiva, and the giant Adi Shankaracharya statue stands on the same island.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Omkareshwar, Khandwa, Madhya Pradesh, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Omkareshwar #Jyotirlinga #HarHarMahadev #Narmada #MadhyaPradesh #IncredibleIndia",
+  "tags": [
+    "Omkareshwar",
+    "Omkareshwar Jyotirlinga",
+    "Jyotirlinga",
+    "Har Har Mahadev",
+    "Narmada",
+    "Lord Shiva",
+    "Madhya Pradesh",
+    "Om",
+    "Mahadev",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🕉️"
+      ],
+      "narration": "Omkareshwar sits on Mandhata island in the Narmada river, an island said to be shaped like the sacred Om.",
+      "footage_query": [
+        "omkareshwar",
+        "narmada river",
+        "madhya pradesh temple",
+        "river island aerial",
+        "india temple river"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Omkareshwar, Madhya Pradesh 🇮🇳"
+      ],
+      "narration": "It is one of the 12 Jyotirlingas of Lord Shiva, and the giant Adi Shankaracharya statue stands on the same island.",
+      "footage_query": [
+        "narmada river",
+        "madhya pradesh temple",
+        "river island aerial",
+        "india temple river",
+        "omkareshwar"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "madhya pradesh temple",
+        "river island aerial",
+        "india temple river",
+        "omkareshwar",
+        "narmada river"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "omkareshwar",
+        "narmada river",
+        "madhya pradesh temple",
+        "river island aerial",
+        "india temple river"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "It is one of the 12 Jyotirlingas of Lord Shiva, and the giant Adi Shankaracharya statue stands on the same island.",
+      "url": "https://en.wikipedia.org/wiki/Omkareshwar_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

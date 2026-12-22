@@ -1,0 +1,115 @@
+{
+  "id": "ind-aerial-03-tungnath",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "tungnath",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "World's Highest Shiva Temple",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Tungnath Temple 🏔️ | World's Highest Shiva Temple | 4K Cinematic Aerial Views #4k",
+  "description": "Tungnath Temple 🏔️ seen from above in 4K! 🙏✨\n\nTungnath stands at about 3,680 m in the Garhwal Himalayas, the highest Shiva temple in the world.\n\nIt is one of the Panch Kedar temples, and the trek continues up to Chandrashila peak for views of the snow ranges.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Tungnath, Rudraprayag, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Tungnath #HarHarMahadev #PanchKedar #Shiva #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "Tungnath",
+    "Tungnath Temple",
+    "Har Har Mahadev",
+    "Panch Kedar",
+    "Chopta",
+    "Chandrashila",
+    "Lord Shiva",
+    "Uttarakhand",
+    "Himalayas",
+    "Mahadev",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🕉️"
+      ],
+      "narration": "Tungnath stands at about 3,680 m in the Garhwal Himalayas, the highest Shiva temple in the world.",
+      "footage_query": [
+        "tungnath",
+        "chopta",
+        "himalaya temple",
+        "uttarakhand mountains aerial",
+        "himalayas snow peaks"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Tungnath, Uttarakhand 🇮🇳"
+      ],
+      "narration": "It is one of the Panch Kedar temples, and the trek continues up to Chandrashila peak for views of the snow ranges.",
+      "footage_query": [
+        "chopta",
+        "himalaya temple",
+        "uttarakhand mountains aerial",
+        "himalayas snow peaks",
+        "tungnath"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "himalaya temple",
+        "uttarakhand mountains aerial",
+        "himalayas snow peaks",
+        "tungnath",
+        "chopta"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "tungnath",
+        "chopta",
+        "himalaya temple",
+        "uttarakhand mountains aerial",
+        "himalayas snow peaks"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "It is one of the Panch Kedar temples, and the trek continues up to Chandrashila peak for views of the snow ranges.",
+      "url": "https://en.wikipedia.org/wiki/Tungnath"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-17-grishneshwar",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "grishneshwar",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "The 12th Jyotirlinga",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Grishneshwar Jyotirlinga 🕉️ | The 12th Jyotirlinga | 4K Cinematic Aerial Views #4k",
+  "description": "Grishneshwar Jyotirlinga 🕉️ seen from above in 4K! 🙏✨\n\nGrishneshwar is counted as the last of the 12 Jyotirlingas of Lord Shiva.\n\nIts red stone temple stands just a short drive from the Ellora Caves, rebuilt by Ahilyabai Holkar in the 18th century.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Verul, Chhatrapati Sambhajinagar, Maharashtra, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Grishneshwar #Jyotirlinga #HarHarMahadev #Ellora #Maharashtra #IncredibleIndia",
+  "tags": [
+    "Grishneshwar",
+    "Grishneshwar Jyotirlinga",
+    "Jyotirlinga",
+    "Har Har Mahadev",
+    "Ellora",
+    "Maharashtra",
+    "Lord Shiva",
+    "Mahadev",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🕉️"
+      ],
+      "narration": "Grishneshwar is counted as the last of the 12 Jyotirlingas of Lord Shiva.",
+      "footage_query": [
+        "maharashtra temple",
+        "shiva temple",
+        "ellora",
+        "hindu temple",
+        "india temple"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Ellora, Maharashtra 🇮🇳"
+      ],
+      "narration": "Its red stone temple stands just a short drive from the Ellora Caves, rebuilt by Ahilyabai Holkar in the 18th century.",
+      "footage_query": [
+        "shiva temple",
+        "ellora",
+        "hindu temple",
+        "india temple",
+        "maharashtra temple"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "ellora",
+        "hindu temple",
+        "india temple",
+        "maharashtra temple",
+        "shiva temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "maharashtra temple",
+        "shiva temple",
+        "ellora",
+        "hindu temple",
+        "india temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Its red stone temple stands just a short drive from the Ellora Caves, rebuilt by Ahilyabai Holkar in the 18th century.",
+      "url": "https://en.wikipedia.org/wiki/Grishneshwar_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-18-konark-sun-temple",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "konark-sun-temple",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Temple Built as a Giant Chariot",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Konark Sun Temple ☀️ | Temple Built as a Giant Chariot | 4K Cinematic Aerial Views #4k",
+  "description": "Konark Sun Temple ☀️ seen from above in 4K! 🙏✨\n\nThe Konark Sun Temple was built as a giant stone chariot of the Sun God with 24 carved wheels.\n\nBuilt in the 13th century, it is a UNESCO World Heritage Site and its wheels work as sundials.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Konark, Odisha, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Konark #SunTemple #Odisha #UNESCO #Surya #IncredibleIndia",
+  "tags": [
+    "Konark",
+    "Konark Sun Temple",
+    "Sun Temple",
+    "Surya",
+    "Odisha",
+    "UNESCO",
+    "Chariot Wheel",
+    "Ancient India",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Surya Dev 🙏☀️"
+      ],
+      "narration": "The Konark Sun Temple was built as a giant stone chariot of the Sun God with 24 carved wheels.",
+      "footage_query": [
+        "konark",
+        "sun temple",
+        "odisha temple",
+        "ancient temple",
+        "stone carving india"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Konark, Odisha 🇮🇳"
+      ],
+      "narration": "Built in the 13th century, it is a UNESCO World Heritage Site and its wheels work as sundials.",
+      "footage_query": [
+        "sun temple",
+        "odisha temple",
+        "ancient temple",
+        "stone carving india",
+        "konark"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "odisha temple",
+        "ancient temple",
+        "stone carving india",
+        "konark",
+        "sun temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Surya Dev 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "konark",
+        "sun temple",
+        "odisha temple",
+        "ancient temple",
+        "stone carving india"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Surya Dev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Built in the 13th century, it is a UNESCO World Heritage Site and its wheels work as sundials.",
+      "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-07-vaishno-devi",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "vaishno-devi",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Holy Cave in the Trikuta Hills",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Vaishno Devi Temple 🏔️ | Holy Cave in the Trikuta Hills | 4K Cinematic Aerial Views #4k",
+  "description": "Vaishno Devi Temple 🏔️ seen from above in 4K! 🙏✨\n\nMata Vaishno Devi's holy cave shrine sits high in the Trikuta hills above Katra.\n\nPilgrims walk about 12 km up the mountain to reach the cave, one of the most visited shrines in India.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Katra, Jammu and Kashmir, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#VaishnoDevi #JaiMataDi #Katra #Trikuta #JammuKashmir #IncredibleIndia",
+  "tags": [
+    "Vaishno Devi",
+    "Jai Mata Di",
+    "Mata Vaishno Devi",
+    "Katra",
+    "Trikuta",
+    "Jammu",
+    "Jammu and Kashmir",
+    "Mata Rani",
+    "Shakti",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Mata Di 🙏🔱"
+      ],
+      "narration": "Mata Vaishno Devi's holy cave shrine sits high in the Trikuta hills above Katra.",
+      "footage_query": [
+        "vaishno devi",
+        "katra",
+        "jammu kashmir mountains",
+        "himalaya pilgrimage",
+        "mountain clouds india"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Katra, Jammu & Kashmir 🇮🇳"
+      ],
+      "narration": "Pilgrims walk about 12 km up the mountain to reach the cave, one of the most visited shrines in India.",
+      "footage_query": [
+        "katra",
+        "jammu kashmir mountains",
+        "himalaya pilgrimage",
+        "mountain clouds india",
+        "vaishno devi"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "jammu kashmir mountains",
+        "himalaya pilgrimage",
+        "mountain clouds india",
+        "vaishno devi",
+        "katra"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Mata Di 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "vaishno devi",
+        "katra",
+        "jammu kashmir mountains",
+        "himalaya pilgrimage",
+        "mountain clouds india"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Mata Di",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Pilgrims walk about 12 km up the mountain to reach the cave, one of the most visited shrines in India.",
+      "url": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

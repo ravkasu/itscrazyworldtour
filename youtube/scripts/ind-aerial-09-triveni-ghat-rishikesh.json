@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-09-triveni-ghat-rishikesh",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "triveni-ghat-rishikesh",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Ganga Aarti in the Yoga Capital",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Triveni Ghat Rishikesh 🪔 | Ganga Aarti in the Yoga Capital | 4K Cinematic Aerial Views #4k",
+  "description": "Triveni Ghat Rishikesh 🪔 seen from above in 4K! 🙏✨\n\nEvery evening lamps, bells and chants fill Triveni Ghat as the Ganga Aarti begins in Rishikesh.\n\nRishikesh sits where the Ganga leaves the Himalayan foothills and is known as the Yoga Capital of the World.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Rishikesh, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Rishikesh #TriveniGhat #GangaAarti #Ganga #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "Rishikesh",
+    "Triveni Ghat",
+    "Ganga Aarti",
+    "Har Har Gange",
+    "Ganga",
+    "Yoga Capital",
+    "Laxman Jhula",
+    "Uttarakhand",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Gange 🙏🪔"
+      ],
+      "narration": "Every evening lamps, bells and chants fill Triveni Ghat as the Ganga Aarti begins in Rishikesh.",
+      "footage_query": [
+        "rishikesh",
+        "ganga aarti",
+        "rishikesh ganga",
+        "laxman jhula",
+        "ganges river"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Rishikesh, Uttarakhand 🇮🇳"
+      ],
+      "narration": "Rishikesh sits where the Ganga leaves the Himalayan foothills and is known as the Yoga Capital of the World.",
+      "footage_query": [
+        "ganga aarti",
+        "rishikesh ganga",
+        "laxman jhula",
+        "ganges river",
+        "rishikesh"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "rishikesh ganga",
+        "laxman jhula",
+        "ganges river",
+        "rishikesh",
+        "ganga aarti"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Har Har Gange 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "rishikesh",
+        "ganga aarti",
+        "rishikesh ganga",
+        "laxman jhula",
+        "ganges river"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Gange",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Rishikesh sits where the Ganga leaves the Himalayan foothills and is known as the Yoga Capital of the World.",
+      "url": "https://en.wikipedia.org/wiki/Rishikesh"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}
