@@ -1,0 +1,113 @@
+{
+  "id": "ind-aerial-02-har-ki-pauri-haridwar",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "har-ki-pauri-haridwar",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Ganga Aarti at Sunset",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Har Ki Pauri Haridwar 🪔 | Har Har Gange 🙏 | Ganga Aarti at Sunset | 4K Cinematic Aerial Views #4k",
+  "description": "Har Ki Pauri Haridwar 🪔 seen from above in 4K! 🙏✨\n\nThousands of lamps float on the Ganga every evening as the Ganga Aarti lights up Har Ki Pauri.\n\nHar Ki Pauri is the ghat where the Ganga leaves the mountains and enters the plains, and it is a main site of the Kumbh Mela.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Haridwar, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#HarKiPauri #Haridwar #GangaAarti #Ganga #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "Har Ki Pauri",
+    "Haridwar",
+    "Ganga Aarti",
+    "Har Har Gange",
+    "Ganga",
+    "Kumbh Mela",
+    "Uttarakhand",
+    "Ganges",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Gange 🙏🪔"
+      ],
+      "narration": "Thousands of lamps float on the Ganga every evening as the Ganga Aarti lights up Har Ki Pauri.",
+      "footage_query": [
+        "haridwar",
+        "ganga aarti",
+        "haridwar ganga",
+        "ganges river india",
+        "diya river"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Haridwar, Uttarakhand 🇮🇳"
+      ],
+      "narration": "Har Ki Pauri is the ghat where the Ganga leaves the mountains and enters the plains, and it is a main site of the Kumbh Mela.",
+      "footage_query": [
+        "ganga aarti",
+        "haridwar ganga",
+        "ganges river india",
+        "diya river",
+        "haridwar"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "haridwar ganga",
+        "ganges river india",
+        "diya river",
+        "haridwar",
+        "ganga aarti"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Har Har Gange 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "haridwar",
+        "ganga aarti",
+        "haridwar ganga",
+        "ganges river india",
+        "diya river"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Gange",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Har Ki Pauri is the ghat where the Ganga leaves the mountains and enters the plains, and it is a main site of the Kumbh Mela.",
+      "url": "https://en.wikipedia.org/wiki/Har_Ki_Pauri"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

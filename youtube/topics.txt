@@ -6,27 +6,6 @@
 # repeated here: Amarnath, Kedarnath, Kashi Vishwanath, Mahakaleshwar, Mallikarjuna, Somnath,
 # Baidyanath, Trimbakeshwar, Bhimashankar, Kalika Mata, Ganga Aarti Varanasi, Ayodhya,
 # Statue of Unity, Char Dham.
-India: Har Ki Pauri Ganga Aarti, Haridwar
-India: Tungnath, the world's highest Shiva temple
-India: Golden Temple, Amritsar
-India: Omkareshwar Jyotirlinga on its Om-shaped island
-India: Tirumala Tirupati Balaji Temple
-India: Vaishno Devi Temple, Trikuta hills
-India: Rameshwaram Ramanathaswamy Temple corridor
-India: Triveni Ghat Ganga Aarti, Rishikesh
-India: Badrinath Temple
-India: Kailasa Temple, Ellora (carved from one rock)
-India: Meenakshi Amman Temple, Madurai
-India: Jagannath Temple, Puri
-India: Nageshwar Jyotirlinga and its giant Shiva statue, Dwarka
-India: Kamakhya Temple, Guwahati
-India: Dev Deepawali on the ghats of Varanasi
-India: Grishneshwar Jyotirlinga
-India: Konark Sun Temple
-India: Prem Mandir, Vrindavan at night
-India: Dwarkadhish Temple, Dwarka
-India: Brihadeeswarar Temple, Thanjavur
-India: Yadadri Lakshmi Narasimha Temple, Telangana
 India: Gangotri Temple and the Ganga's source
 India: Hemkund Sahib, Himalayas
 India: Akshardham Temple, Delhi

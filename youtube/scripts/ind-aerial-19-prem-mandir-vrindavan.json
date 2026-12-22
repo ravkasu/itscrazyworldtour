@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-19-prem-mandir-vrindavan",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "prem-mandir-vrindavan",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Marble Temple That Glows at Night",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Prem Mandir Vrindavan 💜 | Marble Temple That Glows at Night | 4K Cinematic Aerial Views #4k",
+  "description": "Prem Mandir Vrindavan 💜 seen from above in 4K! 🙏✨\n\nPrem Mandir in Vrindavan is built of white Italian marble and changes colour with lights every night.\n\nDedicated to Radha Krishna and Sita Ram, it opened in 2012 in the land of Lord Krishna's childhood.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Vrindavan, Uttar Pradesh, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#PremMandir #Vrindavan #RadheRadhe #Krishna #UttarPradesh #IncredibleIndia",
+  "tags": [
+    "Prem Mandir",
+    "Vrindavan",
+    "Radhe Radhe",
+    "Radha Krishna",
+    "Krishna",
+    "Mathura",
+    "Braj",
+    "Uttar Pradesh",
+    "Bhakti",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Radhe Radhe 🙏💜"
+      ],
+      "narration": "Prem Mandir in Vrindavan is built of white Italian marble and changes colour with lights every night.",
+      "footage_query": [
+        "vrindavan",
+        "prem mandir",
+        "krishna temple",
+        "temple night lights",
+        "mathura"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Vrindavan, Uttar Pradesh 🇮🇳"
+      ],
+      "narration": "Dedicated to Radha Krishna and Sita Ram, it opened in 2012 in the land of Lord Krishna's childhood.",
+      "footage_query": [
+        "prem mandir",
+        "krishna temple",
+        "temple night lights",
+        "mathura",
+        "vrindavan"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "krishna temple",
+        "temple night lights",
+        "mathura",
+        "vrindavan",
+        "prem mandir"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Radhe Radhe 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "vrindavan",
+        "prem mandir",
+        "krishna temple",
+        "temple night lights",
+        "mathura"
+      ]
+    }
+  ],
+  "thumbnail_text": "Radhe Radhe",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Dedicated to Radha Krishna and Sita Ram, it opened in 2012 in the land of Lord Krishna's childhood.",
+      "url": "https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}

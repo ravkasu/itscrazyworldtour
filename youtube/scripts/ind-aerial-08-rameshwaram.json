@@ -1,0 +1,114 @@
+{
+  "id": "ind-aerial-08-rameshwaram",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "rameshwaram",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Longest Temple Corridor in India",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Rameshwaram Temple 🌊 | Longest Temple Corridor in India | 4K Cinematic Aerial Views #4k",
+  "description": "Rameshwaram Temple 🌊 seen from above in 4K! 🙏✨\n\nRamanathaswamy Temple on Rameswaram island is one of the 12 Jyotirlingas and a Char Dham site.\n\nIts pillared corridors are the longest of any temple in India, and pilgrims bathe in its 22 holy wells.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Rameswaram, Tamil Nadu, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Rameshwaram #Ramanathaswamy #Jyotirlinga #HarHarMahadev #TamilNadu #IncredibleIndia",
+  "tags": [
+    "Rameshwaram",
+    "Ramanathaswamy",
+    "Rameswaram",
+    "Jyotirlinga",
+    "Har Har Mahadev",
+    "Char Dham",
+    "Pamban",
+    "Tamil Nadu",
+    "Lord Shiva",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🕉️"
+      ],
+      "narration": "Ramanathaswamy Temple on Rameswaram island is one of the 12 Jyotirlingas and a Char Dham site.",
+      "footage_query": [
+        "rameshwaram",
+        "pamban bridge",
+        "tamil nadu temple",
+        "temple corridor pillars",
+        "india island sea aerial"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Rameswaram, Tamil Nadu 🇮🇳"
+      ],
+      "narration": "Its pillared corridors are the longest of any temple in India, and pilgrims bathe in its 22 holy wells.",
+      "footage_query": [
+        "pamban bridge",
+        "tamil nadu temple",
+        "temple corridor pillars",
+        "india island sea aerial",
+        "rameshwaram"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "tamil nadu temple",
+        "temple corridor pillars",
+        "india island sea aerial",
+        "rameshwaram",
+        "pamban bridge"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "rameshwaram",
+        "pamban bridge",
+        "tamil nadu temple",
+        "temple corridor pillars",
+        "india island sea aerial"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Its pillared corridors are the longest of any temple in India, and pilgrims bathe in its 22 holy wells.",
+      "url": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple"
+    }
+  ],
+  "status": "ready",
+  "created_at": "2026-12-22"
+}
