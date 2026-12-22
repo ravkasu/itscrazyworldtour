@@ -1,13 +1,22 @@
-name: Weekly long-form tour
+name: Long temple videos (3 a week)
 
 # Monetization: YouTube counts long-form watch hours (not Shorts views) toward
+# the Partner Program. Sun, Tue and Thu at 1:00 PM IST this stitches the next 7
+# uploaded temple Shorts not yet in a long video into one 16:9 video (full story
+# per temple, chapters, thumbnail), posts a preview, uploads it private and it
+# goes live 9:00 AM IST next morning (Mon, Wed, Fri). Later Shorts link to it.
+# Runs queue behind each other (concurrency), so one waiting for approval is never
+# built twice from the same Shorts.
+on: YouTube counts long-form watch hours (not Shorts views) toward
 # the Partner Program. Every Sunday 3:30 PM IST this stitches the week's
 # uploaded Shorts of the current country into one 16:9 tour with chapters and
 # a thumbnail, posts a preview, and after the owner taps Approve uploads it
 # private to go live 9:00 AM IST next morning. Later Shorts link to it.
 on:
   schedule:
-    - cron: "0 10 * * 0" # Sunday 10:00 UTC = 3:30 PM IST
+    # Sun, Tue, Thu 07:30 UTC = 1:00 PM IST, so each video is scheduled the day before and goes
+    # live Mon, Wed, Fri at 9:00 AM IST. The ~20 h margin covers GitHub's late scheduled starts.
+    - cron: "30 7 * * 0,2,4"
   workflow_dispatch:
     inputs:
       country:
@@ -15,7 +24,10 @@ on:
         default: "India"
       min_chapters:
         description: "Build only if at least this many new Shorts"
-        default: "5"
+        default: "6"
+      max_chapters:
+        description: "Temples per video (3 a week x 7 = the week's 21 Shorts)"
+        default: "7"
 
 concurrency:
   group: weekly-tour
@@ -65,7 +77,7 @@ jobs:
         working-directory: automation
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '5' }}" --out ../out
+        run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '6' }}" --max-chapters "${{ inputs.max_chapters || '7' }}" --out ../out
       - uses: actions/upload-artifact@v4
         if: steps.build.outputs.ids != ''
         with:

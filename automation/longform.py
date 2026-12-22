@@ -16,6 +16,7 @@ import asyncio
 import json
 import os
 import pathlib
+import re
 import tempfile
 from datetime import datetime
 
@@ -60,7 +61,10 @@ def build_meta(country, chapters, marks, vid_id, total):
     n = len(places)
     sacred = country == "India"
     if sacred:
-        title = f"{flag} {n} Most Sacred Temples of India in 4K 🕉️ | Divine Aerial Yatra 🙏 #4k"
+        # Each video names its own temples, so the three a week never share a title.
+        title = f"{flag} {places[0]}, {places[1]} & {n - 2} More Sacred Temples 🕉️ | Divine 4K Aerial Yatra 🙏"
+        if len(title) > 100:
+            title = f"{flag} {places[0]} & {n - 1} More Sacred Temples of India 🕉️ | 4K Aerial Yatra 🙏"
     else:
         title = f"{flag} {country} in 4K 🌏 | {n} Places You Must See | Cinematic Aerial Travel Tour #4k"
     lines = [
@@ -115,7 +119,8 @@ def build_meta(country, chapters, marks, vid_id, total):
 def thumbnail(mp4, jpg, country, n, marks):
     """1280x720 frame from the first place with big bold text (custom thumbnails lift CTR)."""
     at = (marks[1][0] + 2) if len(marks) > 1 else 5
-    big = "SACRED INDIA" if country == "India" else country.upper()
+    big = (marks[1][1].upper() if len(marks) > 1 and len(marks[1][1]) <= 16 else "SACRED INDIA") if country == "India" else country.upper()
+    big = re.sub(r"[^A-Za-z0-9 ]", "", big)  # drawtext-safe
     small = f"{n} TEMPLES IN 4K" if country == "India" else f"{n} PLACES IN 4K"
     font = os.environ.get("FONT_FILE", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
     vf = (f"scale=1280:720,eq=saturation=1.3:contrast=1.1,"
@@ -162,6 +167,14 @@ def main():
             else:
                 marks.append((0, "Intro"))
             secs = [x for x in s["sections"] if x.get("narration")]
+            if n and s.get("long_narration"):
+                # Full chapter: the longer story of the place (legend, history, how to visit),
+                # one fresh landscape clip per paragraph. Much more watch time than the Short's lines.
+                qs = list(dict.fromkeys(q for x in s["sections"] for q in x.get("footage_query", [])))
+                secs = [{"id": f"p{j}", "narration": para,
+                         "on_screen_text": secs[0].get("on_screen_text", []) if j == 0 else [],
+                         "footage_query": qs[j % len(qs):] + qs[: j % len(qs)]}
+                        for j, para in enumerate(s["long_narration"])]
             if n:  # chapter title card text on the first section of each place
                 secs = [dict(secs[0], on_screen_text=[f"{n}. {place_of(s)}"] + secs[0].get("on_screen_text", [])[1:2])] + secs[1:]
             clips = pick_clips({"sections": secs, "topic": place_of(s)}, key, tmp, portrait=False, used=used, prefix=f"c{n}_")
@@ -173,10 +186,15 @@ def main():
                 clock += dur
                 k += 1
             print(f"chapter {n}: {place_of(s) if n else 'Intro'} ends {stamp(clock)}")
-        outro = {"id": "outro", "on_screen_text": ["Subscribe for the next country", "itscrazyworldtour"],
-                 "narration": "Which one would you visit first? Tell us in the comments, "
-                              "and subscribe to it's crazy world tour for the next country.",
-                 "footage_query": [f"{args.country} sunset aerial", f"{args.country} beach sunset"]}
+        outro = ({"id": "outro", "on_screen_text": ["Which temple is next? 👇", "Subscribe 🙏"],
+                  "narration": "Which temple should we visit next? Tell us in the comments, "
+                               "and subscribe to it's crazy world tour for more sacred places.",
+                  "footage_query": ["ganga aarti", "varanasi ghats sunset", "diya lamps", "hindu temple sunset"]}
+                 if sacred else
+                 {"id": "outro", "on_screen_text": ["Subscribe for the next country", "itscrazyworldtour"],
+                  "narration": "Which one would you visit first? Tell us in the comments, "
+                               "and subscribe to it's crazy world tour for the next country.",
+                  "footage_query": [f"{args.country} sunset aerial", f"{args.country} beach sunset"]})
         clips = pick_clips({"sections": [outro]}, key, tmp, portrait=False, used=used, prefix="outro")
         voice = tmp / "vout.mp3"
         voice = tts(outro["narration"], voice)

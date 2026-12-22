@@ -34,7 +34,10 @@ Rules:
 - on_screen_text: section 1 = ONE hook line (max 30 characters, curiosity or superlative, 1 emoji);
   section 2 = "📍 <Place>, <Country> <flag>"; section 3 = []; section 4 = one short question
   that invites comments (e.g. "Would you visit? 👇").
-- narration per section: one true sentence (used later in the long-form tour, not spoken in the Short).
+- narration per section: one true sentence (not spoken in the Short).
+- long_narration: a list of 6 spoken sentences, 95-120 words in total, telling the place's full story
+  for the long-form video: what and where it is, the legend or history, one remarkable fact, rituals or
+  festivals, and a practical visiting tip. True, well-known facts only; no emojis.
 - footage_query: 5 Pixabay search terms that return real AERIAL/DRONE footage of this exact place
   (place + "aerial", place + "drone", landmark names); fall back to fitting generic aerial terms last.
 - For temples and pilgrim sites: the hook is a short devotional chant or a true superlative
