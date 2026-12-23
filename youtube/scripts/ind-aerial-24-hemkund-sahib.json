@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-24-hemkund-sahib",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "hemkund-sahib",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Gurdwara at 4,600 m",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Hemkund Sahib 🏔️ | Gurdwara at 4,600 m | 4K Cinematic Aerial Views #4k",
+  "description": "Hemkund Sahib 🏔️ seen from above in 4K! 🙏✨\n\nHemkund Sahib is a Sikh gurdwara beside a glacial lake at about 4,600 m in the Himalayas.\n\nIt is ringed by seven snow peaks and is open only from about June to October.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Chamoli, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#HemkundSahib #Waheguru #Sikh #Gurdwara #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "HemkundSahib",
+    "Waheguru",
+    "Sikh",
+    "Gurdwara",
+    "Uttarakhand",
+    "Himalayas",
+    "ValleyOfFlowers",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Waheguru Ji 🙏"
+      ],
+      "narration": "Hemkund Sahib is a Sikh gurdwara beside a glacial lake at about 4,600 m in the Himalayas.",
+      "footage_query": [
+        "hemkund sahib",
+        "himalaya lake",
+        "uttarakhand mountains aerial",
+        "gurdwara",
+        "snow mountains lake"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Hemkund Sahib, Uttarakhand 🇮🇳"
+      ],
+      "narration": "It is ringed by seven snow peaks and is open only from about June to October.",
+      "footage_query": [
+        "himalaya lake",
+        "uttarakhand mountains aerial",
+        "gurdwara",
+        "snow mountains lake",
+        "hemkund sahib"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "uttarakhand mountains aerial",
+        "gurdwara",
+        "snow mountains lake",
+        "hemkund sahib",
+        "himalaya lake"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Waheguru Ji 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "gurdwara",
+        "snow mountains lake",
+        "hemkund sahib",
+        "himalaya lake",
+        "uttarakhand mountains aerial"
+      ]
+    }
+  ],
+  "thumbnail_text": "Waheguru Ji",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Hemkund Sahib is a Sikh gurdwara beside a glacial lake at about 4,600 m in the Himalayas.",
+      "url": "https://en.wikipedia.org/wiki/Hemkund"
+    }
+  ],
+  "long_narration": [
+    "Hemkund Sahib is a Sikh gurdwara set beside a glacial lake at about 4,600 metres in the Himalayas of Uttarakhand.",
+    "It is linked to Guru Gobind Singh Ji, who wrote of meditating in a past life by a lake surrounded by seven peaks.",
+    "The star-shaped gurdwara stands on the shore of the lake, ringed by seven snow-capped peaks.",
+    "Pilgrims trek about six kilometres of steep path from Ghangaria, the same base as the Valley of Flowers.",
+    "Snow blocks the route for most of the year, so the gurdwara opens only from about June to October.",
+    "Volunteers serve hot langar to every pilgrim who completes the climb."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

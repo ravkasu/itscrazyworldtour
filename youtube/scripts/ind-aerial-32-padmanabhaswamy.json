@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-32-padmanabhaswamy",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "padmanabhaswamy",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "The Temple of Hidden Treasure",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Padmanabhaswamy Temple 💛 | The Temple of Hidden Treasure | 4K Cinematic Aerial Views #4k",
+  "description": "Padmanabhaswamy Temple 💛 seen from above in 4K! 🙏✨\n\nPadmanabhaswamy Temple in Thiruvananthapuram made headlines in 2011 when vaults with vast treasure were opened.\n\nLord Vishnu reclines here on the serpent Anantha, seen through three doors.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Thiruvananthapuram, Kerala, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Padmanabhaswamy #Thiruvananthapuram #Kerala #Vishnu #Trivandrum #IncredibleIndia",
+  "tags": [
+    "Padmanabhaswamy",
+    "Thiruvananthapuram",
+    "Kerala",
+    "Vishnu",
+    "Trivandrum",
+    "Travancore",
+    "SouthIndia",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Namo Narayanaya 🙏"
+      ],
+      "narration": "Padmanabhaswamy Temple in Thiruvananthapuram made headlines in 2011 when vaults with vast treasure were opened.",
+      "footage_query": [
+        "kerala temple",
+        "thiruvananthapuram",
+        "kerala",
+        "temple pond",
+        "south india temple"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Thiruvananthapuram, Kerala 🇮🇳"
+      ],
+      "narration": "Lord Vishnu reclines here on the serpent Anantha, seen through three doors.",
+      "footage_query": [
+        "thiruvananthapuram",
+        "kerala",
+        "temple pond",
+        "south india temple",
+        "kerala temple"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "kerala",
+        "temple pond",
+        "south india temple",
+        "kerala temple",
+        "thiruvananthapuram"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namo Narayanaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "temple pond",
+        "south india temple",
+        "kerala temple",
+        "thiruvananthapuram",
+        "kerala"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Namo Narayanaya",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Padmanabhaswamy Temple in Thiruvananthapuram made headlines in 2011 when vaults with vast treasure were opened.",
+      "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+    }
+  ],
+  "long_narration": [
+    "Sri Padmanabhaswamy Temple stands at the heart of Thiruvananthapuram, Kerala's capital city.",
+    "Lord Vishnu reclines here on the serpent Anantha; the huge idol is seen through three separate doors.",
+    "The temple is closely tied to the Travancore royal family, who ruled as servants of Lord Padmanabha.",
+    "In 2011, court-ordered inspections of its underground vaults revealed gold, jewels and coins worth billions.",
+    "Its seven-storey eastern gopuram reflects in the Padma Theertham temple pond.",
+    "A strict dress code applies: men wear a mundu and women a saree or long skirt, and only Hindus may enter."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-31-yamunotri",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "yamunotri",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Where the Yamuna Is Born",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Yamunotri Temple 🏔️ | Where the Yamuna Is Born | 4K Cinematic Aerial Views #4k",
+  "description": "Yamunotri Temple 🏔️ seen from above in 4K! 🙏✨\n\nYamunotri Temple, at about 3,290 m, is the first shrine of the Char Dham yatra.\n\nPilgrims cook rice in the boiling Surya Kund hot spring as prasad.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Uttarkashi, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Yamunotri #Yamuna #CharDham #Uttarakhand #Himalayas #IncredibleIndia",
+  "tags": [
+    "Yamunotri",
+    "Yamuna",
+    "CharDham",
+    "Uttarakhand",
+    "Himalayas",
+    "SuryaKund",
+    "Garhwal",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Maa Yamuna 🙏"
+      ],
+      "narration": "Yamunotri Temple, at about 3,290 m, is the first shrine of the Char Dham yatra.",
+      "footage_query": [
+        "yamunotri",
+        "himalaya temple",
+        "uttarakhand mountains aerial",
+        "hot spring",
+        "himalaya river aerial"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Yamunotri, Uttarakhand 🇮🇳"
+      ],
+      "narration": "Pilgrims cook rice in the boiling Surya Kund hot spring as prasad.",
+      "footage_query": [
+        "himalaya temple",
+        "uttarakhand mountains aerial",
+        "hot spring",
+        "himalaya river aerial",
+        "yamunotri"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "uttarakhand mountains aerial",
+        "hot spring",
+        "himalaya river aerial",
+        "yamunotri",
+        "himalaya temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Maa Yamuna 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "hot spring",
+        "himalaya river aerial",
+        "yamunotri",
+        "himalaya temple",
+        "uttarakhand mountains aerial"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Maa Yamuna",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Yamunotri Temple, at about 3,290 m, is the first shrine of the Char Dham yatra.",
+      "url": "https://en.wikipedia.org/wiki/Yamunotri_Temple"
+    }
+  ],
+  "long_narration": [
+    "Yamunotri Temple stands at about 3,290 metres in Uttarakhand, near the source of the Yamuna river.",
+    "It is dedicated to Goddess Yamuna and is the first shrine on the Chota Char Dham yatra.",
+    "Pilgrims trek about six kilometres from Janki Chatti through a narrow mountain valley.",
+    "Beside the temple, the Surya Kund hot spring is hot enough to cook rice and potatoes tied in cloth, taken home as prasad.",
+    "Devotees also bathe in the warm waters of Jamuna Bai Kund before darshan.",
+    "The temple opens on Akshaya Tritiya and closes on Bhai Dooj, after Diwali."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

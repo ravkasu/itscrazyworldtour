@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-33-bhadrachalam",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "bhadrachalam",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Lord Rama on the Godavari",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Bhadrachalam Temple 🏹 | Lord Rama on the Godavari | 4K Cinematic Aerial Views #4k",
+  "description": "Bhadrachalam Temple 🏹 seen from above in 4K! 🙏✨\n\nBhadrachalam Temple on the Godavari is one of the most important temples of Lord Rama in South India.\n\nEach year it celebrates Sri Rama Navami with the grand celestial wedding of Sita and Rama.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Bhadradri Kothagudem, Telangana, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Bhadrachalam #SriRama #JaiShriRam #Telangana #Godavari #IncredibleIndia",
+  "tags": [
+    "Bhadrachalam",
+    "SriRama",
+    "JaiShriRam",
+    "Telangana",
+    "Godavari",
+    "RamaNavami",
+    "Ramadasu",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Shri Ram 🚩🙏"
+      ],
+      "narration": "Bhadrachalam Temple on the Godavari is one of the most important temples of Lord Rama in South India.",
+      "footage_query": [
+        "godavari river",
+        "telangana",
+        "south india temple",
+        "river temple aerial",
+        "temple hill aerial"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Bhadrachalam, Telangana 🇮🇳"
+      ],
+      "narration": "Each year it celebrates Sri Rama Navami with the grand celestial wedding of Sita and Rama.",
+      "footage_query": [
+        "telangana",
+        "south india temple",
+        "river temple aerial",
+        "temple hill aerial",
+        "godavari river"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "south india temple",
+        "river temple aerial",
+        "temple hill aerial",
+        "godavari river",
+        "telangana"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Shri Ram 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "river temple aerial",
+        "temple hill aerial",
+        "godavari river",
+        "telangana",
+        "south india temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Shri Ram 🚩🙏",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Bhadrachalam Temple on the Godavari is one of the most important temples of Lord Rama in South India.",
+      "url": "https://en.wikipedia.org/wiki/Bhadrachalam_Temple"
+    }
+  ],
+  "long_narration": [
+    "Sri Sita Ramachandra Swamy Temple stands on a hill above the Godavari river at Bhadrachalam in Telangana.",
+    "Legend says Lord Rama stayed near here with Sita and Lakshmana during their exile.",
+    "The temple was built in the seventeenth century by Kancherla Gopanna, the saint-poet known as Bhakta Ramadasu.",
+    "He is said to have spent the tax money he collected on the temple and was jailed, until Rama himself repaid the debt.",
+    "Every year on Sri Rama Navami the temple celebrates the celestial wedding of Sita and Rama, the Kalyanam.",
+    "Visit Parnasala nearby, where Sita is believed to have been taken by Ravana."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

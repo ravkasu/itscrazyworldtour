@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-23-gangotri",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "gangotri",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Where the Ganga Begins",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Gangotri Temple 🏔️ | Where the Ganga Begins | 4K Cinematic Aerial Views #4k",
+  "description": "Gangotri Temple 🏔️ seen from above in 4K! 🙏✨\n\nGangotri Temple stands at about 3,100 m on the Bhagirathi river, the source stream of the holy Ganga.\n\nThe glacier at Gaumukh, 19 km upstream, is where the river is born.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Uttarkashi, Uttarakhand, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Gangotri #Ganga #Bhagirathi #CharDham #Uttarakhand #IncredibleIndia",
+  "tags": [
+    "Gangotri",
+    "Ganga",
+    "Bhagirathi",
+    "CharDham",
+    "Uttarakhand",
+    "Himalayas",
+    "Gaumukh",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Gange 🙏🌊"
+      ],
+      "narration": "Gangotri Temple stands at about 3,100 m on the Bhagirathi river, the source stream of the holy Ganga.",
+      "footage_query": [
+        "gangotri",
+        "bhagirathi river",
+        "himalaya river aerial",
+        "uttarakhand mountains aerial",
+        "himalaya temple"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Gangotri, Uttarakhand 🇮🇳"
+      ],
+      "narration": "The glacier at Gaumukh, 19 km upstream, is where the river is born.",
+      "footage_query": [
+        "bhagirathi river",
+        "himalaya river aerial",
+        "uttarakhand mountains aerial",
+        "himalaya temple",
+        "gangotri"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "himalaya river aerial",
+        "uttarakhand mountains aerial",
+        "himalaya temple",
+        "gangotri",
+        "bhagirathi river"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Har Har Gange 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "uttarakhand mountains aerial",
+        "himalaya temple",
+        "gangotri",
+        "bhagirathi river",
+        "himalaya river aerial"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Gange",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Gangotri Temple stands at about 3,100 m on the Bhagirathi river, the source stream of the holy Ganga.",
+      "url": "https://en.wikipedia.org/wiki/Gangotri"
+    }
+  ],
+  "long_narration": [
+    "Gangotri Temple stands at about 3,100 metres in Uttarakhand, on the banks of the Bhagirathi river, the source stream of the Ganga.",
+    "Legend says King Bhagiratha meditated here until Goddess Ganga descended from heaven, caught in Lord Shiva's hair.",
+    "The white granite temple was built in the eighteenth century by the Gorkha commander Amar Singh Thapa.",
+    "About nineteen kilometres upstream lies Gaumukh, the snout of the Gangotri glacier, where the river is born.",
+    "Gangotri is one of the four shrines of the Chota Char Dham yatra.",
+    "The temple opens on Akshaya Tritiya and closes for winter around Diwali."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

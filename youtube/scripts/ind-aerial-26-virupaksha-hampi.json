@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-26-virupaksha-hampi",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "virupaksha-hampi",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Worshipped for Over 1,300 Years",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Virupaksha Temple Hampi 🛕 | Worshipped for Over 1,300 Years | 4K Cinematic Aerial Views #4k",
+  "description": "Virupaksha Temple Hampi 🛕 seen from above in 4K! 🙏✨\n\nVirupaksha Temple in Hampi has been in worship since about the 7th century.\n\nIt survived the fall of the Vijayanagara Empire, whose ruins surround it today.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Vijayanagara district, Karnataka, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Hampi #Virupaksha #Karnataka #Vijayanagara #UNESCO #IncredibleIndia",
+  "tags": [
+    "Hampi",
+    "Virupaksha",
+    "Karnataka",
+    "Vijayanagara",
+    "UNESCO",
+    "Shiva",
+    "Tungabhadra",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Namah Shivaya 🙏🕉️"
+      ],
+      "narration": "Virupaksha Temple in Hampi has been in worship since about the 7th century.",
+      "footage_query": [
+        "hampi",
+        "hampi temple",
+        "karnataka",
+        "ancient ruins india",
+        "tungabhadra river"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Hampi, Karnataka 🇮🇳"
+      ],
+      "narration": "It survived the fall of the Vijayanagara Empire, whose ruins surround it today.",
+      "footage_query": [
+        "hampi temple",
+        "karnataka",
+        "ancient ruins india",
+        "tungabhadra river",
+        "hampi"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "karnataka",
+        "ancient ruins india",
+        "tungabhadra river",
+        "hampi",
+        "hampi temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namah Shivaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "ancient ruins india",
+        "tungabhadra river",
+        "hampi",
+        "hampi temple",
+        "karnataka"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Namah Shivaya",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Virupaksha Temple in Hampi has been in worship since about the 7th century.",
+      "url": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi"
+    }
+  ],
+  "long_narration": [
+    "Virupaksha Temple stands in Hampi, Karnataka, on the banks of the Tungabhadra river.",
+    "It is dedicated to Lord Shiva as Virupaksha, and worship here goes back to about the seventh century.",
+    "The temple grew under the Vijayanagara Empire, whose capital city once surrounded it.",
+    "When the empire fell in 1565 the city was ruined, but the temple survived and worship never stopped.",
+    "Its tall eastern gopuram rises about fifty metres over the Hampi bazaar street.",
+    "Climb Hemakuta hill at sunset for a view over the temple and the boulder landscape of this UNESCO World Heritage Site."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

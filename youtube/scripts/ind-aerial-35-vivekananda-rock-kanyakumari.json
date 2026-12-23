@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-35-vivekananda-rock-kanyakumari",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "vivekananda-rock-kanyakumari",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Where Three Seas Meet",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Vivekananda Rock Kanyakumari 🌊 | Where Three Seas Meet | 4K Cinematic Aerial Views #4k",
+  "description": "Vivekananda Rock Kanyakumari 🌊 seen from above in 4K! 🙏✨\n\nVivekananda Rock Memorial stands on a rock in the sea at Kanyakumari, the southern tip of mainland India.\n\nHere the Arabian Sea, the Bay of Bengal and the Indian Ocean meet.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Kanyakumari, Tamil Nadu, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Kanyakumari #VivekanandaRock #TamilNadu #Thiruvalluvar #Sunrise #IncredibleIndia",
+  "tags": [
+    "Kanyakumari",
+    "VivekanandaRock",
+    "TamilNadu",
+    "Thiruvalluvar",
+    "Sunrise",
+    "IndianOcean",
+    "IncredibleIndia",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Shanti 🙏🌊"
+      ],
+      "narration": "Vivekananda Rock Memorial stands on a rock in the sea at Kanyakumari, the southern tip of mainland India.",
+      "footage_query": [
+        "kanyakumari",
+        "vivekananda rock",
+        "ocean rock aerial",
+        "sunrise sea india",
+        "tamil nadu"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Kanyakumari, Tamil Nadu 🇮🇳"
+      ],
+      "narration": "Here the Arabian Sea, the Bay of Bengal and the Indian Ocean meet.",
+      "footage_query": [
+        "vivekananda rock",
+        "ocean rock aerial",
+        "sunrise sea india",
+        "tamil nadu",
+        "kanyakumari"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "ocean rock aerial",
+        "sunrise sea india",
+        "tamil nadu",
+        "kanyakumari",
+        "vivekananda rock"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Shanti 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "sunrise sea india",
+        "tamil nadu",
+        "kanyakumari",
+        "vivekananda rock",
+        "ocean rock aerial"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Shanti",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Vivekananda Rock Memorial stands on a rock in the sea at Kanyakumari, the southern tip of mainland India.",
+      "url": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial"
+    }
+  ],
+  "long_narration": [
+    "Kanyakumari is the southern tip of mainland India, where the Arabian Sea, the Bay of Bengal and the Indian Ocean meet.",
+    "Just offshore stands the Vivekananda Rock Memorial, built in 1970.",
+    "Swami Vivekananda is said to have swum to this rock in 1892 and meditated here for three days.",
+    "The rock is also revered as the place where Goddess Kanyakumari did penance, and a footprint of the goddess is worshipped here.",
+    "Beside it rises the 133-foot statue of the Tamil poet Thiruvalluvar, now joined to the memorial by a glass bridge.",
+    "Ferries run from the shore; stay for sunrise and sunset over the sea."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}
