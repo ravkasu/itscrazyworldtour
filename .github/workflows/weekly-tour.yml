@@ -7,11 +7,6 @@ name: Long temple videos (3 a week)
 # goes live 9:00 AM IST next morning (Mon, Wed, Fri). Later Shorts link to it.
 # Runs queue behind each other (concurrency), so one waiting for approval is never
 # built twice from the same Shorts.
-on: YouTube counts long-form watch hours (not Shorts views) toward
-# the Partner Program. Every Sunday 3:30 PM IST this stitches the week's
-# uploaded Shorts of the current country into one 16:9 tour with chapters and
-# a thumbnail, posts a preview, and after the owner taps Approve uploads it
-# private to go live 9:00 AM IST next morning. Later Shorts link to it.
 on:
   schedule:
     # Sun, Tue, Thu 07:30 UTC = 1:00 PM IST, so each video is scheduled the day before and goes
