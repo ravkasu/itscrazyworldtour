@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-34-modhera-sun-temple",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "modhera-sun-temple",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Sunrise Lights the Sanctum",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Modhera Sun Temple ☀️ | Sunrise Lights the Sanctum | 4K Cinematic Aerial Views #4k",
+  "description": "Modhera Sun Temple ☀️ seen from above in 4K! 🙏✨\n\nModhera Sun Temple in Gujarat was built in 1026 by King Bhima I of the Chaulukya dynasty.\n\nIts stepped tank, Surya Kund, holds 108 small shrines on its steps.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Mehsana district, Gujarat, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Modhera #SunTemple #Gujarat #Surya #Chaulukya #IncredibleIndia",
+  "tags": [
+    "Modhera",
+    "SunTemple",
+    "Gujarat",
+    "Surya",
+    "Chaulukya",
+    "SuryaKund",
+    "IncredibleIndia",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Suryaya Namah ☀️🙏"
+      ],
+      "narration": "Modhera Sun Temple in Gujarat was built in 1026 by King Bhima I of the Chaulukya dynasty.",
+      "footage_query": [
+        "sun temple",
+        "gujarat temple",
+        "stepwell",
+        "ancient temple india",
+        "temple carvings"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Modhera, Gujarat 🇮🇳"
+      ],
+      "narration": "Its stepped tank, Surya Kund, holds 108 small shrines on its steps.",
+      "footage_query": [
+        "gujarat temple",
+        "stepwell",
+        "ancient temple india",
+        "temple carvings",
+        "sun temple"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "stepwell",
+        "ancient temple india",
+        "temple carvings",
+        "sun temple",
+        "gujarat temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Suryaya Namah 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "ancient temple india",
+        "temple carvings",
+        "sun temple",
+        "gujarat temple",
+        "stepwell"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Suryaya Namah ☀️🙏",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Modhera Sun Temple in Gujarat was built in 1026 by King Bhima I of the Chaulukya dynasty.",
+      "url": "https://en.wikipedia.org/wiki/Sun_Temple,_Modhera"
+    }
+  ],
+  "long_narration": [
+    "The Sun Temple at Modhera in Gujarat was built in 1026 by King Bhima the First of the Chaulukya dynasty.",
+    "It is dedicated to Surya, the sun god, and faces east so the rising sun could reach the sanctum.",
+    "In front lies the Surya Kund, a great stepped tank with 108 small shrines set into its steps.",
+    "Every surface of the dance hall is carved with gods, dancers and scenes from the epics.",
+    "Modhera became India's first solar-powered village in 2022, a fitting honour for a sun temple.",
+    "Visit in January for the Modhera Dance Festival, held against the lit temple."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

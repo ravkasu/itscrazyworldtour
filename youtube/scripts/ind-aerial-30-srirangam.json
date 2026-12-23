@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-30-srirangam",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "srirangam",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Largest Working Hindu Temple",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Ranganathaswamy Temple Srirangam 🛕 | Largest Working Hindu Temple | 4K Cinematic Aerial Views #4k",
+  "description": "Ranganathaswamy Temple Srirangam 🛕 seen from above in 4K! 🙏✨\n\nSri Ranganathaswamy Temple at Srirangam is one of the largest functioning Hindu temples in the world.\n\nIts seven walled enclosures cover about 156 acres on an island in the Kaveri river.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Tiruchirappalli, Tamil Nadu, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Srirangam #Ranganathaswamy #Vishnu #TamilNadu #Trichy #IncredibleIndia",
+  "tags": [
+    "Srirangam",
+    "Ranganathaswamy",
+    "Vishnu",
+    "TamilNadu",
+    "Trichy",
+    "Kaveri",
+    "Gopuram",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Namo Narayanaya 🙏"
+      ],
+      "narration": "Sri Ranganathaswamy Temple at Srirangam is one of the largest functioning Hindu temples in the world.",
+      "footage_query": [
+        "tamil nadu temple",
+        "gopuram",
+        "south india temple",
+        "kaveri river",
+        "temple tower"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Srirangam, Tamil Nadu 🇮🇳"
+      ],
+      "narration": "Its seven walled enclosures cover about 156 acres on an island in the Kaveri river.",
+      "footage_query": [
+        "gopuram",
+        "south india temple",
+        "kaveri river",
+        "temple tower",
+        "tamil nadu temple"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "south india temple",
+        "kaveri river",
+        "temple tower",
+        "tamil nadu temple",
+        "gopuram"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Namo Narayanaya 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "kaveri river",
+        "temple tower",
+        "tamil nadu temple",
+        "gopuram",
+        "south india temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Namo Narayanaya",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Sri Ranganathaswamy Temple at Srirangam is one of the largest functioning Hindu temples in the world.",
+      "url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"
+    }
+  ],
+  "long_narration": [
+    "Sri Ranganathaswamy Temple stands on Srirangam island in the Kaveri river, near Tiruchirappalli in Tamil Nadu.",
+    "It is dedicated to Lord Ranganatha, a reclining form of Vishnu, and is the first of the 108 Divya Desams.",
+    "Its seven concentric walls enclose about 156 acres, making it one of the largest working temples in the world.",
+    "The Rajagopuram, the main tower, rises about seventy-three metres and was completed in 1987.",
+    "The Vaikuntha Ekadasi festival in December and January draws lakhs of devotees.",
+    "Climb to the temple rooftop viewpoint to see the golden vimana and dozens of gopurams."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

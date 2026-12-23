@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-29-karni-mata-deshnoke",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "karni-mata-deshnoke",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Temple of 25,000 Holy Rats",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Karni Mata Temple 🐀 | Temple of 25,000 Holy Rats | 4K Cinematic Aerial Views #4k",
+  "description": "Karni Mata Temple 🐀 seen from above in 4K! 🙏✨\n\nKarni Mata Temple in Deshnoke, Rajasthan, is home to around 25,000 rats called kabbas.\n\nSpotting one of the rare white rats is considered a special blessing.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Deshnoke, Bikaner, Rajasthan, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#KarniMata #Deshnoke #Bikaner #Rajasthan #RatTemple #IncredibleIndia",
+  "tags": [
+    "KarniMata",
+    "Deshnoke",
+    "Bikaner",
+    "Rajasthan",
+    "RatTemple",
+    "IncredibleIndia",
+    "Desert",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Karni Mata 🙏"
+      ],
+      "narration": "Karni Mata Temple in Deshnoke, Rajasthan, is home to around 25,000 rats called kabbas.",
+      "footage_query": [
+        "rajasthan",
+        "bikaner",
+        "rajasthan temple",
+        "rajasthan desert",
+        "marble temple"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Deshnoke, Rajasthan 🇮🇳"
+      ],
+      "narration": "Spotting one of the rare white rats is considered a special blessing.",
+      "footage_query": [
+        "bikaner",
+        "rajasthan temple",
+        "rajasthan desert",
+        "marble temple",
+        "rajasthan"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "rajasthan temple",
+        "rajasthan desert",
+        "marble temple",
+        "rajasthan",
+        "bikaner"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Karni Mata 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "rajasthan desert",
+        "marble temple",
+        "rajasthan",
+        "bikaner",
+        "rajasthan temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Karni Mata",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Karni Mata Temple in Deshnoke, Rajasthan, is home to around 25,000 rats called kabbas.",
+      "url": "https://en.wikipedia.org/wiki/Karni_Mata_Temple"
+    }
+  ],
+  "long_narration": [
+    "Karni Mata Temple stands in the town of Deshnoke, about thirty kilometres from Bikaner in Rajasthan.",
+    "It is dedicated to Karni Mata, a fourteenth-century sage revered as a form of Goddess Durga.",
+    "Around twenty-five thousand rats, called kabbas, live in the temple and are fed and protected.",
+    "Devotees believe they are reborn members of Karni Mata's clan, and food they have nibbled is taken as blessed.",
+    "The temple's marble facade and silver doors were added by Maharaja Ganga Singh of Bikaner in the early twentieth century.",
+    "Spotting one of the few white rats is said to bring special luck, so watch your step and look closely."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}

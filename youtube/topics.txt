@@ -6,20 +6,7 @@
 # repeated here: Amarnath, Kedarnath, Kashi Vishwanath, Mahakaleshwar, Mallikarjuna, Somnath,
 # Baidyanath, Trimbakeshwar, Bhimashankar, Kalika Mata, Ganga Aarti Varanasi, Ayodhya,
 # Statue of Unity, Char Dham.
-India: Gangotri Temple and the Ganga's source
-India: Hemkund Sahib, Himalayas
-India: Akshardham Temple, Delhi
-India: Virupaksha Temple, Hampi
-India: Srikalahasti Temple, Andhra Pradesh
-India: Siddhivinayak Temple, Mumbai
-India: Karni Mata Temple, Deshnoke
-India: Sri Ranganathaswamy Temple, Srirangam
-India: Yamunotri Temple
-India: Padmanabhaswamy Temple, Thiruvananthapuram
-India: Bhadrachalam Sita Ramachandra Temple
-India: Modhera Sun Temple, Gujarat
-India: Vivekananda Rock Memorial, Kanyakumari
-India: Khajuraho temples
+# 23 Dec: every topic above is now a script (ind-aerial-02..36). Add new ones below.
 
 # Australia, paused (remove the leading '# ' to bring a line back):
 # Australia: Great Ocean Road

@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-25-akshardham-delhi",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "akshardham-delhi",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "Over 20,000 Carved Figures",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Akshardham Temple Delhi ✨ | Over 20,000 Carved Figures | 4K Cinematic Aerial Views #4k",
+  "description": "Akshardham Temple Delhi ✨ seen from above in 4K! 🙏✨\n\nSwaminarayan Akshardham in Delhi is carved from pink sandstone and white marble, with no steel in its structure.\n\nIts monument and walls carry over 20,000 carved figures of deities, sages and animals.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: New Delhi, Delhi, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Akshardham #Delhi #Swaminarayan #NewDelhi #IncredibleIndia #IncredibleIndia",
+  "tags": [
+    "Akshardham",
+    "Delhi",
+    "Swaminarayan",
+    "NewDelhi",
+    "IncredibleIndia",
+    "TempleArchitecture",
+    "Yamuna",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Jai Swaminarayan 🙏"
+      ],
+      "narration": "Swaminarayan Akshardham in Delhi is carved from pink sandstone and white marble, with no steel in its structure.",
+      "footage_query": [
+        "akshardham",
+        "delhi temple",
+        "new delhi aerial",
+        "delhi",
+        "temple night lights"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Akshardham, New Delhi 🇮🇳"
+      ],
+      "narration": "Its monument and walls carry over 20,000 carved figures of deities, sages and animals.",
+      "footage_query": [
+        "delhi temple",
+        "new delhi aerial",
+        "delhi",
+        "temple night lights",
+        "akshardham"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "new delhi aerial",
+        "delhi",
+        "temple night lights",
+        "akshardham",
+        "delhi temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Jai Swaminarayan 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "delhi",
+        "temple night lights",
+        "akshardham",
+        "delhi temple",
+        "new delhi aerial"
+      ]
+    }
+  ],
+  "thumbnail_text": "Jai Swaminarayan",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Swaminarayan Akshardham in Delhi is carved from pink sandstone and white marble, with no steel in its structure.",
+      "url": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+    }
+  ],
+  "long_narration": [
+    "Swaminarayan Akshardham stands on the banks of the Yamuna in New Delhi and opened in 2005.",
+    "Its central monument is carved from pink sandstone and white Italian marble, without any structural steel.",
+    "Over twenty thousand carved figures of deities, sages, dancers and animals cover its pillars and domes.",
+    "A plinth of 148 life-size stone elephants wraps around the base of the monument.",
+    "In the evening a musical fountain show tells stories from the Upanishads with water, light and sound.",
+    "Phones and bags are not allowed inside, so leave them at the free cloakroom; the temple is closed on Mondays."
+  ],
+  "status": "ready",
+  "created_at": "2026-12-23"
+}
