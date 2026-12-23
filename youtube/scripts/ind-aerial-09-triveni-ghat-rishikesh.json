@@ -108,7 +108,7 @@
       "url": "https://en.wikipedia.org/wiki/Rishikesh"
     }
   ],
-  "status": "ready",
+  "status": "uploaded",
   "created_at": "2026-12-22",
   "long_narration": [
     "Triveni Ghat is the largest ghat in Rishikesh, where the Ganga flows wide and fast out of the Himalayan foothills.",
@@ -117,5 +117,7 @@
     "Rishikesh is known as the yoga capital of the world, and ashrams line both banks of the river.",
     "Upstream, the Lakshman Jhula and Ram Jhula footbridges cross the river among temples and cafes.",
     "Arrive early for a place on the steps and float a leaf boat with a diya after the aarti."
-  ]
+  ],
+  "youtube_id": "-43YdTHGeZ4",
+  "publish_at": "2026-12-25T03:30:00Z"
 }
