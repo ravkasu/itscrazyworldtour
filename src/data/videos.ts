@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'X2mqH_Qd0IM', title: 'Golden Temple Amritsar: Waheguru Ji 🙏', topic: 'India' },
+  { id: 'hRIk5QXsAxg', title: 'Tungnath Temple: World’s Highest Shiva Temple', topic: 'India' },
+  { id: 'mlyUSyzN0rY', title: 'Har Ki Pauri Haridwar: Har Har Gange 🙏', topic: 'India' },
   { id: '02i__rut5is', title: 'Bondi Beach Australia: A Swimming Pool Inside the Ocean', topic: 'Australia' },
   { id: 'uCgOOOxoYKQ', title: 'Whitehaven Beach Australia: Sand So Pure It Squeaks', topic: 'Australia' },
   { id: 'ss6yu6q7BqY', title: 'Melbourne Australia: Australia’s First City Railway Station', topic: 'Australia' },
