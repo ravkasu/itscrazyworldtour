@@ -168,7 +168,16 @@ def plan(track, durations, voiced, opening=False):
 
 
 def fetch(track):
-    """The track's audio from the artist's own site, checked against the file measured earlier."""
+    """The track's audio, checked against the file measured earlier.
+
+    Read from the repository when the track has a "file" (artists whose site turns GitHub's
+    machines away), otherwise downloaded from the artist's own site.
+    """
+    if track.get("file"):
+        path = MUSIC / track["file"]
+        if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != track["sha256"]:
+            raise RuntimeError(f"{track['id']}: {path.name} is missing or not the file that was checked")
+        return path
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / f"{track['id']}{pathlib.PurePosixPath(track['audio_url']).suffix}"
     if not path.exists():
