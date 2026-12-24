@@ -28,7 +28,7 @@ PLACES = {
         modhera|ahmedabad|maharashtra|mumbai|pune|ellora|ajanta|nashik|shirdi|goa|karnataka|hampi|bangalore|bengaluru|
         mysore|mysuru|kerala|munnar|thiruvananthapuram|trivandrum|kochi|tamil nadu|tamilnadu|chennai|madurai|meenakshi|
         rameshwaram|rameswaram|dhanushkodi|pamban|thanjavur|tanjore|brihadeeswarar|kanyakumari|mahabalipuram|srirangam|
-        andhra|andhra pradesh|tirupati|tirumala|visakhapatnam|vizag|telangana|hyderabad|odisha|orissa|puri|konark|
+        andhra|andhra pradesh|tirupati|tirumala|visakhapatnam|vizag|telangana|hyderabad|odisha|orissa|konark|
         jagannath|kolkata|west bengal|darjeeling|assam|guwahati|meghalaya|sikkim|arunachal""",
     "Australia": """australia|australian|sydney|melbourne|brisbane|perth|adelaide|hobart|tasmania|queensland|victoria|
         new south wales|great barrier reef|whitsunday|whitsundays|whitehaven|bondi|uluru|great ocean road|
@@ -41,16 +41,21 @@ PLACES["Dubai"] = PLACES["UAE"]
 FOREIGN = """japan|japanese|kyoto|tokyo|osaka|nara|china|chinese|beijing|shanghai|hong kong|taiwan|korea|korean|seoul|
     thailand|thai|bangkok|phuket|chiang mai|vietnam|vietnamese|hanoi|cambodia|angkor|angkor wat|laos|myanmar|burma|bagan|
     indonesia|bali|java|borobudur|malaysia|kuala lumpur|batu caves|singapore|philippines|nepal|nepali|kathmandu|pokhara|
-    annapurna|everest|bhutan|tibet|sri lanka|ceylon|pakistan|bangladesh|maldives|iran|iraq|israel|jerusalem|turkey|
+    annapurna|everest|bhutan|tibet|sri lanka|ceylon|pakistan|pakistani|karachi|lahore|bangladesh|dhaka|maldives|iran|iraq|israel|jerusalem|turkey|
     istanbul|egypt|cairo|morocco|kenya|south africa|africa|europe|germany|german|bavaria|france|paris|italy|rome|venice|
     spain|portugal|england|london|scotland|ireland|united kingdom|uk|netherlands|amsterdam|belgium|switzerland|swiss|
     austria|alps|greece|greek|santorini|poland|czech|prague|hungary|budapest|romania|bulgaria|croatia|slovenia|norway|
     sweden|finland|denmark|iceland|russia|moscow|ukraine|georgia|usa|united states|america|american|new york|california|
-    florida|texas|hawaii|canada|ontario|quebec|mexico|brazil|argentina|chile|peru|colombia|ecuador|cuba|new zealand|
+    florida|texas|hawaii|oregon|washington|arizona|utah|colorado|alaska|pacific ocean|atlantic ocean|canada|ontario|quebec|mexico|brazil|argentina|chile|peru|colombia|ecuador|cuba|new zealand|
     mauritius|fiji"""
 
+# Not real footage of a place, or nothing to do with one.
+UNFIT = """ai generated|digital art|digital illustration|illustration|cartoon|3d cartoon|animation|3d animation|3d render|
+    map|outer space|money|currency|banknotes|food|street food|cooking|cuisine|breakfast|snack|tea vendor|wedding|
+    new year|happy new year|metro|railway|railway station|rodent|lizard|reptile"""
+
 # "Indian" in these phrases does not mean India.
-NOT_PLACES = re.compile(r"\b(american indian|native indian|indian summer|indian ocean|west indian|red indian)s?\b")
+NOT_PLACES = re.compile(r"\b(american indian|native indian|indian summer|indian ocean|indian beach|west indian|red indian)s?\b")
 
 
 def _regex(words):
@@ -66,8 +71,10 @@ def _own_words(country):
 
 
 def from_country(tags, country):
-    """True when the clip's tags name this country and no other one."""
+    """True when the clip's tags name this country, no other one, and real footage of a place."""
     text = NOT_PLACES.sub(" ", re.sub(r"[-_]", " ", tags.lower()))
+    if _regex(UNFIT).search(text):
+        return False
     own = _own_words(country)
     foreign = set(_FOREIGN_WORDS)
     for other in PLACES:
