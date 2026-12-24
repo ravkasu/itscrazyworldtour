@@ -65,4 +65,5 @@ The channel's 1M+ view hits (Amarnath and the other temple aerials) are ~10-13 s
 - `youtube/social.json` names the only Page and Instagram account it may post to. `hold` lists Shorts to leave out.
 - Secret `META_ACCESS_TOKEN`: a long-lived Page access token with `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic` and `instagram_content_publish`. The Meta app must be Published, or only its admins see the posts.
 - Until both are filled in, it posts nothing. To test the connection without posting: Actions › Post to Instagram and Facebook › Run workflow › check.
+- `youtube/social_backlog.json` lists older Shorts to post as well, with the licensed track that replaces their old sound. At most 5 videos go out per run.
 - Posts are recorded in `youtube/social_posts.json`. A Short already posted by hand in the last week is skipped.

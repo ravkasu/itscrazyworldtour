@@ -1,0 +1,122 @@
+{
+  "aus-fact-05-melbourne": [
+    {
+      "id": "sb-journeys",
+      "title": "Journeys",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/journeys/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Journeys' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        57.6
+      ]
+    }
+  ],
+  "aus-fact-06-whitsundays": [
+    {
+      "id": "sb-golden-hour",
+      "title": "Golden Hour",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/golden-hour/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Golden Hour' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        15.9
+      ]
+    }
+  ],
+  "aus-fact-07-bondi": [
+    {
+      "id": "sb-discovery",
+      "title": "Discovery",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/discovery/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Discovery' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        144.7
+      ]
+    }
+  ],
+  "ind-aerial-06-tirumala-tirupati": [
+    {
+      "id": "sb-soul-searcher",
+      "title": "Soul Searcher",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/soul-searcher/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Soul Searcher' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        164.6
+      ]
+    }
+  ],
+  "ind-aerial-07-vaishno-devi": [
+    {
+      "id": "km-dhaka",
+      "title": "Dhaka",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400003",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Dhaka\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        88.0
+      ]
+    }
+  ],
+  "ind-aerial-08-rameshwaram": [
+    {
+      "id": "sb-ride-the-wind",
+      "title": "Ride The Wind",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/ride-the-wind/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Ride The Wind' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        204.0
+      ]
+    }
+  ],
+  "ind-aerial-09-triveni-ghat-rishikesh": [
+    {
+      "id": "km-river-fire",
+      "title": "River Fire",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700055",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"River Fire\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        216.5
+      ]
+    }
+  ],
+  "ind-aerial-10-badrinath": [
+    {
+      "id": "sb-hymn-to-the-dawn",
+      "title": "Hymn to the Dawn",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/hymn-to-the-dawn/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Hymn to the Dawn' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        259.6
+      ]
+    }
+  ]
+}

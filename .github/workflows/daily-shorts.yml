@@ -125,8 +125,8 @@ jobs:
             echo
             cat notes.md
           } >> "$GITHUB_STEP_SUMMARY"
-          # keep only the 7 newest previews
-          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^preview-' | tail -n +8 | while read -r old; do
+          # keep only the 14 newest previews (Instagram and Facebook posts are made from them)
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^preview-' | tail -n +15 | while read -r old; do
             gh release delete "$old" --yes --cleanup-tag || true
           done
 

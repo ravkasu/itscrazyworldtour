@@ -30,7 +30,8 @@ API = "https://graph.facebook.com/v25.0"
 CONFIG = ROOT / "youtube" / "social.json"
 POSTS = ROOT / "youtube" / "social_posts.json"
 REPO = os.environ.get("GITHUB_REPOSITORY", "ravkasu/itscrazyworldtour")
-MAX_AGE = timedelta(days=3)  # after an outage, catch up on recent Shorts only
+BACKLOG = ROOT / "youtube" / "social_backlog.json"  # older Shorts to post too, with their new music
+PER_RUN = 5  # videos per run, so a backlog goes out over a day or two and not all at once
 CAPTION_LIMIT = 2200  # Instagram
 HASHTAG_LIMIT = 30  # Instagram
 YOUTUBE_ONLY = {"#shorts", "#monetization"}
@@ -143,13 +144,17 @@ def post_facebook(acc, mp4, text):
 PLATFORMS = {"instagram": post_instagram, "facebook": post_facebook}
 
 
-def due(uploads, posts, cfg, now):
-    """Shorts live on YouTube in the last few days that still miss a platform, oldest first."""
+def due(uploads, posts, cfg, now, backlog):
+    """Shorts live on YouTube that still miss a platform, oldest first."""
     done = {(p["script_id"], p["platform"]) for p in posts}
     out = []
     for u in uploads:
         live = datetime.strptime(u["publish_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-        if u.get("format") == "long" or not now - MAX_AGE <= live <= now or u["publish_at"][:10] < cfg["start_from"]:
+        if u.get("format") == "long" or live > now:
+            continue
+        if u["script_id"] in backlog:
+            u = {**u, "music": backlog[u["script_id"]], "remix": True}
+        elif u["publish_at"][:10] < cfg["start_from"]:
             continue
         if not u.get("music"):
             print(f"skip {u['script_id']}: no licensed music on record")
@@ -179,6 +184,21 @@ def download(script_id, folder):
     raise FileNotFoundError(f"no preview release has {script_id}.mp4")
 
 
+def voiced(script_id):
+    """True for narrated Shorts; aerial ones have no voice."""
+    return load_script(SCRIPTS / f"{script_id}.json").get("style") != "aerial"
+
+
+def remix(mp4, credit, voice):
+    """The same picture with the licensed track on record instead of its old sound (a voice is kept)."""
+    track = next(t for t in music.library() if t["id"] == credit["id"])
+    total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=duration", "-select_streams",
+                                  "v:0", "-of", "csv=p=0", str(mp4)], check=True, capture_output=True, text=True).stdout)
+    out = mp4.with_name(mp4.stem + "-music.mp4")
+    music.mix(mp4, [(track, credit["starts"][0], 0, total)], voice, total, out, mp4.parent)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="only check the connection, post nothing")
@@ -187,8 +207,9 @@ def main():
 
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     posts = json.loads(POSTS.read_text(encoding="utf-8"))
+    backlog = json.loads(BACKLOG.read_text(encoding="utf-8"))
     if args.dry_run:
-        for u, missing in due(load_uploads(), posts, cfg, datetime.now(timezone.utc)):
+        for u, missing in due(load_uploads(), posts, cfg, datetime.now(timezone.utc), backlog):
             print(f"\n{u['script_id']} -> {', '.join(missing)}\n{caption(load_script(SCRIPTS / (u['script_id'] + '.json')), u['music'])}")
         return
     token = os.environ.get("META_ACCESS_TOKEN", "").strip()
@@ -205,7 +226,7 @@ def main():
         return
 
     failed = False
-    todo = due(load_uploads(), posts, cfg, datetime.now(timezone.utc))
+    todo = due(load_uploads(), posts, cfg, datetime.now(timezone.utc), backlog)[:PER_RUN]
     recent = {p: recent_captions(acc, p) for p in PLATFORMS} if todo else {}
     with tempfile.TemporaryDirectory() as tmp:
         for u, missing in todo:
@@ -218,10 +239,13 @@ def main():
                         row["skipped"] = "already on the account"
                     else:
                         text = caption(load_script(SCRIPTS / f"{sid}.json"), u["music"])
-                        mp4 = mp4 or download(sid, tmp)
+                        if mp4 is None:
+                            mp4 = download(sid, tmp)
+                            if u.get("remix"):
+                                mp4 = remix(mp4, u["music"][0], voiced(sid))
                         row["post_id"] = PLATFORMS[platform](acc, mp4, text)
                         print(f"{sid}: posted to {platform}")
-                except (MetaError, OSError, ValueError, subprocess.CalledProcessError) as e:
+                except (MetaError, OSError, ValueError, RuntimeError, StopIteration, subprocess.CalledProcessError) as e:
                     failed = True
                     print(f"::error::{sid} not posted to {platform}: {e}")
                     continue
