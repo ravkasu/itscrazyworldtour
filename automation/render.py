@@ -7,6 +7,7 @@ Usage: python render.py <script-id> --out out/<id>.mp4
 """
 import argparse
 import asyncio
+import functools
 import json
 import os
 import pathlib
@@ -44,13 +45,24 @@ def probe_duration(path):
 BROAD = ["temple", "aerial", "river", "landscape", "city"]
 
 
+@functools.lru_cache(maxsize=None)
+def _pixabay(query, key):
+    """One search, paced to stay under Pixabay's limit of 100 a minute."""
+    for wait in (0, 30, 60):
+        time.sleep(0.65 + wait)
+        r = requests.get("https://pixabay.com/api/videos/", params={
+            "key": key, "q": query, "per_page": 100, "safesearch": "true", "order": "popular"}, timeout=30)
+        if r.status_code != 429:
+            break
+    r.raise_for_status()
+    return r.json().get("hits", [])
+
+
 def pixabay_search(query, key, country, portrait=True):
     """Clips for this search whose tags say they are from `country`, best shape first."""
-    r = requests.get("https://pixabay.com/api/videos/", params={
-        "key": key, "q": query, "per_page": 100, "safesearch": "true", "order": "popular"}, timeout=30)
-    r.raise_for_status()
+    hits_raw = _pixabay(query, key)
     hits, blocked = [], blocked_ids()
-    for h in r.json().get("hits", []):
+    for h in hits_raw:
         if h["id"] in blocked or not from_country(h.get("tags", ""), country):
             continue
         v = h["videos"].get("large") or {}
