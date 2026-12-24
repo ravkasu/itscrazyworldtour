@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'QPZgRXrz8mQ', title: 'Vaishno Devi Temple: Holy Cave in the Trikuta Hills', topic: 'India' },
+  { id: 'MJezbDPQ1Hw', title: 'Tirumala Tirupati Balaji: Most Visited Temple on Earth', topic: 'India' },
+  { id: '_51bhHfAlT0', title: 'Omkareshwar Jyotirlinga: Island Shaped Like Om', topic: 'India' },
   { id: 'X2mqH_Qd0IM', title: 'Golden Temple Amritsar: Waheguru Ji 🙏', topic: 'India' },
   { id: 'hRIk5QXsAxg', title: 'Tungnath Temple: World’s Highest Shiva Temple', topic: 'India' },
   { id: 'mlyUSyzN0rY', title: 'Har Ki Pauri Haridwar: Har Har Gange 🙏', topic: 'India' },
