@@ -3,13 +3,13 @@
 Usage: python tools/photo_search.py --out ../audit --ids id1 id2
 """
 import argparse
+import collections
 import io
 import json
 import pathlib
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-import requests
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
@@ -22,7 +22,7 @@ CELL, COLS, PER_SCRIPT, MIN_HEIGHT = 340, 6, 42, 1900
 
 def picture(p):
     try:
-        im = Image.open(io.BytesIO(requests.get(p["thumb"], headers=photos.HEADERS, timeout=30).content)).convert("RGB")
+        im = Image.open(io.BytesIO(photos.get(p["thumb"]).content)).convert("RGB")
         im.thumbnail((CELL, CELL - 20))
         return im
     except Exception as e:  # noqa: BLE001
@@ -40,16 +40,17 @@ def main():
     for sid in a.ids:
         found = {}
         for q in place_names(load_script(SCRIPTS / f"{sid}.json")):
-            for p in photos.search(q) + photos.search(f"{q} temple"):
+            for p in photos.search(q):
                 found.setdefault(p["title"], p)
         ok = [p for p in found.values() if photos.allowed(p) and p["h"] >= MIN_HEIGHT]
         print(f"{sid}: {len(found)} photos, {len(ok)} free to use and large enough")
+        print("  licences:", dict(collections.Counter(p["licence"] for p in found.values())))
         report[sid] = ok = ok[:PER_SCRIPT]
         if not ok:
             continue
         sheet = Image.new("RGB", (CELL * COLS, CELL * -(-len(ok) // COLS)))
         draw = ImageDraw.Draw(sheet)
-        with ThreadPoolExecutor(3) as pool:
+        with ThreadPoolExecutor(2) as pool:
             for n, im in enumerate(pool.map(picture, ok)):
                 x, y = n % COLS * CELL, n // COLS * CELL
                 if im:

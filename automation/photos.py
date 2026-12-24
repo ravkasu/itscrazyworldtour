@@ -7,6 +7,7 @@ each looked at by eye first, in "photos": ["File:...jpg", ...], one per section.
 """
 import html
 import re
+import time
 
 import requests
 
@@ -15,15 +16,27 @@ HEADERS = {"User-Agent": "travel-video-photo-tool/1.0 (python-requests)"}  # Com
 FREE = re.compile(r"^(cc0|public domain|pd\b|cc by \d)", re.I)  # "CC BY-SA 4.0" does not match
 
 
+def get(url, **kw):
+    """One polite request: a pause before each, and a wait as long as Commons asks when it is busy."""
+    for _ in range(4):
+        time.sleep(1.5)
+        r = requests.get(url, headers=HEADERS, timeout=60, **kw)
+        if r.status_code != 429:
+            break
+        after = r.headers.get("Retry-After", "")
+        time.sleep(min(int(after) if after.isdigit() else 20, 90))
+    r.raise_for_status()
+    return r
+
+
 def _text(meta, key):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", (meta.get(key) or {}).get("value", "")))).strip()
 
 
 def _photos(params, width):
-    r = requests.get(API, headers=HEADERS, timeout=60, params={
+    r = get(API, params={
         "action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": width, **params})
-    r.raise_for_status()
     out = []
     for p in r.json().get("query", {}).get("pages", []):
         info = (p.get("imageinfo") or [None])[0]
@@ -43,7 +56,10 @@ def allowed(photo):
 
 
 def search(query, width=400):
-    return _photos({"generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 50}, width)
+    """Photos marked public domain / CC0 or CC BY that match the words."""
+    return [p for lic in ("unrestricted", "attribution") for p in _photos({
+        "generator": "search", "gsrsearch": f"{query} filetype:bitmap haslicense:{lic}",
+        "gsrnamespace": 6, "gsrlimit": 50}, width)]
 
 
 def fetch(titles):
