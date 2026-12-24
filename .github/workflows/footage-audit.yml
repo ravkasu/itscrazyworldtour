@@ -8,6 +8,9 @@ on:
       ids:
         description: "Script ids, separated by spaces (empty = every ready script)"
         default: ""
+      source:
+        description: "pixabay (video clips) or photos (Wikimedia Commons; needs ids)"
+        default: "pixabay"
 
 permissions:
   contents: write # saves the pictures as a draft release
@@ -29,7 +32,10 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           IDS: ${{ inputs.ids }}
+          SOURCE: ${{ inputs.source }}
         run: |
+          # shellcheck disable=SC2086
+          [ "$SOURCE" = photos ] && { python tools/photo_search.py --out ../audit --ids $IDS; exit; }
           # shellcheck disable=SC2086
           python tools/footage_audit.py --out ../audit ${IDS:+--ids $IDS}
       - name: Save as a draft release (only repository members can see it)
