@@ -1,7 +1,8 @@
 # Music licences
 
-Every video's music comes from `library.json`. The audio is downloaded from
-the artist's own site for each video and must match the checksum on record.
+Every video's music comes from `library.json`. Kevin MacLeod's audio is
+downloaded from his site for each video. Scott Buckley's site refuses GitHub's machines, so his tracks are kept in
+`tracks/` (converted to Opus, otherwise unchanged). Every file must match the checksum on record.
 
 ## Rules
 

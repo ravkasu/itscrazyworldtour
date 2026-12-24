@@ -16,8 +16,9 @@
       ],
       "duration": 254.11,
       "loudness": -11.6,
-      "sha256": "5ad7dc183d2d18eb228d1a3db7695f45ea8fc9f6ba31de8cf769cbe4f68fac7f",
-      "audio_url": "https://www.scottbuckley.com.au/wp-content/audio/sb_sanctum.mp3"
+      "sha256": "c8800a4ec5d7da5b6e1621b5fc44766f58ede76985b328bc9701c810e69abf81",
+      "audio_url": "https://www.scottbuckley.com.au/wp-content/audio/sb_sanctum.mp3",
+      "file": "tracks/sb-sanctum.opus"
     },
     {
       "id": "sb-ride-the-wind",
@@ -35,8 +36,9 @@
       ],
       "duration": 269.7,
       "loudness": -14.0,
-      "sha256": "0adeacb87531510d91ab2b88b92ea6625e27d7346de1dc0011a8d9b3bd41388e",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/01/RideTheWind.mp3"
+      "sha256": "f027eb214839e96f936cfd770f42710fa9b0474c823448de5b679d4afea53403",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/01/RideTheWind.mp3",
+      "file": "tracks/sb-ride-the-wind.opus"
     },
     {
       "id": "sb-titan",
@@ -53,8 +55,9 @@
       ],
       "duration": 175.76,
       "loudness": -11.3,
-      "sha256": "fb921a09cc6181228b14945c7a6b90b50a83f4f38a37644a383bf7c70ea83729",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/06/sb_titan.mp3"
+      "sha256": "f7363b9b80e824c8ef598063a4334a0e7ca0411e175151b188a3170a585165fc",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/06/sb_titan.mp3",
+      "file": "tracks/sb-titan.opus"
     },
     {
       "id": "sb-ascension",
@@ -71,8 +74,9 @@
       ],
       "duration": 371.25,
       "loudness": -15.3,
-      "sha256": "72cce153866fbb5b0c5d8ffb0be2ea73bf64190e2b70a50cbcc8c83b5a8e0dbf",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/02/sb_ascension.mp3"
+      "sha256": "bf309ade71ca8235b3d4ec3579f70fe14b61d29b858c1b3d43e0f2bc5bbb4a46",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/02/sb_ascension.mp3",
+      "file": "tracks/sb-ascension.opus"
     },
     {
       "id": "sb-age-of-wonder",
@@ -89,8 +93,9 @@
       ],
       "duration": 350.93,
       "loudness": -12.5,
-      "sha256": "fc22227a67a0d016271107e425204cacc1e59a4c4ae33a9326bc83107f6c760f",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/03/AgeOfWonder.mp3"
+      "sha256": "30b43f808b0273b0c6decb248871616716739ab341bdf441297ce2d0676978e6",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/03/AgeOfWonder.mp3",
+      "file": "tracks/sb-age-of-wonder.opus"
     },
     {
       "id": "sb-passage-of-time",
@@ -107,8 +112,9 @@
       ],
       "duration": 271.38,
       "loudness": -14.1,
-      "sha256": "0066b940bec49211769790ceaf086289a634c84189bb9131002252d8495997a4",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/01/PassageOfTime.mp3"
+      "sha256": "ada03030b45db8ad2de5566b5aa33d87aa3f9df918fa6b5553d5547bbac3e0ae",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/01/PassageOfTime.mp3",
+      "file": "tracks/sb-passage-of-time.opus"
     },
     {
       "id": "sb-path-through-the-mountains",
@@ -125,8 +131,9 @@
       ],
       "duration": 320.98,
       "loudness": -14.9,
-      "sha256": "9ecf09fa119a52050961dd1fa2714934583b06356be164d4d2686387d7dd0096",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/10/PathThroughTheMountains.mp3"
+      "sha256": "d994250afe6b48d5d1830b0f3484a2cc6f5aab39af54333e3b84a702035ee248",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/10/PathThroughTheMountains.mp3",
+      "file": "tracks/sb-path-through-the-mountains.opus"
     },
     {
       "id": "sb-hymn-to-the-dawn",
@@ -143,8 +150,9 @@
       ],
       "duration": 418.34,
       "loudness": -14.2,
-      "sha256": "a7797ccc8cae700d9b0f07fc31e13424da00e406a154e308afe5d272c29aec6b",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/11/HymnToTheDawn.mp3"
+      "sha256": "8b52fe13d33472daa01a031f38580abaf35f24deb15b4777517cbea5f97286b0",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/11/HymnToTheDawn.mp3",
+      "file": "tracks/sb-hymn-to-the-dawn.opus"
     },
     {
       "id": "sb-the-great-sea",
@@ -161,8 +169,9 @@
       ],
       "duration": 281.91,
       "loudness": -14.1,
-      "sha256": "f2c2d69a0c89656e676c0fac3da23a201237951c8be7e77dcaa1705dca5b9cf8",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/01/TheGreatSea.mp3"
+      "sha256": "b94f4880c45096affecd4e01d790fb6000ba0bdf4d19a5158a717a3972826705",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/01/TheGreatSea.mp3",
+      "file": "tracks/sb-the-great-sea.opus"
     },
     {
       "id": "sb-wayfarer",
@@ -180,8 +189,9 @@
       ],
       "duration": 222.13,
       "loudness": -14.1,
-      "sha256": "641b3db74edf78b3bb4fa4e6f63ba24dc459fa01bc8c21d137553e121b3f789a",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/09/sb_wayfarer.mp3"
+      "sha256": "a38994ba8e736dce1a94fe6fbeb7ab699a2b42e2f049570ca6a29f217eff5940",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/09/sb_wayfarer.mp3",
+      "file": "tracks/sb-wayfarer.opus"
     },
     {
       "id": "sb-beyond-these-walls",
@@ -198,8 +208,9 @@
       ],
       "duration": 417.38,
       "loudness": -14.3,
-      "sha256": "a862ae87b926cbf0ef40f8535acad3174f5eec10658893312452c815dcf61866",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/05/sb_beyondthesewalls.mp3"
+      "sha256": "ebe0f47261ae25721c36e48f3795bc9e0198f48548f6f203b0b4a90b4a0fa61e",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/05/sb_beyondthesewalls.mp3",
+      "file": "tracks/sb-beyond-these-walls.opus"
     },
     {
       "id": "sb-golden-hour",
@@ -217,8 +228,9 @@
       ],
       "duration": 324.3,
       "loudness": -14.1,
-      "sha256": "fc46696027b2f55a2948e1a24176ff7562d9f99c85e9223ef65b80473d54f5fe",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/02/GoldenHour.mp3"
+      "sha256": "a3dfc5d5ed2773408442755b4cf36165eee00417b6e1ac2e5fff1bf3943ef24a",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/02/GoldenHour.mp3",
+      "file": "tracks/sb-golden-hour.opus"
     },
     {
       "id": "sb-patagonia",
@@ -236,8 +248,9 @@
       ],
       "duration": 151.21,
       "loudness": -13.4,
-      "sha256": "531769b290c4fb779dc7c31a8ecba95ca8be8885fa42dc771a1e115546c11488",
-      "audio_url": "https://www.scottbuckley.com.au/wp-content/audio/sb_patagonia.mp3"
+      "sha256": "8ab00570cd30868acb74e75796cdf6777f4f6b35862821525c83bca3de1d2f00",
+      "audio_url": "https://www.scottbuckley.com.au/wp-content/audio/sb_patagonia.mp3",
+      "file": "tracks/sb-patagonia.opus"
     },
     {
       "id": "sb-shadows-and-dust",
@@ -254,8 +267,9 @@
       ],
       "duration": 408.38,
       "loudness": -15.4,
-      "sha256": "5ea11efb8df8df8c97f944973dee2203a7b44fa1dbc21026a80035d4619a4ae5",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/11/ShadowsAndDust.mp3"
+      "sha256": "2eaeea3c1e5b5bf2a0e6a3216efeb239eebfb20beaa54cb5fdaa8f6a1ffda411",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/11/ShadowsAndDust.mp3",
+      "file": "tracks/sb-shadows-and-dust.opus"
     },
     {
       "id": "sb-memories-of-stone",
@@ -272,8 +286,9 @@
       ],
       "duration": 330.34,
       "loudness": -14.6,
-      "sha256": "1ad908e4c0e0c2a311300f6b69f2587f9161e15990ee01f18e00992f25d1b252",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/02/MemoriesOfStone.mp3"
+      "sha256": "e7e90b4f8d452bc741a0ba88a23c0910908c549dc76fee9ad2ab486cc51c4e8a",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/02/MemoriesOfStone.mp3",
+      "file": "tracks/sb-memories-of-stone.opus"
     },
     {
       "id": "sb-aurora",
@@ -290,8 +305,9 @@
       ],
       "duration": 498.77,
       "loudness": -14.9,
-      "sha256": "311ae35bf827be51372da47693357f79b8022b704d833cd26d547bbf67c117ed",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/10/Aurora.mp3"
+      "sha256": "b04979c4927798ef17353e9e2d58843c46e9227261fc97d7282428068754851f",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/10/Aurora.mp3",
+      "file": "tracks/sb-aurora.opus"
     },
     {
       "id": "sb-soul-searcher",
@@ -308,8 +324,9 @@
       ],
       "duration": 317.18,
       "loudness": -23.7,
-      "sha256": "df90d08088922d7a306e768af19c2f122b99c563cf5788ab5dca76ed6591ba96",
-      "audio_url": "https://www.scottbuckley.com.au/wp-content/uploads/sb_soulsearcher.mp3"
+      "sha256": "8f4ec854d7ed1df390b5a227a53f71fe11db25b60941ceee0b309897baec75c4",
+      "audio_url": "https://www.scottbuckley.com.au/wp-content/uploads/sb_soulsearcher.mp3",
+      "file": "tracks/sb-soul-searcher.opus"
     },
     {
       "id": "sb-journeys",
@@ -326,8 +343,9 @@
       ],
       "duration": 115.48,
       "loudness": -10.4,
-      "sha256": "86c70eeb02654b46771da58a8adced30fe8d512b6e09c529d27fe615cbe07529",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2016/09/sb_journeys.mp3"
+      "sha256": "0fd5a14974750e90317633ec6b182e6b42e998616f64e72e8ffaabfcdf307a0f",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2016/09/sb_journeys.mp3",
+      "file": "tracks/sb-journeys.opus"
     },
     {
       "id": "sb-chasing-daylight",
@@ -344,8 +362,9 @@
       ],
       "duration": 273.86,
       "loudness": -14.1,
-      "sha256": "f8581d155e0a05ea2e0a58ca430917587d308157ac5551f441ea8745b875feee",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/03/sb_chasingdaylight.mp3"
+      "sha256": "2fda32d2d1d69348d4a480427d1a2c4f925222944242edecc6ba77642b3807c1",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/03/sb_chasingdaylight.mp3",
+      "file": "tracks/sb-chasing-daylight.opus"
     },
     {
       "id": "sb-discovery",
@@ -362,8 +381,9 @@
       ],
       "duration": 235.3,
       "loudness": -14.8,
-      "sha256": "e4629422bd18a927950167dabfbe7c77c061595329da367f2407a8b4021fb832",
-      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/01/sb_discovery.mp3"
+      "sha256": "d1c6b4f120a79baaa4bdbcddca0236854ce9d5067a6f9ac1d32f7ce47a42bcc5",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/01/sb_discovery.mp3",
+      "file": "tracks/sb-discovery.opus"
     },
     {
       "id": "km-dhaka",
