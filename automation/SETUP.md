@@ -58,3 +58,11 @@ From then on, every new Short's description links to the latest tour of its coun
 
 The channel's 1M+ view hits (Amarnath and the other temple aerials) are ~10-13 s vertical 4K aerials with music, one hook line and no talking. New scripts now default to that style (`"style": "aerial"`, example in `youtube/examples/aerial-example.json`). Each section still carries one true sentence of narration, which the weekly long tour uses. Set the repo variable `SHORT_STYLE=fact` to go back to 40 s narrated fact Shorts.
 **Music:** `automation/music.py` matches a licensed track to each script, puts the scene cuts on its accents, and adds the credit to the description. With no suitable licensed track the video has no music.
+
+## Instagram and Facebook
+
+`social-post.yml` runs at 9:45 AM and 5:45 PM IST. It posts the Shorts that are already live on YouTube as Reels on the Facebook Page and its linked Instagram account, with the music credit in the caption. Long videos stay on YouTube only.
+- `youtube/social.json` names the only Page and Instagram account it may post to. `hold` lists Shorts to leave out.
+- Secret `META_ACCESS_TOKEN`: a long-lived Page access token with `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic` and `instagram_content_publish`. The Meta app must be Published, or only its admins see the posts.
+- Until both are filled in, it posts nothing. To test the connection without posting: Actions › Post to Instagram and Facebook › Run workflow › check.
+- Posts are recorded in `youtube/social_posts.json`. A Short already posted by hand in the last week is skipped.

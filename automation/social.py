@@ -1,0 +1,236 @@
+"""Post Shorts that are already live on YouTube to the Facebook Page and Instagram as Reels.
+
+Needs the secret META_ACCESS_TOKEN: a Page access token (or a system user token)
+that can publish to the Page and its linked Instagram professional account.
+youtube/social.json names the one Page and Instagram account allowed; if the
+token belongs to any other account, nothing is posted.
+
+Only Shorts with a recorded music licence are posted, and the credit goes in the
+caption. A Short already on the account (for example posted by hand) is skipped.
+Posts are recorded in youtube/social_posts.json.
+
+Usage: python social.py [--check] [--dry-run]
+"""
+import argparse
+import json
+import os
+import pathlib
+import re
+import subprocess
+import tempfile
+import time
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+import music
+from common import ROOT, SCRIPTS, load_script, load_uploads
+
+API = "https://graph.facebook.com/v25.0"
+CONFIG = ROOT / "youtube" / "social.json"
+POSTS = ROOT / "youtube" / "social_posts.json"
+REPO = os.environ.get("GITHUB_REPOSITORY", "ravkasu/itscrazyworldtour")
+MAX_AGE = timedelta(days=3)  # after an outage, catch up on recent Shorts only
+CAPTION_LIMIT = 2200  # Instagram
+HASHTAG_LIMIT = 30  # Instagram
+YOUTUBE_ONLY = {"#shorts", "#monetization"}
+
+
+class MetaError(RuntimeError):
+    pass
+
+
+def call(method, url, token, **kw):
+    """One Meta API call. The token travels in a header so it never shows up in a logged URL."""
+    headers = {"Authorization": f"OAuth {token}", **kw.pop("headers", {})}
+    try:
+        r = requests.request(method, url, headers=headers, timeout=300, **kw)
+    except requests.RequestException as e:
+        raise MetaError(f"network problem: {type(e).__name__}") from None
+    try:
+        body = r.json()
+    except ValueError:
+        body = {}
+    if not r.ok or "error" in body:
+        err = body.get("error", {})
+        err = err if isinstance(err, dict) else {"message": str(err)}
+        raise MetaError(f"HTTP {r.status_code}: {err.get('message', 'no details')} (code {err.get('code')})")
+    return body
+
+
+def connect(token, cfg):
+    """The Page token and account ids, only if they are the accounts named in social.json."""
+    page = call("GET", f"{API}/{cfg['facebook_page_id']}", token,
+                params={"fields": "id,name,access_token,instagram_business_account{id,username}"})
+    ig = page.get("instagram_business_account") or {}
+    if page["id"] != cfg["facebook_page_id"]:
+        raise MetaError("the token belongs to a different Facebook Page")
+    if ig.get("username", "").lower() != cfg["instagram_username"].lower():
+        raise MetaError(f"Instagram account linked to the Page is {ig.get('username') or 'missing'}, "
+                        f"expected {cfg['instagram_username']}")
+    return {"token": page.get("access_token", token), "page": page["id"], "page_name": page["name"],
+            "ig": ig["id"], "ig_name": ig["username"]}
+
+
+def caption(script, tracks):
+    """The YouTube description without its YouTube-only lines, plus the music credit."""
+    lines = []
+    for line in script["description"].split("\n"):
+        if line.startswith("#"):
+            line = " ".join(t for t in line.split() if t.lower() not in YOUTUBE_ONLY)
+            if not line:
+                continue
+        lines.append(line.replace("Subscribe to itscrazyworldtour", "Follow itscrazyworldtour"))
+    text = music.with_credits("\n".join(lines), tracks, limit=CAPTION_LIMIT)
+    if len(re.findall(r"#\w+", text)) > HASHTAG_LIMIT:
+        raise ValueError("more than 30 hashtags")
+    return text
+
+
+def words(text):
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def already_there(title, captions):
+    """True if a recent post names the same place (the title up to its first |)."""
+    place = words(title.split("|")[0])
+    return bool(place) and any(place in words(c) for c in captions)
+
+
+def recent_captions(acc, platform):
+    """Captions of the last week's posts; an older post of the same temple is a different video."""
+    if platform == "instagram":
+        url, text, when = f"{API}/{acc['ig']}/media", "caption", "timestamp"
+    else:
+        url, text, when = f"{API}/{acc['page']}/video_reels", "description", "created_time"
+    rows = call("GET", url, acc["token"], params={"fields": f"{text},{when}", "limit": 50}).get("data", [])
+    since = datetime.now(timezone.utc) - timedelta(days=7)
+    return [r.get(text) or "" for r in rows if datetime.strptime(r[when], "%Y-%m-%dT%H:%M:%S%z") > since]
+
+
+def send_file(url, token, mp4):
+    size = mp4.stat().st_size
+    with open(mp4, "rb") as fh:
+        call("POST", url, token, data=fh, headers={
+            "offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"})
+
+
+def post_instagram(acc, mp4, text):
+    c = call("POST", f"{API}/{acc['ig']}/media", acc["token"], data={
+        "media_type": "REELS", "upload_type": "resumable", "caption": text, "share_to_feed": "true"})["id"]
+    send_file(f"https://rupload.facebook.com/ig-api-upload/v25.0/{c}", acc["token"], mp4)
+    for _ in range(20):
+        status = call("GET", f"{API}/{c}", acc["token"], params={"fields": "status_code"}).get("status_code")
+        if status == "FINISHED":
+            break
+        if status in ("ERROR", "EXPIRED"):
+            raise MetaError(f"Instagram could not process the video ({status})")
+        time.sleep(30)
+    else:
+        raise MetaError("Instagram was still processing the video after 10 minutes")
+    return call("POST", f"{API}/{acc['ig']}/media_publish", acc["token"], data={"creation_id": c})["id"]
+
+
+def post_facebook(acc, mp4, text):
+    url = f"{API}/{acc['page']}/video_reels"
+    vid = call("POST", url, acc["token"], data={"upload_phase": "start"})["video_id"]
+    send_file(f"https://rupload.facebook.com/video-upload/v25.0/{vid}", acc["token"], mp4)
+    call("POST", url, acc["token"], data={
+        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": text})
+    return vid
+
+
+PLATFORMS = {"instagram": post_instagram, "facebook": post_facebook}
+
+
+def due(uploads, posts, cfg, now):
+    """Shorts live on YouTube in the last few days that still miss a platform, oldest first."""
+    done = {(p["script_id"], p["platform"]) for p in posts}
+    out = []
+    for u in uploads:
+        live = datetime.strptime(u["publish_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        if u.get("format") == "long" or not now - MAX_AGE <= live <= now or u["publish_at"][:10] < cfg["start_from"]:
+            continue
+        if not u.get("music"):
+            print(f"skip {u['script_id']}: no licensed music on record")
+            continue
+        if u["script_id"] in cfg["hold"]:
+            print(f"skip {u['script_id']}: on hold ({cfg['hold'][u['script_id']]})")
+            continue
+        missing = [p for p in PLATFORMS if (u["script_id"], p) not in done]
+        if missing:
+            out.append((u, missing))
+    return out
+
+
+def download(script_id, folder):
+    """The rendered file from the newest preview release that has it (the same file YouTube got)."""
+    rows = json.loads(subprocess.run(["gh", "api", f"repos/{REPO}/releases?per_page=100"],
+                                     check=True, capture_output=True, text=True).stdout)
+    rows = [r for r in rows if r["tag_name"].startswith("preview-")]
+    for r in sorted(rows, key=lambda r: r["created_at"], reverse=True):
+        for a in r["assets"]:
+            if a["name"] == f"{script_id}.mp4":
+                out = pathlib.Path(folder) / a["name"]
+                with open(out, "wb") as fh:
+                    subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream",
+                                    f"repos/{REPO}/releases/assets/{a['id']}"], check=True, stdout=fh)
+                return out
+    raise FileNotFoundError(f"no preview release has {script_id}.mp4")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true", help="only check the connection, post nothing")
+    ap.add_argument("--dry-run", action="store_true", help="show what would be posted; needs no token")
+    args = ap.parse_args()
+
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    posts = json.loads(POSTS.read_text(encoding="utf-8"))
+    if args.dry_run:
+        for u, missing in due(load_uploads(), posts, cfg, datetime.now(timezone.utc)):
+            print(f"\n{u['script_id']} -> {', '.join(missing)}\n{caption(load_script(SCRIPTS / (u['script_id'] + '.json')), u['music'])}")
+        return
+    token = os.environ.get("META_ACCESS_TOKEN", "").strip()
+    if not (token and cfg["facebook_page_id"] and cfg["instagram_username"]):
+        print("Instagram and Facebook are not connected yet. Nothing posted.")
+        if args.check:
+            raise SystemExit(1)
+        return
+    acc = connect(token, cfg)
+    print(f"Connected: Facebook Page {acc['page_name']}, Instagram @{acc['ig_name']}")
+    if args.check:
+        for p in PLATFORMS:
+            print(f"{p}: {len(recent_captions(acc, p))} recent posts readable")
+        return
+
+    failed = False
+    todo = due(load_uploads(), posts, cfg, datetime.now(timezone.utc))
+    recent = {p: recent_captions(acc, p) for p in PLATFORMS} if todo else {}
+    with tempfile.TemporaryDirectory() as tmp:
+        for u, missing in todo:
+            sid, mp4 = u["script_id"], None
+            for platform in missing:
+                row = {"script_id": sid, "platform": platform}
+                try:
+                    if already_there(u["title"], recent[platform]):
+                        print(f"{sid}: already on {platform}, skipped")
+                        row["skipped"] = "already on the account"
+                    else:
+                        text = caption(load_script(SCRIPTS / f"{sid}.json"), u["music"])
+                        mp4 = mp4 or download(sid, tmp)
+                        row["post_id"] = PLATFORMS[platform](acc, mp4, text)
+                        print(f"{sid}: posted to {platform}")
+                except (MetaError, OSError, ValueError, subprocess.CalledProcessError) as e:
+                    failed = True
+                    print(f"::error::{sid} not posted to {platform}: {e}")
+                    continue
+                row["at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                posts.append(row)
+                POSTS.write_text(json.dumps(posts, indent=2) + "\n", encoding="utf-8")
+    if failed:
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()
