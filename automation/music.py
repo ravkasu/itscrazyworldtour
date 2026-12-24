@@ -207,7 +207,7 @@ def mix(video, segments, voiced, total, out, tmp):
         part = tmp / f"music{n}.wav"
         subprocess.run(["ffmpeg", "-y", "-ss", f"{start:.3f}", "-t", f"{length:.3f}", "-i", str(fetch(track)),
                         "-ar", "48000", "-ac", "2", str(part)], check=True, capture_output=True)
-        gain = (-27 if voiced else -14) - loudness(part)
+        gain = (-24 if voiced else -14) - loudness(part)
         fade_in = fade if n else 0.08 if not voiced else 0.8
         fade_out = fade if n < len(segments) - 1 else min(2.5 if voiced else 1.0, length / 3)
         inputs += ["-i", str(part)]
@@ -219,7 +219,7 @@ def mix(video, segments, voiced, total, out, tmp):
         gain = -15 - loudness(video)
         graph.append(f"[0:a]aresample=48000,volume={gain:.2f}dB,asplit=2[voice][key]")
         # The music dips a little further whenever someone speaks and comes back in the pauses.
-        graph.append("[bed][key]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=700[low]")
+        graph.append("[bed][key]sidechaincompress=threshold=0.05:ratio=2:attack=40:release=350[low]")
         graph.append("[voice][low]amix=inputs=2:duration=first:normalize=0[all]")
     else:
         graph.append(f"[bed]apad=whole_dur={total:.3f}[all]")
