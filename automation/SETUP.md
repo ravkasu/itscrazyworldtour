@@ -33,8 +33,7 @@ https://github.com/ravkasu/itscrazyworldtour/settings/environments/new
 In the GitHub mobile app: Profile › Settings › Notifications, make sure **Actions** / deployment reviews are on.
 
 ## 4. Optional
-- **Music**: upload 2–3 safe library tracks (Pixabay / YouTube Audio Library mp3) to `youtube/music/`
-  (repo › youtube › music › Add file › Upload files). Without music the Shorts have voice only.
+- **Music**: chosen per video from the licensed tracks in `youtube/music/library.json` (see `youtube/music/LICENSES.md`).
 - **Auto-written scripts**: free key from https://aistudio.google.com/apikey as secret `GEMINI_API_KEY`.
   Then the job writes new scripts itself from `youtube/topics.txt` when the queue runs low.
   Without it, only the ready scripts in `youtube/scripts/` are used.
@@ -58,4 +57,4 @@ From then on, every new Short's description links to the latest tour of its coun
 ## Short style: viral aerial (default)
 
 The channel's 1M+ view hits (Amarnath and the other temple aerials) are ~10-13 s vertical 4K aerials with music, one hook line and no talking. New scripts now default to that style (`"style": "aerial"`, example in `youtube/examples/aerial-example.json`). Each section still carries one true sentence of narration, which the weekly long tour uses. Set the repo variable `SHORT_STYLE=fact` to go back to 40 s narrated fact Shorts.
-**Music matters for this style:** put 5-10 royalty-free mp3s (YouTube Audio Library, epic or cinematic) in `youtube/music/`. Without music, only the hook line is spoken.
+**Music:** `automation/music.py` matches a licensed track to each script, puts the scene cuts on its accents, and adds the credit to the description. With no suitable licensed track the video has no music.

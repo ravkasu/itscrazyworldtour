@@ -1,8 +1,7 @@
 """Render one vertical 1080x1920 Short from a script JSON.
 
-Footage: Pixabay video API (PIXABAY_API_KEY). Voice: edge-tts. Music: a file
-from youtube/music/ (the script's music_file if present, else any). Text:
-each section's on_screen_text, burned in with ffmpeg drawtext.
+Footage: Pixabay video API (PIXABAY_API_KEY). Voice: edge-tts. Music: a
+licensed track matched to the script and cut to its accents (music.py). Text: each section's on_screen_text, burned in with ffmpeg drawtext.
 
 Usage: python render.py <script-id> --out out/<id>.mp4
 """
@@ -11,7 +10,6 @@ import asyncio
 import json
 import os
 import pathlib
-import random
 import re
 import subprocess
 import sys
@@ -20,7 +18,8 @@ import time
 
 import requests
 
-from common import MUSIC, SCRIPTS, load_script
+import music
+from common import SCRIPTS, load_script
 from footage import NoFootage, blocked_ids, from_country
 
 W, H, FPS = 1080, 1920, 30
@@ -168,20 +167,12 @@ def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300):
     cmd += [
         "-filter_complex",
         f"[0:v]{','.join(vf)}[v];[1:a]aresample=44100,aformat=channel_layouts=stereo,apad[a]",
-        "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}",
+        "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}",
         "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", str(out),
     ]
     run(cmd)
     return out
-
-
-def pick_music(script):
-    want = script.get("music_file")
-    if want and (MUSIC / want).exists():
-        return MUSIC / want
-    files = sorted(MUSIC.glob("*.mp3")) + sorted(MUSIC.glob("*.m4a"))
-    return random.Random(script["id"]).choice(files) if files else None
 
 
 def render(script_id, out):
@@ -200,37 +191,39 @@ def render(script_id, out):
             used |= {int(x) for x in used_file.read_text().split() if x.isdigit()}
         clips = pick_clips(script, key, tmp, used=used)
         used_file.write_text("\n".join(str(x) for x in sorted(used)) + "\n")
-        parts = []
         aerial = script.get("style") == "aerial"
-        music = pick_music(script)
-        for i, sec in enumerate(script["sections"]):
-            voice, dur = None, float(sec.get("duration", 6))
+        sections = script["sections"]
+        durs = [float(sec.get("duration", 6)) for sec in sections]
+        music_file = out.parent / ".used_music_ids"
+        taken = music_file.read_text().split() if music_file.exists() else []
+        track = music.choose(script, sum(durs) + 8, taken)
+        voices = []
+        for i, sec in enumerate(sections):
+            voice = None
             # "aerial" = the channel's viral format (Amarnath 1M+): ~12 s of pure 4K aerial
             # footage, music, one hook line, no narration. Without music, only the hook is spoken.
-            speak = (not music and i == 0) if aerial else script.get("voice", True)
+            speak = (not track and i == 0) if aerial else script.get("voice", True)
             if speak and sec.get("narration"):
-                voice = tmp / f"voice{i}.mp3"
-                voice = tts(sec["narration"], voice)
-                dur = max(dur, probe_duration(voice) + 0.35)
-            parts.append(render_section(sec, clips[i]["path"], voice, dur, tmp, i))
+                voice = tts(sec["narration"], tmp / f"voice{i}.mp3")
+                durs[i] = max(durs[i], probe_duration(voice) + 0.35)
+            voices.append(voice)
+        start = 0.0
+        if track:
+            start, durs = music.plan(track, durs, [bool(v) for v in voices])
+        parts = [render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, i) for i, sec in enumerate(sections)]
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{p}'\n" for p in parts))
         joined = tmp / "joined.mp4"
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
         total = probe_duration(joined)
-        if music:
-            fade = max(total - 1.5, 0)
-            run(["ffmpeg", "-y", "-i", str(joined), "-stream_loop", "-1", "-i", str(music),
-                 "-filter_complex",
-                 f"[1:a]volume={0.6 if aerial else 0.16},afade=t=in:d=0.5,afade=t=out:st={fade:.2f}:d=1.5[m];"
-                 f"[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
-                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                 "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)])
+        if track:
+            music.mix(joined, [(track, start, 0, total)], any(voices), total, out, tmp)
+            music_file.write_text("\n".join(taken + [track["id"]]) + "\n")
         else:
-            print("::warning::No music in youtube/music/, rendering with voice only.")
             run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(out)])
-    meta = {"id": script_id, "duration": round(total, 1), "music": music.name if music else None,
+    meta = {"id": script_id, "duration": round(total, 1), "music": music.record([track] if track else []),
             "pixabay_ids": [c["pixabay_id"] for c in clips]}
+    out.with_suffix(".music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     out.with_suffix(".json").write_text(json.dumps(meta, indent=2))
     print(f"rendered {out} ({total:.1f}s)")
 

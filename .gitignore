@@ -4,6 +4,7 @@ dist/
 .DS_Store
 .env
 out/
+youtube/music/.cache/
 picked.txt
 notes.md
 __pycache__/

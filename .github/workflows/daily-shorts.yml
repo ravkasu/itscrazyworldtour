@@ -111,6 +111,10 @@ jobs:
             for id in ${{ steps.render.outputs.ids }}; do
               title=$(python -c "import json,sys;print(json.load(open('youtube/scripts/$id.json'))['title'])")
               echo "- **$id**: $title"
+              echo
+              echo "Music:"
+              cat "out/$id.music.txt"
+              echo
             done
           } > notes.md
           gh release create "$tag" out/*.mp4 --prerelease --title "Shorts preview $(TZ=Asia/Kolkata date '+%d %b')" --notes-file notes.md

@@ -47,7 +47,9 @@ Rules:
 - Otherwise the hook must be a true, surprising fact or superlative. Put a Wikipedia or official URL in "sources".
 - Title, description and tags MUST follow the example's style exactly (flag emoji, "| hook |",
   "4K Cinematic Aerial Views #4k", the fixed lines, the two hashtag lines, 30 tags with place-specific first).
-- status: "ready". contains_synthetic_media: false. music_file: "".
+- music_tags: the 2-4 words that best describe the music this video needs, judged from its story, feeling,
+  pictures and viewers, chosen only from: sacred, indian, serene, majestic, epic, uplifting, emotional, mysterious, festive, water, mountain, city.
+- status: "ready". contains_synthetic_media: false.
 
 Example:
 {example}
@@ -70,7 +72,9 @@ Rules:
 - Facts must be true and well known; put a Wikipedia or official URL per fact in "sources".
 - Title, description and tags MUST follow the example's style exactly (flag emoji, "| hook |",
   "4K Cinematic Aerial Views #4k", the fixed lines, the two hashtag lines, ~30 tags with place-specific first).
-- status: "ready". contains_synthetic_media: false. music_file: "".
+- music_tags: the 2-4 words that best describe the music this video needs, judged from its story, feeling,
+  pictures and viewers, chosen only from: sacred, indian, serene, majestic, epic, uplifting, emotional, mysterious, festive, water, mountain, city.
+- status: "ready". contains_synthetic_media: false.
 
 Example:
 {example}

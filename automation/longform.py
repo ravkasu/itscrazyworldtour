@@ -20,8 +20,9 @@ import re
 import tempfile
 from datetime import datetime
 
+import music
 from common import IST, SCRIPTS, gh_output, load_script
-from render import clean, pick_clips, pick_music, probe_duration, render_section, run, tts
+from render import clean, pick_clips, probe_duration, render_section, run, tts
 
 W, H = 1920, 1080
 FLAGS = {"Australia": "🇦🇺", "Dubai": "🇦🇪", "UAE": "🇦🇪", "India": "🇮🇳"}
@@ -151,6 +152,7 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
         parts, marks, used, clock, k = [], [], set(), 0.0, 0
+        segments = []  # (track, start in track, from, to): each temple gets its own music
         sacred = args.country == "India"
         intro = {"id": "intro",
                  "on_screen_text": ([f"{len(chapters)} sacred temples", "of India in 4K 🙏"] if sacred
@@ -179,13 +181,19 @@ def main():
                 secs = [dict(secs[0], on_screen_text=[f"{n}. {place_of(s)}"] + secs[0].get("on_screen_text", [])[1:2])] + secs[1:]
             clips = pick_clips({"sections": secs, "topic": place_of(s) if n else "", "country": args.country}, key, tmp,
                                portrait=False, used=used, prefix=f"c{n}_", allow_reuse=True)
+            voices = [tts(sec["narration"], tmp / f"v{k + i}.mp3") for i, sec in enumerate(secs)]
+            durs = [probe_duration(v) + 0.45 for v in voices]
+            began = clock
+            track = music.choose(s if n else chapters[0], sum(durs) + 0.6 * len(durs) + 12,
+                                 [x[0]["id"] for x in segments])
+            if track:
+                start, durs = music.plan(track, durs, [True] * len(durs), opening=True)
             for i, sec in enumerate(secs):
-                voice = tmp / f"v{k}.mp3"
-                voice = tts(sec["narration"], voice)
-                dur = probe_duration(voice) + 0.45
-                parts.append(render_section(sec, clips[i]["path"], voice, dur, tmp, k, w=W, h=H, text_top=760))
-                clock += dur
+                parts.append(render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, k, w=W, h=H, text_top=760))
+                clock += probe_duration(parts[-1])  # real length, so music and chapters never drift
                 k += 1
+            if track:
+                segments.append((track, start, began, clock))
             print(f"chapter {n}: {place_of(s) if n else 'Intro'} ends {stamp(clock)}")
         outro = ({"id": "outro", "on_screen_text": ["Which temple is next? 👇", "Subscribe 🙏"],
                   "narration": "Which temple should we visit next? Tell us in the comments, "
@@ -209,19 +217,18 @@ def main():
         joined = tmp / "joined.mp4"
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
         total = probe_duration(joined)
-        music = pick_music({"id": vid_id})
         mp4 = out / f"{vid_id}.mp4"
-        if music:
-            run(["ffmpeg", "-y", "-i", str(joined), "-stream_loop", "-1", "-i", str(music), "-filter_complex",
-                 f"[1:a]volume=0.12,afade=t=out:st={max(total - 3, 0):.2f}:d=3[m];"
-                 "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
-                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                 "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)])
+        if segments:
+            if segments[-1][3] >= clock - dur - 0.01:  # the last temple's music carries on under the goodbye
+                segments[-1] = segments[-1][:3] + (total,)
+            music.mix(joined, segments, True, total, mp4, tmp)
         else:
             run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(mp4)])
 
     thumbnail(mp4, out / f"{vid_id}.jpg", args.country, len(chapters), marks)
     meta = build_meta(args.country, chapters, marks, vid_id, total)
+    meta["music"] = music.record([x[0] for x in segments])
+    (out / f"{vid_id}.music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     (out / f"{vid_id}.meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     print(f"rendered {mp4} ({stamp(total)}) with {len(chapters)} chapters")
     gh_output("ids", vid_id)

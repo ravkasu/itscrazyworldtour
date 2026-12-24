@@ -92,6 +92,7 @@ jobs:
           print("Watch the tour and its thumbnail, then approve the run to schedule it for 9:00 AM IST.\n")
           print(f"**{m['title']}** ({int(m['duration']) // 60} min {int(m['duration']) % 60} s)\n")
           print("```\n" + m["description"] + "\n```")
+          print("\nMusic:\n" + open(f"out/{sys.argv[1]}.music.txt").read())
           PY
           gh release create "$tag" out/*.mp4 out/*.jpg --prerelease --title "Long tour preview $(TZ=Asia/Kolkata date '+%d %b')" --notes-file notes.md
           { echo "## Tour ready for review"; echo "Watch: ${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag"; } >> "$GITHUB_STEP_SUMMARY"

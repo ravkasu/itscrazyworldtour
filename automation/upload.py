@@ -17,6 +17,7 @@ import os
 import pathlib
 from datetime import datetime, timedelta, timezone
 
+import music
 from common import SCRIPTS, load_script, load_uploads, next_publish_time, save_script, save_uploads
 
 TRAVEL_CATEGORY = "19"
@@ -69,7 +70,7 @@ def upload_long(args, yt, uploads, publish_iso):
             print(f"skip {meta['id']}: already uploaded")
             continue
         body = {
-            "snippet": {"title": meta["title"][:100], "description": meta["description"][:5000],
+            "snippet": {"title": meta["title"][:100], "description": music.with_credits(meta["description"], meta.get("music")),
                         "tags": meta["tags"], "categoryId": TRAVEL_CATEGORY, "defaultLanguage": "en"},
             "status": {"privacyStatus": "private", "publishAt": publish_iso,
                        "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
@@ -97,6 +98,7 @@ def upload_long(args, yt, uploads, publish_iso):
         uploads.append({
             "script_id": meta["id"], "youtube_id": vid, "publish_at": publish_iso, "format": "long",
             "title": meta["title"], "country": meta["country"], "site_title": meta["site_title"],
+            "music": meta.get("music", []),
             "on_site": False, "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
         save_uploads(uploads)
@@ -142,11 +144,16 @@ def main():
             print(f"skip {sid}: already uploaded")
             continue
         publish_iso = short_slot(uploads)
+        meta_file = mp4.with_suffix(".json")
+        meta = json.loads(meta_file.read_text()) if meta_file.exists() else {}
+        tracks = meta.get("music")
+        tracks = tracks if isinstance(tracks, list) else []  # older renders stored a file name
         body = {
             "snippet": {
                 "title": script["title"][:100],
-                "description": with_tour_link(script["description"], long_link(uploads, script.get("country", "Australia")),
-                                              script.get("country", "Australia"))[:5000],
+                "description": music.with_credits(
+                    with_tour_link(script["description"], long_link(uploads, script.get("country", "Australia")),
+                                   script.get("country", "Australia")), tracks),
                 "tags": script.get("tags", []),
                 "categoryId": TRAVEL_CATEGORY,
                 "defaultLanguage": script.get("language", "en"),
@@ -168,15 +175,14 @@ def main():
         uploads.append({
             "script_id": sid, "youtube_id": vid, "publish_at": publish_iso,
             "title": script["title"], "country": script.get("country", "Australia"),
-            "site_title": script.get("site_title", ""), "on_site": False,
+            "site_title": script.get("site_title", ""), "on_site": False, "music": tracks,
             "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
         save_uploads(uploads)
-        meta = mp4.with_suffix(".json")
-        if meta.exists():
+        if meta:
             used_file = SCRIPTS.parent / "used_clips.json"
             used = json.loads(used_file.read_text()) if used_file.exists() else []
-            used += [c for c in json.loads(meta.read_text()).get("pixabay_ids", []) if c not in used]
+            used += [c for c in meta.get("pixabay_ids", []) if c not in used]
             used_file.write_text(json.dumps(used) + "\n")
 
 
