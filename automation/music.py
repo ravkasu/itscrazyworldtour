@@ -29,7 +29,7 @@ LICENCES = {
     "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
 }
 REST = 8  # a track rests for this many videos after it was used (fewer in a small library)
-MIN_SCORE = 2.0
+MIN_SCORE = 1.0  # one clear match; below that no music is better than the wrong music
 ALTERNATIVES = (
     "No suitable licensed track was free for this video, so it has no background music. "
     "Licensed options to add by hand: Epidemic Sound or Artlist (paid; confirm the plan covers YouTube, "
