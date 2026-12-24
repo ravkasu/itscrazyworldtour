@@ -98,7 +98,7 @@ def choose(script, need, taken=()):
     want, tracks = profile(script), library()
     history = list(reversed(list(taken))) + recent_tracks()
     resting = set(history[:min(REST, len(tracks) // 2)])
-    best = None
+    found = []
     for t in tracks:
         if t["duration"] < need + 3 or t["id"] in resting or set(t.get("not_for", [])) & set(want):
             continue
@@ -106,28 +106,39 @@ def choose(script, need, taken=()):
         if fit < MIN_SCORE:
             continue
         # Among good matches, favour the ones the channel has used least.
-        score = fit - 0.35 * history.count(t["id"])
-        if best is None or score > best[0]:
-            best = (score, t)
-    if best:
-        reasons = [tag for tag in best[1]["tags"] if tag in want]
-        print(f"  music: {best[1]['title']} by {best[1]['artist']} (matches {', '.join(reasons)})")
-        return best[1]
+        found.append((fit - 0.35 * history.count(t["id"]), t["id"], t))
+    for _, _, t in sorted(found, key=lambda x: x[:2], reverse=True):
+        try:
+            fetch(t)
+        except (requests.RequestException, RuntimeError) as e:  # site down or file changed: next best
+            print(f"::warning::{t['id']} skipped: {type(e).__name__}")
+            continue
+        print(f"  music: {t['title']} by {t['artist']} (matches {', '.join(x for x in t['tags'] if x in want)})")
+        return t
     print("::warning::" + ALTERNATIVES)
     return None
+
+
+def used_starts(track):
+    """Passages of this track that past videos already used."""
+    f = SCRIPTS.parent / "uploads.json"
+    rows = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    return [s for r in rows for m in r.get("music", []) if m["id"] == track["id"] for s in m.get("starts", [])]
 
 
 def plan(track, durations, voiced, opening=False):
     """Where to start in the track, and scene lengths whose cuts land on musical accents.
 
     Voiced scenes are only ever lengthened (the voice must fit); silent ones move up to 0.45 s
-    either way. `opening` keeps to the first part of the track, for calm starts under a voice.
+    either way. A passage an earlier video used is avoided while there are others. `opening` keeps to the first part of the track, for calm starts under a voice.
     """
     a = analysis(track)
     marks, energy, total = a["marks"], a["energy"], sum(durations)
     top = max(energy) or 1
     last = a["duration"] - total - 0.5 * len(durations) - 2
     starts = [t for t, _ in marks if t <= last and (not opening or t <= max(last * 0.4, 1))] or [0.0]
+    used = used_starts(track)
+    starts = [t for t in starts if all(abs(t - u) >= total for u in used)] or starts
     best = None
     for start in starts:
         clock, lens, sync, j = start, [], 0.0, 0
@@ -157,7 +168,7 @@ def plan(track, durations, voiced, opening=False):
 
 
 def fetch(track):
-    """The track's audio, from the project's own copy, checked against the recorded checksum."""
+    """The track's audio from the artist's own site, checked against the file measured earlier."""
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / f"{track['id']}{pathlib.PurePosixPath(track['audio_url']).suffix}"
     if not path.exists():
@@ -166,7 +177,7 @@ def fetch(track):
         path.write_bytes(r.content)
     if hashlib.sha256(path.read_bytes()).hexdigest() != track["sha256"]:
         path.unlink()
-        raise RuntimeError(f"{track['id']}: audio does not match the licensed file on record")
+        raise RuntimeError(f"{track['id']}: not the file that was checked and measured")
     return path
 
 
@@ -209,11 +220,12 @@ def mix(video, segments, voiced, total, out, tmp):
                     "-t", f"{total:.3f}", "-movflags", "+faststart", str(out)], check=True, capture_output=True)
 
 
-def record(tracks):
-    """What is stored and shown with the video for each track, once each."""
+def record(segments):
+    """What is stored and shown with the video for each track, once each. segments: as for mix()."""
     keys = ("id", "title", "artist", "source", "licence", "verified_on", "credit")
-    return [{**{k: t[k] for k in keys}, "licence_url": LICENCES[t["licence"]]}
-            for t in {t["id"]: t for t in tracks}.values()]
+    return [{**{k: t[k] for k in keys}, "licence_url": LICENCES[t["licence"]],
+             "starts": [round(s[1], 1) for s in segments if s[0]["id"] == t["id"]]}
+            for t in {s[0]["id"]: s[0] for s in segments}.values()]
 
 
 def with_credits(description, music, limit=5000):

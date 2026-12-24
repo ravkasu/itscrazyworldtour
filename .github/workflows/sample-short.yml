@@ -63,5 +63,7 @@ jobs:
           ls out/*.mp4 >/dev/null 2>&1 || exit 0
           tag="sample-${{ github.run_number }}"
           gh release create "$tag" out/*.mp4 --prerelease --target "${{ github.sha }}" \
-            --title "Sample Short (not uploaded)" --notes "Sample render for review. Never uploaded to YouTube."
+            --title "Sample Short (not uploaded)" --notes "Sample render for review. Never uploaded to YouTube.
+
+          $(tail -n +1 out/*.music.txt)"
           echo "Watch: ${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"

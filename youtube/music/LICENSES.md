@@ -1,6 +1,7 @@
 # Music licences
 
-Every video's music comes from `library.json`. The audio itself is in the `music-library` release.
+Every video's music comes from `library.json`. The audio is downloaded from
+the artist's own site for each video and must match the checksum on record.
 
 ## Rules
 
@@ -23,5 +24,5 @@ Every video's music comes from `library.json`. The audio itself is in the `music
 ## Adding a track
 
 List it in `library.json` with `id`, `title`, `artist`, `source`, `licence`, `verified_on`, `credit`, `tags`
-(from the list in `automation/music.py`) and optional `not_for` tags, then run
-`python tools/music_library.py <id> <audio file>` from `automation/`.
+(from the list in `automation/music.py`) `audio_url` (the MP3 on
+the artist's site) and optional `not_for` tags, then run `python tools/music_library.py <id>` from `automation/`.

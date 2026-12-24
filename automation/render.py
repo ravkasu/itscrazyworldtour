@@ -221,7 +221,7 @@ def render(script_id, out):
             music_file.write_text("\n".join(taken + [track["id"]]) + "\n")
         else:
             run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(out)])
-    meta = {"id": script_id, "duration": round(total, 1), "music": music.record([track] if track else []),
+    meta = {"id": script_id, "duration": round(total, 1), "music": music.record([(track, start, 0, total)] if track else []),
             "pixabay_ids": [c["pixabay_id"] for c in clips]}
     out.with_suffix(".music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     out.with_suffix(".json").write_text(json.dumps(meta, indent=2))

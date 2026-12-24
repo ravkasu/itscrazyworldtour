@@ -1,3 +1,497 @@
 {
-  "tracks": []
+  "tracks": [
+    {
+      "id": "sb-sanctum",
+      "title": "Sanctum",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/sanctum/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Sanctum' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "sacred",
+        "majestic",
+        "uplifting",
+        "indian"
+      ],
+      "duration": 254.11,
+      "loudness": -11.6,
+      "sha256": "5ad7dc183d2d18eb228d1a3db7695f45ea8fc9f6ba31de8cf769cbe4f68fac7f",
+      "audio_url": "https://www.scottbuckley.com.au/wp-content/audio/sb_sanctum.mp3"
+    },
+    {
+      "id": "sb-ride-the-wind",
+      "title": "Ride The Wind",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/ride-the-wind/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Ride The Wind' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "epic",
+        "emotional",
+        "majestic",
+        "water"
+      ],
+      "duration": 269.7,
+      "loudness": -14.0,
+      "sha256": "0adeacb87531510d91ab2b88b92ea6625e27d7346de1dc0011a8d9b3bd41388e",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/01/RideTheWind.mp3"
+    },
+    {
+      "id": "sb-titan",
+      "title": "Titan",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/titan/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Titan' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "epic",
+        "majestic",
+        "mountain"
+      ],
+      "duration": 175.76,
+      "loudness": -11.3,
+      "sha256": "fb921a09cc6181228b14945c7a6b90b50a83f4f38a37644a383bf7c70ea83729",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/06/sb_titan.mp3"
+    },
+    {
+      "id": "sb-ascension",
+      "title": "Ascension",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/ascension/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Ascension' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "uplifting",
+        "majestic",
+        "emotional"
+      ],
+      "duration": 371.25,
+      "loudness": -15.3,
+      "sha256": "72cce153866fbb5b0c5d8ffb0be2ea73bf64190e2b70a50cbcc8c83b5a8e0dbf",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/02/sb_ascension.mp3"
+    },
+    {
+      "id": "sb-age-of-wonder",
+      "title": "Age of Wonder",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/age-of-wonder/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Age of Wonder' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "epic",
+        "majestic",
+        "city"
+      ],
+      "duration": 350.93,
+      "loudness": -12.5,
+      "sha256": "fc22227a67a0d016271107e425204cacc1e59a4c4ae33a9326bc83107f6c760f",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/03/AgeOfWonder.mp3"
+    },
+    {
+      "id": "sb-passage-of-time",
+      "title": "Passage of Time",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/passage-of-time/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Passage of Time' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "mysterious",
+        "majestic",
+        "sacred"
+      ],
+      "duration": 271.38,
+      "loudness": -14.1,
+      "sha256": "0066b940bec49211769790ceaf086289a634c84189bb9131002252d8495997a4",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/01/PassageOfTime.mp3"
+    },
+    {
+      "id": "sb-path-through-the-mountains",
+      "title": "Path Through The Mountains",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/path-through-the-mountains/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Path Through The Mountains' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "mountain",
+        "mysterious",
+        "epic"
+      ],
+      "duration": 320.98,
+      "loudness": -14.9,
+      "sha256": "9ecf09fa119a52050961dd1fa2714934583b06356be164d4d2686387d7dd0096",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/10/PathThroughTheMountains.mp3"
+    },
+    {
+      "id": "sb-hymn-to-the-dawn",
+      "title": "Hymn to the Dawn",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/hymn-to-the-dawn/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Hymn to the Dawn' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "uplifting",
+        "sacred"
+      ],
+      "duration": 418.34,
+      "loudness": -14.2,
+      "sha256": "a7797ccc8cae700d9b0f07fc31e13424da00e406a154e308afe5d272c29aec6b",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2022/11/HymnToTheDawn.mp3"
+    },
+    {
+      "id": "sb-the-great-sea",
+      "title": "The Great Sea",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/the-great-sea/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'The Great Sea' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "water",
+        "majestic",
+        "epic"
+      ],
+      "duration": 281.91,
+      "loudness": -14.1,
+      "sha256": "f2c2d69a0c89656e676c0fac3da23a201237951c8be7e77dcaa1705dca5b9cf8",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/01/TheGreatSea.mp3"
+    },
+    {
+      "id": "sb-wayfarer",
+      "title": "Wayfarer",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/wayfarer/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Wayfarer' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "uplifting",
+        "emotional",
+        "epic",
+        "mountain"
+      ],
+      "duration": 222.13,
+      "loudness": -14.1,
+      "sha256": "641b3db74edf78b3bb4fa4e6f63ba24dc459fa01bc8c21d137553e121b3f789a",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/09/sb_wayfarer.mp3"
+    },
+    {
+      "id": "sb-beyond-these-walls",
+      "title": "Beyond These Walls",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/beyond-these-walls/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Beyond These Walls' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "mysterious",
+        "emotional",
+        "serene"
+      ],
+      "duration": 417.38,
+      "loudness": -14.3,
+      "sha256": "a862ae87b926cbf0ef40f8535acad3174f5eec10658893312452c815dcf61866",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/05/sb_beyondthesewalls.mp3"
+    },
+    {
+      "id": "sb-golden-hour",
+      "title": "Golden Hour",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/golden-hour/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Golden Hour' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "uplifting",
+        "serene",
+        "sacred",
+        "water"
+      ],
+      "duration": 324.3,
+      "loudness": -14.1,
+      "sha256": "fc46696027b2f55a2948e1a24176ff7562d9f99c85e9223ef65b80473d54f5fe",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/02/GoldenHour.mp3"
+    },
+    {
+      "id": "sb-patagonia",
+      "title": "Patagonia",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/patagonia/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Patagonia' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "uplifting",
+        "mountain",
+        "epic",
+        "festive"
+      ],
+      "duration": 151.21,
+      "loudness": -13.4,
+      "sha256": "531769b290c4fb779dc7c31a8ecba95ca8be8885fa42dc771a1e115546c11488",
+      "audio_url": "https://www.scottbuckley.com.au/wp-content/audio/sb_patagonia.mp3"
+    },
+    {
+      "id": "sb-shadows-and-dust",
+      "title": "Shadows and Dust",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/shadows-and-dust/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Shadows and Dust' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "mysterious",
+        "serene",
+        "sacred"
+      ],
+      "duration": 408.38,
+      "loudness": -15.4,
+      "sha256": "5ea11efb8df8df8c97f944973dee2203a7b44fa1dbc21026a80035d4619a4ae5",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/11/ShadowsAndDust.mp3"
+    },
+    {
+      "id": "sb-memories-of-stone",
+      "title": "Memories Of Stone",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/memories-of-stone/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Memories Of Stone' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "mysterious",
+        "emotional"
+      ],
+      "duration": 330.34,
+      "loudness": -14.6,
+      "sha256": "1ad908e4c0e0c2a311300f6b69f2587f9161e15990ee01f18e00992f25d1b252",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/02/MemoriesOfStone.mp3"
+    },
+    {
+      "id": "sb-aurora",
+      "title": "Aurora",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/aurora/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Aurora' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "water",
+        "mountain"
+      ],
+      "duration": 498.77,
+      "loudness": -14.9,
+      "sha256": "311ae35bf827be51372da47693357f79b8022b704d833cd26d547bbf67c117ed",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/10/Aurora.mp3"
+    },
+    {
+      "id": "sb-soul-searcher",
+      "title": "Soul Searcher",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/soul-searcher/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Soul Searcher' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "sacred",
+        "mysterious",
+        "emotional"
+      ],
+      "duration": 317.18,
+      "loudness": -23.7,
+      "sha256": "df90d08088922d7a306e768af19c2f122b99c563cf5788ab5dca76ed6591ba96",
+      "audio_url": "https://www.scottbuckley.com.au/wp-content/uploads/sb_soulsearcher.mp3"
+    },
+    {
+      "id": "sb-journeys",
+      "title": "Journeys",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/journeys/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Journeys' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "uplifting",
+        "festive",
+        "city"
+      ],
+      "duration": 115.48,
+      "loudness": -10.4,
+      "sha256": "86c70eeb02654b46771da58a8adced30fe8d512b6e09c529d27fe615cbe07529",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2016/09/sb_journeys.mp3"
+    },
+    {
+      "id": "sb-chasing-daylight",
+      "title": "Chasing Daylight",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/chasing-daylight/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Chasing Daylight' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "emotional",
+        "city"
+      ],
+      "duration": 273.86,
+      "loudness": -14.1,
+      "sha256": "f8581d155e0a05ea2e0a58ca430917587d308157ac5551f441ea8745b875feee",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/03/sb_chasingdaylight.mp3"
+    },
+    {
+      "id": "sb-discovery",
+      "title": "Discovery",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/discovery/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Discovery' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "uplifting",
+        "epic",
+        "city"
+      ],
+      "duration": 235.3,
+      "loudness": -14.8,
+      "sha256": "e4629422bd18a927950167dabfbe7c77c061595329da367f2407a8b4021fb832",
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/01/sb_discovery.mp3"
+    },
+    {
+      "id": "km-dhaka",
+      "title": "Dhaka",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400003",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Dhaka\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "indian",
+        "sacred",
+        "mysterious",
+        "serene"
+      ],
+      "duration": 248.24,
+      "loudness": -19.0,
+      "sha256": "2196a22f4a96de9c03e3d6c1589ac5b3234641caa7f1afd2299b0e418ab53ab0",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dhaka.mp3"
+    },
+    {
+      "id": "km-jalandhar",
+      "title": "Jalandhar",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400018",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Jalandhar\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "indian",
+        "festive",
+        "mysterious"
+      ],
+      "duration": 248.95,
+      "loudness": -13.5,
+      "sha256": "3f518d9eeba6011473e3c46920b5b776b53091eb22cb005c723ec311d3fecfad",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jalandhar.mp3"
+    },
+    {
+      "id": "km-vadodora-chill-mix",
+      "title": "Vadodora Chill Mix",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400050",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Vadodora Chill Mix\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "indian",
+        "festive",
+        "uplifting"
+      ],
+      "duration": 222.75,
+      "loudness": -12.8,
+      "sha256": "6b23dfc9cbc4d70c0f800fd19ecb92806823e5d1d64998046c63dacb30007736",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Vadodora%20Chill%20Mix.mp3"
+    },
+    {
+      "id": "km-hidden-wonders",
+      "title": "Hidden Wonders",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700006",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Hidden Wonders\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "indian",
+        "mysterious",
+        "majestic"
+      ],
+      "duration": 179.67,
+      "loudness": -16.1,
+      "sha256": "e70bdc46c8e72dc48cf88debb8a4b2b219824f2bc0314246790a1ad08d85879f",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Wonders.mp3"
+    },
+    {
+      "id": "km-river-fire",
+      "title": "River Fire",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700055",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"River Fire\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "sacred",
+        "serene",
+        "water",
+        "festive"
+      ],
+      "duration": 400.07,
+      "loudness": -17.4,
+      "sha256": "144bee0ef41d730a5dfcef7f2499321f14c39681274054e6183d5884fb4d6b95",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/River%20Fire.mp3"
+    },
+    {
+      "id": "km-spirit-of-the-girl",
+      "title": "Spirit of the Girl",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700057",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Spirit of the Girl\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "sacred",
+        "serene",
+        "emotional"
+      ],
+      "duration": 413.39,
+      "loudness": -25.6,
+      "sha256": "c8cd388d857c3d7bbf9c79eb9a6a50349d2019e037a74b07fc7b441aecf1024e",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spirit%20of%20the%20Girl.mp3"
+    },
+    {
+      "id": "km-lotus",
+      "title": "Lotus",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900019",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Lotus\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "tags": [
+        "indian",
+        "festive",
+        "serene"
+      ],
+      "duration": 328.31,
+      "loudness": -17.7,
+      "sha256": "7e4b1082894152588912177cba33ac99dd6f79b9473fbc4873a67210f1c7da11",
+      "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lotus.mp3"
+    }
+  ]
 }

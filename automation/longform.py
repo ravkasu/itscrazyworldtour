@@ -227,7 +227,7 @@ def main():
 
     thumbnail(mp4, out / f"{vid_id}.jpg", args.country, len(chapters), marks)
     meta = build_meta(args.country, chapters, marks, vid_id, total)
-    meta["music"] = music.record([x[0] for x in segments])
+    meta["music"] = music.record(segments)
     (out / f"{vid_id}.music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     (out / f"{vid_id}.meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
     print(f"rendered {mp4} ({stamp(total)}) with {len(chapters)} chapters")
