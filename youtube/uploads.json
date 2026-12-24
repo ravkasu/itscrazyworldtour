@@ -130,5 +130,80 @@
     "music": [],
     "on_site": false,
     "uploaded_at": "2026-12-24T15:25:09Z"
+  },
+  {
+    "script_id": "ind-aerial-11-kailasa-ellora",
+    "youtube_id": "_DgFJ6AezT4",
+    "publish_at": "2026-12-26T03:30:00Z",
+    "title": "🇮🇳 Kailasa Temple Ellora 🪨 | Carved From One Single Rock | 4K Cinematic Aerial Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-passage-of-time",
+        "title": "Passage of Time",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/passage-of-time/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Passage of Time' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          206.1
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-24T16:48:28Z"
+  },
+  {
+    "script_id": "ind-aerial-12-meenakshi-madurai",
+    "youtube_id": "Q1i2c8PnyPI",
+    "publish_at": "2026-12-26T03:30:00Z",
+    "title": "🇮🇳 Meenakshi Amman Temple 🌈 | 14 Towers of Colourful Gods | 4K Cinematic Aerial Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-sanctum",
+        "title": "Sanctum",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/sanctum/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Sanctum' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          163.8
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-24T16:48:31Z"
+  },
+  {
+    "script_id": "ind-aerial-13-jagannath-puri",
+    "youtube_id": "Cj1HggiHt1s",
+    "publish_at": "2026-12-26T03:30:00Z",
+    "title": "🇮🇳 Jagannath Temple Puri 🚩 | Flag Changed Every Single Day | 4K Cinematic Aerial Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "km-vadodora-chill-mix",
+        "title": "Vadodora Chill Mix",
+        "artist": "Kevin MacLeod",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400050",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "\"Vadodora Chill Mix\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          94.2
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-24T16:48:32Z"
   }
 ]
