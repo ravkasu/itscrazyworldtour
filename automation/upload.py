@@ -38,6 +38,22 @@ def youtube_client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
+def safe_tags(tags, budget=480):
+    """YouTube rejects the whole upload (400 invalidTags) if tags total over 500 characters.
+    It counts a comma between tags and quotes around any tag with a space; < and > are banned."""
+    out, used = [], 0
+    for t in tags:
+        t = " ".join(str(t).replace("<", "").replace(">", "").split())[:100]
+        if not t or t.lower() in (o.lower() for o in out):
+            continue
+        cost = len(t) + (2 if " " in t else 0) + (1 if out else 0)
+        if used + cost > budget:
+            break
+        out.append(t)
+        used += cost
+    return out
+
+
 def long_link(uploads, country):
     longs = [u for u in uploads if u.get("format") == "long" and u.get("country") == country]
     return f"https://youtu.be/{longs[-1]['youtube_id']}" if longs else None
@@ -71,7 +87,7 @@ def upload_long(args, yt, uploads, publish_iso):
             continue
         body = {
             "snippet": {"title": meta["title"][:100], "description": music.with_credits(meta["description"], meta.get("music")),
-                        "tags": meta["tags"], "categoryId": TRAVEL_CATEGORY, "defaultLanguage": "en"},
+                        "tags": safe_tags(meta["tags"]), "categoryId": TRAVEL_CATEGORY, "defaultLanguage": "en"},
             "status": {"privacyStatus": "private", "publishAt": publish_iso,
                        "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
         }
@@ -154,7 +170,7 @@ def main():
                 "description": music.with_credits(
                     with_tour_link(script["description"], long_link(uploads, script.get("country", "Australia")),
                                    script.get("country", "Australia")), tracks),
-                "tags": script.get("tags", []),
+                "tags": safe_tags(script.get("tags", [])),
                 "categoryId": TRAVEL_CATEGORY,
                 "defaultLanguage": script.get("language", "en"),
             },
