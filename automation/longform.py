@@ -22,6 +22,7 @@ from datetime import datetime
 
 import music
 from common import IST, SCRIPTS, gh_output, load_script
+from footage import NoFootage
 from render import clean, pick_clips, probe_duration, render_section, run, tts
 
 W, H = 1920, 1080
@@ -40,7 +41,7 @@ def place_of(s):
     return head[: -len(c)].strip() if head.endswith(c) else head
 
 
-def chapters_for(country, min_n, max_n):
+def chapters_for(country):
     rows = []
     for p in sorted(SCRIPTS.glob("*.json")):
         s = load_script(p)
@@ -48,7 +49,19 @@ def chapters_for(country, min_n, max_n):
             continue
         if s.get("status") == "uploaded" and not s.get("in_long"):
             rows.append(s)
-    return rows[:max_n] if len(rows) >= min_n else []
+    return rows
+
+
+def chapter_sections(s):
+    """The spoken parts of a chapter: the place's longer story when it has one (legend, history,
+    how to visit), else the Short's lines. Much more watch time than the Short's lines."""
+    secs = [x for x in s["sections"] if x.get("narration")]
+    if not s.get("long_narration"):
+        return [{**x, "duration": 7} for x in secs]
+    qs = list(dict.fromkeys(q for x in s["sections"] for q in x.get("footage_query", [])))
+    return [{"id": f"p{j}", "narration": para,
+             "on_screen_text": secs[0].get("on_screen_text", []) if j == 0 else [], "footage_query": qs}
+            for j, para in enumerate(s["long_narration"])]
 
 
 def stamp(sec):
@@ -139,11 +152,6 @@ def main():
     ap.add_argument("--out", default="../out")
     args = ap.parse_args()
 
-    chapters = chapters_for(args.country, args.min_chapters, args.max_chapters)
-    if not chapters:
-        print(f"::notice::Fewer than {args.min_chapters} new {args.country} Shorts since the last tour; nothing to build.")
-        gh_output("ids", "")
-        return
     key = os.environ["PIXABAY_API_KEY"]
     vid_id = f"{args.country.lower()[:3]}-long-{datetime.now(IST):%Y%m%d}"
     out = pathlib.Path(args.out)
@@ -151,7 +159,23 @@ def main():
 
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
-        parts, marks, used, clock, k = [], [], set(), 0.0, 0
+        # Only places we have real footage of become chapters; the others wait for a later video.
+        chapters, picked, used = [], [None], set()
+        for s in chapters_for(args.country):
+            if len(chapters) == args.max_chapters:
+                break
+            try:
+                picked.append(pick_clips({**s, "sections": chapter_sections(s)}, key, tmp, portrait=False, used=used,
+                                         prefix=f"c{len(picked)}_", long=True))
+                chapters.append(s)
+            except NoFootage as e:
+                print(f"::notice::{s['id']} left out: {e}")
+        if len(chapters) < args.min_chapters:
+            print(f"::notice::Only {len(chapters)} new {args.country} places with real footage "
+                  f"(need {args.min_chapters}); nothing to build.")
+            gh_output("ids", "")
+            return
+        parts, marks, clock, k = [], [], 0.0, 0
         segments = []  # (track, start in track, from, to): each temple gets its own music
         sacred = args.country == "India"
         intro = {"id": "intro",
@@ -163,24 +187,17 @@ def main():
                                f"Stay to the end for the most surprising one."),
                  "footage_query": (["india temple aerial", "ganga aarti", "varanasi ghats", "hindu temple"] if sacred else
                                    [f"{args.country} aerial", f"{args.country} landscape", f"{args.country} drone"])}
+        picked[0] = pick_clips({"sections": [intro], "country": args.country}, key, tmp, portrait=False, used=used,
+                               prefix="intro", long=True)
         for n, s in enumerate([{"id": "intro", "sections": [intro]}] + chapters):
             if n:
                 marks.append((clock, place_of(s)))
             else:
                 marks.append((0, "Intro"))
-            secs = [x for x in s["sections"] if x.get("narration")]
-            if n and s.get("long_narration"):
-                # Full chapter: the longer story of the place (legend, history, how to visit),
-                # one fresh landscape clip per paragraph. Much more watch time than the Short's lines.
-                qs = list(dict.fromkeys(q for x in s["sections"] for q in x.get("footage_query", [])))
-                secs = [{"id": f"p{j}", "narration": para,
-                         "on_screen_text": secs[0].get("on_screen_text", []) if j == 0 else [],
-                         "footage_query": qs[j % len(qs):] + qs[: j % len(qs)]}
-                        for j, para in enumerate(s["long_narration"])]
+            secs = chapter_sections(s)
+            clips = picked[n]
             if n:  # chapter title card text on the first section of each place
                 secs = [dict(secs[0], on_screen_text=[f"{n}. {place_of(s)}"] + secs[0].get("on_screen_text", [])[1:2])] + secs[1:]
-            clips = pick_clips({"sections": secs, "topic": place_of(s) if n else "", "country": args.country}, key, tmp,
-                               portrait=False, used=used, prefix=f"c{n}_", allow_reuse=True)
             voices = [tts(sec["narration"], tmp / f"v{k + i}.mp3") for i, sec in enumerate(secs)]
             durs = [probe_duration(v) + 0.45 for v in voices]
             began = clock
@@ -189,7 +206,8 @@ def main():
             if track:
                 start, durs = music.plan(track, durs, [True] * len(durs), opening=True)
             for i, sec in enumerate(secs):
-                parts.append(render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, k, w=W, h=H, text_top=760))
+                parts.append(render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, k, w=W, h=H, text_top=760,
+                                            start=clips[i]["start"]))
                 clock += probe_duration(parts[-1])  # real length, so music and chapters never drift
                 k += 1
             if track:
@@ -205,7 +223,7 @@ def main():
                                "and subscribe to it's crazy world tour for the next country.",
                   "footage_query": [f"{args.country} sunset aerial", f"{args.country} beach sunset"]})
         clips = pick_clips({"sections": [outro], "country": args.country}, key, tmp, portrait=False, used=used,
-                           prefix="outro", allow_reuse=True)
+                           prefix="outro", long=True)
         voice = tmp / "vout.mp3"
         voice = tts(outro["narration"], voice)
         dur = probe_duration(voice) + 1.5

@@ -84,5 +84,17 @@ def from_country(tags, country):
     return not _regex("|".join(sorted(foreign - own))).search(text)
 
 
+def place_names(script):
+    """The temple (or place) of a script and its own area: town, district, local river. Not the state."""
+    if script.get("place_tags"):
+        return script["place_tags"]
+    return [script["topic"].replace("-", " ")] if script.get("topic") else []
+
+
+def shows_place(tags, places):
+    """True when the clip's tags name one of these places."""
+    return bool(_regex("|".join(p.lower() for p in places)).search(re.sub(r"[-_]", " ", tags.lower())))
+
+
 def blocked_ids():
     return set(json.loads(BLOCKED.read_text())) if BLOCKED.exists() else set()

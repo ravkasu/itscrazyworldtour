@@ -40,6 +40,9 @@ Rules:
   festivals, and a practical visiting tip. True, well-known facts only; no emojis.
 - footage_query: 5 Pixabay search terms that return real AERIAL/DRONE footage of this exact place
   (place + "aerial", place + "drone", landmark names); fall back to fitting generic aerial terms last.
+- place_tags: 3-8 names that a video tag would use for this exact place and its own town, district or
+  local river (e.g. ["omkareshwar", "mandhata", "khandwa"]). Never the state or country: only clips tagged
+  with one of these names are used, so viewers never see a different place.
 - For temples and pilgrim sites: the hook is a short devotional chant or a true superlative
   (e.g. "Har Har Mahadev 🙏🕉️", "Jai Shri Ram 🚩", "Jai Mata Di 🙏"), the closing question asks viewers to
   comment the deity's chant, and footage prefers aarti, diyas, bells, ghats and the temple from above.
@@ -112,7 +115,7 @@ def write_with_gemini(topic):
     data["id"] = sid
     data["status"] = "ready"
     data["written_by"] = GEMINI_MODEL
-    for k in ("title", "description", "tags", "sections"):
+    for k in ("title", "description", "tags", "sections", "place_tags"):
         if not data.get(k):
             raise ValueError(f"Gemini script for {topic!r} is missing {k}")
     data["title"] = data["title"][:100]

@@ -20,7 +20,7 @@ import requests
 
 import music
 from common import SCRIPTS, load_script
-from footage import NoFootage, blocked_ids, from_country
+from footage import NoFootage, blocked_ids, from_country, place_names, shows_place
 
 W, H, FPS = 1080, 1920, 30
 VOICE = os.environ.get("TTS_VOICE", "en-US-AndrewNeural")
@@ -40,7 +40,7 @@ def probe_duration(path):
     return float(json.loads(out)["format"]["duration"])
 
 
-# Searched for long videos only, when a chapter's own searches run out of clips.
+# Extra searches for the intro and goodbye of long videos, which are about the whole country.
 BROAD = ["temple", "aerial", "river", "landscape", "city"]
 
 
@@ -58,48 +58,64 @@ def pixabay_search(query, key, country, portrait=True):
             v = h["videos"].get("medium") or {}
         if v.get("url") and h.get("duration", 0) >= 4:
             tall = v.get("height", 0) > v.get("width", 1)
-            hits.append({"id": h["id"], "url": v["url"], "thumb": v.get("thumbnail"), "tags": h.get("tags", ""), "portrait": tall, "w": v.get("width"), "h": v.get("height")})
+            hits.append({"id": h["id"], "url": v["url"], "thumb": v.get("thumbnail"), "tags": h.get("tags", ""), "duration": h["duration"],
+                         "portrait": tall, "w": v.get("width"), "h": v.get("height")})
     hits.sort(key=lambda x: (x["portrait"] != portrait, -(x["h"] or 0)))
     return hits
 
 
-def pick_clips(script, key, tmp, portrait=True, used=None, prefix="clip", allow_reuse=False):
-    """One distinct clip per section, trying that section's searches in order.
+def find_clips(script, key, portrait, broad=False):
+    """Yields the clips a script may use, best searches first: only its own place when it has one."""
+    country = script.get("country") or "Australia"
+    places = place_names(script)
+    queries = places + [q for sec in script["sections"] for q in sec.get("footage_query") or []]
+    queries += [f"{q} {country}" for q in queries if country.lower() not in q.lower()]
+    if broad and not places:
+        queries += [f"{country} {b}" for b in BROAD]
+    seen = set()
+    for q in dict.fromkeys(q.lower() for q in queries):
+        for h in pixabay_search(q, key, country, portrait):
+            if h["id"] not in seen and (not places or shows_place(h["tags"], places)):
+                seen.add(h["id"])
+                yield h
 
-    Every clip must be from the script's country. Without enough of them this raises
-    NoFootage, so the video is held back instead of showing another country. Long videos
-    (allow_reuse) first widen the search inside the country, then repeat a clip.
+
+def pick_clips(script, key, tmp, portrait=True, used=None, prefix="clip", long=False):
+    """A clip and a start time per section, all showing the script's own place.
+
+    Uses a new clip for each section while there are any, then later parts of the clips it has.
+    When that runs out it raises NoFootage, so the video is held back instead of showing
+    another temple. Chapters of long videos may show a clip twice, but need two different ones.
     """
     used = set() if used is None else used
-    country = script.get("country") or "Australia"
-    clips, cache = [], {}
-
-    def search(q):
-        if q not in cache:
-            cache[q] = pixabay_search(q, key, country, portrait)
-        return cache[q]
-
+    fresh = (h for h in find_clips(script, key, portrait, broad=long) if h["id"] not in used)
+    mine, clips = [], []  # mine: this video's clips, with how many seconds of each are used
+    need_distinct = min(2, len(script["sections"])) if long else 1
     for i, sec in enumerate(script["sections"]):
-        queries = list(sec.get("footage_query") or [script.get("topic", "")])
-        queries += [f"{q} {country}" for q in queries if country.lower() not in q.lower()]
-        if allow_reuse:
-            queries += [f"{country} {b}" for b in BROAD]
-        choice = next((h for q in queries for h in search(q) if h["id"] not in used), None)
-        if not choice and allow_reuse:
-            mine = {c["pixabay_id"] for c in clips}
-            pool = [h for q in queries for h in search(q)]
-            choice = next((h for h in pool if h["id"] not in mine), None) or (pool[0] if pool else None)
-        if not choice:
-            raise NoFootage(f"not enough {country} footage for section {sec['id']} ({', '.join(queries)})")
-        used.add(choice["id"])
-        path = tmp / f"{prefix}{i}.mp4"
-        with requests.get(choice["url"], stream=True, timeout=120) as r:
+        need = float(sec.get("duration") or 7)
+        clip = next(fresh, None)
+        if clip:
+            clip = {**clip, "path": tmp / f"{prefix}{i}.mp4", "at": 0.0}
+            mine.append(clip)
+        else:
+            clip = next((c for c in mine if c["at"] + need <= c["duration"]), None)
+            if not clip and long and len(mine) >= need_distinct:
+                clip = mine[i % len(mine)]
+                clip["at"] = 0.0
+        if not clip:
+            raise NoFootage(f"only {len(mine)} clip(s) of {', '.join(place_names(script)) or script.get('country')}")
+        clips.append({"path": clip["path"], "pixabay_id": clip["id"], "start": clip["at"]})
+        print(f"  section {sec['id']}: pixabay video {clip['id']} from {clip['at']:.1f}s [{clip['tags']}]")
+        clip["at"] += need
+    if len(mine) < need_distinct:
+        raise NoFootage(f"only {len(mine)} clip(s) of {', '.join(place_names(script))}")
+    for clip in mine:
+        used.add(clip["id"])
+        with requests.get(clip["url"], stream=True, timeout=120) as r:
             r.raise_for_status()
-            with open(path, "wb") as fh:
+            with open(clip["path"], "wb") as fh:
                 for chunk in r.iter_content(1 << 20):
                     fh.write(chunk)
-        clips.append({"path": path, "pixabay_id": choice["id"]})
-        print(f"  section {sec['id']}: pixabay video {choice['id']} [{choice['tags']}]")
     return clips
 
 
@@ -138,7 +154,7 @@ def clean(text):
     return re.sub(r"\s+", " ", EMOJI.sub("", text)).strip()
 
 
-def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300):
+def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300, start=0.0):
     lines = [clean(t) for t in sec.get("on_screen_text", []) if clean(t)]
     vf = [
         f"scale={w}:{h}:force_original_aspect_ratio=increase",
@@ -159,7 +175,7 @@ def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300):
             f":x=(w-text_w)/2:y={y}:alpha='min(1,t/0.35)'"
         )
     out = tmp / f"sec{i}.mp4"
-    cmd = ["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip)]
+    cmd = ["ffmpeg", "-y", "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(clip)]
     if voice:
         cmd += ["-i", str(voice)]
     else:
@@ -210,7 +226,8 @@ def render(script_id, out):
         start = 0.0
         if track:
             start, durs = music.plan(track, durs, [bool(v) for v in voices])
-        parts = [render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, i) for i, sec in enumerate(sections)]
+        parts = [render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, i, start=clips[i]["start"])
+                 for i, sec in enumerate(sections)]
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{p}'\n" for p in parts))
         joined = tmp / "joined.mp4"
@@ -222,7 +239,7 @@ def render(script_id, out):
         else:
             run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(out)])
     meta = {"id": script_id, "duration": round(total, 1), "music": music.record([(track, start, 0, total)] if track else []),
-            "pixabay_ids": [c["pixabay_id"] for c in clips]}
+            "pixabay_ids": list(dict.fromkeys(c["pixabay_id"] for c in clips))}
     out.with_suffix(".music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     out.with_suffix(".json").write_text(json.dumps(meta, indent=2))
     print(f"rendered {out} ({total:.1f}s)")
