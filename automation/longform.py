@@ -177,7 +177,8 @@ def main():
                         for j, para in enumerate(s["long_narration"])]
             if n:  # chapter title card text on the first section of each place
                 secs = [dict(secs[0], on_screen_text=[f"{n}. {place_of(s)}"] + secs[0].get("on_screen_text", [])[1:2])] + secs[1:]
-            clips = pick_clips({"sections": secs, "topic": place_of(s)}, key, tmp, portrait=False, used=used, prefix=f"c{n}_")
+            clips = pick_clips({"sections": secs, "topic": place_of(s) if n else "", "country": args.country}, key, tmp,
+                               portrait=False, used=used, prefix=f"c{n}_", allow_reuse=True)
             for i, sec in enumerate(secs):
                 voice = tmp / f"v{k}.mp3"
                 voice = tts(sec["narration"], voice)
@@ -195,7 +196,8 @@ def main():
                   "narration": "Which one would you visit first? Tell us in the comments, "
                                "and subscribe to it's crazy world tour for the next country.",
                   "footage_query": [f"{args.country} sunset aerial", f"{args.country} beach sunset"]})
-        clips = pick_clips({"sections": [outro]}, key, tmp, portrait=False, used=used, prefix="outro")
+        clips = pick_clips({"sections": [outro], "country": args.country}, key, tmp, portrait=False, used=used,
+                           prefix="outro", allow_reuse=True)
         voice = tmp / "vout.mp3"
         voice = tts(outro["narration"], voice)
         dur = probe_duration(voice) + 1.5

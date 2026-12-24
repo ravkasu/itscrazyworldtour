@@ -133,6 +133,8 @@ def pop_topic():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=3)
+    ap.add_argument("--spare", type=int, default=0,
+                    help="extra ids to list, used when a Short is held back for lack of footage")
     args = ap.parse_args()
 
     ready = ready_scripts()
@@ -146,7 +148,7 @@ def main():
             print(f"::warning::could not write a script for {topic!r}: {e}")
         ready = ready_scripts()
 
-    chosen = [load_script(p)["id"] for p in ready[: args.count]]
+    chosen = [load_script(p)["id"] for p in ready[: args.count + args.spare]]
     if not chosen:
         print("::error::No ready scripts left. Add topics to youtube/topics.txt (and the GEMINI_API_KEY secret) or add scripts.")
         sys.exit(1)
