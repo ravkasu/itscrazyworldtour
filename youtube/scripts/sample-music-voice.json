@@ -1,0 +1,125 @@
+{
+  "id": "sample-music-voice",
+  "format": "short",
+  "style": "fact",
+  "country": "India",
+  "topic": "dev-deepawali-varanasi",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "A Million Lamps on the Ganga",
+  "voice": true,
+  "music_tags": [
+    "sacred",
+    "festive",
+    "uplifting"
+  ],
+  "title": "🇮🇳 Dev Deepawali Varanasi 🪔 | A Million Lamps on the Ganga | 4K Cinematic Aerial Views #4k",
+  "description": "Dev Deepawali Varanasi 🪔 seen from above in 4K! 🙏✨\n\nOn Dev Deepawali the ghats of Varanasi glow with lakhs of diyas along the Ganga.\n\nIt falls on Kartik Purnima, 15 days after Diwali, when it is said the gods come down to bathe in the Ganga.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Varanasi, Uttar Pradesh, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#DevDeepawali #Varanasi #Kashi #GangaGhats #UttarPradesh #IncredibleIndia",
+  "tags": [
+    "Dev Deepawali",
+    "Varanasi",
+    "Kashi",
+    "Banaras",
+    "Ganga Ghats",
+    "Kartik Purnima",
+    "Diya",
+    "Uttar Pradesh",
+    "Ganga",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Har Har Mahadev 🙏🪔"
+      ],
+      "narration": "On Dev Deepawali the ghats of Varanasi glow with lakhs of diyas along the Ganga.",
+      "footage_query": [
+        "varanasi",
+        "varanasi ghats",
+        "diya",
+        "ganga aarti",
+        "ganges night"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Varanasi, Uttar Pradesh 🇮🇳"
+      ],
+      "narration": "It falls on Kartik Purnima, 15 days after Diwali, when it is said the gods come down to bathe in the Ganga.",
+      "footage_query": [
+        "varanasi ghats",
+        "diya",
+        "ganga aarti",
+        "ganges night",
+        "varanasi"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "diya",
+        "ganga aarti",
+        "ganges night",
+        "varanasi",
+        "varanasi ghats"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Har Har Mahadev 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "varanasi",
+        "varanasi ghats",
+        "diya",
+        "ganga aarti",
+        "ganges night"
+      ]
+    }
+  ],
+  "thumbnail_text": "Har Har Mahadev",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "It falls on Kartik Purnima, 15 days after Diwali, when it is said the gods come down to bathe in the Ganga.",
+      "url": "https://en.wikipedia.org/wiki/Dev_Deepawali_(Varanasi)"
+    }
+  ],
+  "status": "sample",
+  "created_at": "2026-12-22",
+  "long_narration": [
+    "Varanasi, also called Kashi, is one of the oldest continuously inhabited cities in the world, stretched along the Ganga.",
+    "Dev Deepawali, the Diwali of the gods, falls on Kartik Purnima, fifteen days after Diwali.",
+    "On this night the ghats are lit with lakhs of diyas, turning the riverfront into a river of light.",
+    "It celebrates Lord Shiva's victory over the demon Tripurasura, and many believe the gods descend to bathe in the Ganga.",
+    "Grand Ganga Aartis at Dashashwamedh Ghat and fireworks over the river complete the night.",
+    "Book a boat ahead; it is the best way to see the lit ghats from the water."
+  ]
+}

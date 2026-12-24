@@ -1,0 +1,124 @@
+{
+  "id": "sample-music-aerial",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "meenakshi-madurai",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "14 Towers of Colourful Gods",
+  "voice": false,
+  "music_tags": [
+    "sacred",
+    "festive",
+    "majestic"
+  ],
+  "title": "🇮🇳 Meenakshi Amman Temple 🌈 | 14 Towers of Colourful Gods | 4K Cinematic Aerial Views #4k",
+  "description": "Meenakshi Amman Temple 🌈 seen from above in 4K! 🙏✨\n\nMeenakshi Amman Temple in Madurai rises with 14 gopurams covered in thousands of colourful sculptures.\n\nThe tallest tower is about 52 m high, and the temple sits at the heart of one of India's oldest cities.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Madurai, Tamil Nadu, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#MeenakshiTemple #Madurai #Meenakshi #TamilNadu #Gopuram #IncredibleIndia",
+  "tags": [
+    "Meenakshi Temple",
+    "Meenakshi Amman",
+    "Madurai",
+    "Gopuram",
+    "Tamil Nadu",
+    "Sundareswarar",
+    "South India",
+    "Temple Tower",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Shakti 🙏🌺"
+      ],
+      "narration": "Meenakshi Amman Temple in Madurai rises with 14 gopurams covered in thousands of colourful sculptures.",
+      "footage_query": [
+        "madurai",
+        "meenakshi temple",
+        "gopuram",
+        "tamil nadu temple",
+        "south india temple"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Madurai, Tamil Nadu 🇮🇳"
+      ],
+      "narration": "The tallest tower is about 52 m high, and the temple sits at the heart of one of India's oldest cities.",
+      "footage_query": [
+        "meenakshi temple",
+        "gopuram",
+        "tamil nadu temple",
+        "south india temple",
+        "madurai"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "gopuram",
+        "tamil nadu temple",
+        "south india temple",
+        "madurai",
+        "meenakshi temple"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Shakti 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "madurai",
+        "meenakshi temple",
+        "gopuram",
+        "tamil nadu temple",
+        "south india temple"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Shakti",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "The tallest tower is about 52 m high, and the temple sits at the heart of one of India's oldest cities.",
+      "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+    }
+  ],
+  "status": "sample",
+  "created_at": "2026-12-22",
+  "long_narration": [
+    "Meenakshi Amman Temple is the beating heart of Madurai, one of the oldest living cities in India.",
+    "It is dedicated to Goddess Meenakshi, a form of Parvati, and her consort Sundareswarar, a form of Shiva.",
+    "Fourteen gopuram towers rise over the complex, covered in thousands of brightly painted sculptures of gods and demons.",
+    "The Hall of a Thousand Pillars and the Golden Lotus tank are among its most famous sights.",
+    "Every April the Chithirai festival celebrates the divine wedding of Meenakshi and Sundareswarar with huge processions.",
+    "Phones are not allowed inside, so enjoy the temple with your own eyes."
+  ]
+}
