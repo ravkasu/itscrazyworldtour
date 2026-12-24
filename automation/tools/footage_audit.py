@@ -11,6 +11,7 @@ import os
 import pathlib
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 from PIL import Image, ImageDraw
@@ -20,6 +21,16 @@ from common import SCRIPTS, load_script, ready_scripts  # noqa: E402
 from render import pixabay_search  # noqa: E402
 
 CELL, COLS, PER_SCRIPT = (300, 220), 6, 30
+
+
+def picture(h):
+    try:
+        im = Image.open(io.BytesIO(requests.get(h["thumb"], timeout=30).content)).convert("RGB")
+        im.thumbnail((CELL[0], CELL[1] - 20))
+        return im
+    except Exception as e:  # noqa: BLE001
+        print(f"  no picture for {h['id']}: {type(e).__name__}")
+        return None
 
 
 def main():
@@ -50,14 +61,12 @@ def main():
             continue
         sheet = Image.new("RGB", (CELL[0] * COLS, CELL[1] * -(-len(hits) // COLS)))
         draw = ImageDraw.Draw(sheet)
+        with ThreadPoolExecutor(8) as pool:
+            pics = list(pool.map(picture, hits))
         for n, h in enumerate(hits):
             x, y = n % COLS * CELL[0], n // COLS * CELL[1]
-            try:
-                im = Image.open(io.BytesIO(requests.get(h["thumb"], timeout=30).content)).convert("RGB")
-                im.thumbnail((CELL[0], CELL[1] - 20))
-                sheet.paste(im, (x, y))
-            except Exception as e:  # noqa: BLE001
-                print(f"  no picture for {h['id']}: {type(e).__name__}")
+            if pics[n]:
+                sheet.paste(pics[n], (x, y))
             draw.text((x + 4, y + CELL[1] - 16), f"{h['id']}  {h['query']}"[:46], fill="white")
         sheet.save(out / f"{s['id']}.jpg", quality=80)
     (out / "clips.json").write_text(json.dumps(report, indent=1))

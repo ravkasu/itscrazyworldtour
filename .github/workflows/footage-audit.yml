@@ -10,7 +10,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write # saves the pictures as a draft release
 
 jobs:
   audit:
@@ -32,8 +32,10 @@ jobs:
         run: |
           # shellcheck disable=SC2086
           python tools/footage_audit.py --out ../audit ${IDS:+--ids $IDS}
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: audit
-          path: audit/
-          retention-days: 7
+      - name: Save as a draft release (only repository members can see it)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd audit
+          gh release create "audit-${{ github.run_number }}" ./* --repo "${{ github.repository }}" --draft \
+            --title "Footage audit ${{ github.run_number }}" --notes "Stock clips each script may use."
