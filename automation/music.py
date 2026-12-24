@@ -223,7 +223,7 @@ def mix(video, segments, voiced, total, out, tmp):
         graph.append("[voice][low]amix=inputs=2:duration=first:normalize=0[all]")
     else:
         graph.append(f"[bed]apad=whole_dur={total:.3f}[all]")
-    graph.append("[all]alimiter=limit=0.84:level=false[a]")
+    graph.append("[all]alimiter=limit=0.76:level=false[a]")
     subprocess.run(["ffmpeg", "-y", "-i", str(video), *inputs, "-filter_complex", ";".join(graph),
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
                     "-t", f"{total:.3f}", "-movflags", "+faststart", str(out)], check=True, capture_output=True)
