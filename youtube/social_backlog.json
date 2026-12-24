@@ -118,5 +118,65 @@
         259.6
       ]
     }
+  ],
+  "ind-aerial-02-har-ki-pauri-haridwar": [
+    {
+      "id": "km-lotus",
+      "title": "Lotus",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900019",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Lotus\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        264.8
+      ]
+    }
+  ],
+  "ind-aerial-03-tungnath": [
+    {
+      "id": "sb-wayfarer",
+      "title": "Wayfarer",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/wayfarer/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Wayfarer' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        164.3
+      ]
+    }
+  ],
+  "ind-aerial-04-golden-temple-amritsar": [
+    {
+      "id": "km-spirit-of-the-girl",
+      "title": "Spirit of the Girl",
+      "artist": "Kevin MacLeod",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700057",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "\"Spirit of the Girl\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        22.2
+      ]
+    }
+  ],
+  "ind-aerial-05-omkareshwar": [
+    {
+      "id": "sb-golden-hour",
+      "title": "Golden Hour",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/golden-hour/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2026-12-24",
+      "credit": "'Golden Hour' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "starts": [
+        126.7
+      ]
+    }
   ]
 }
