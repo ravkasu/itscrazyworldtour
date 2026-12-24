@@ -20,6 +20,7 @@ import time
 import requests
 
 import music
+import photos
 from common import SCRIPTS, load_script
 from footage import NoFootage, blocked_ids, from_country, place_names, shows_place
 
@@ -131,6 +132,32 @@ def pick_clips(script, key, tmp, portrait=True, used=None, prefix="clip", long=F
     return clips
 
 
+def photo_clips(script, tmp):
+    """One slowly moving clip per section from the script's own photos (see photos.py).
+
+    Each entry of "photos" is {"file": "File:...jpg", "x": 0-1 where to crop across, "move": "in" | "out"}.
+    """
+    chosen = script["photos"]
+    if len(chosen) < len(script["sections"]):
+        raise NoFootage("fewer photos than sections")
+    found = photos.fetch([c["file"] for c in chosen])
+    big_w, big_h = W * 3, H * 3  # zoompan moves in whole pixels, so work large to keep it smooth
+    clips = []
+    for i, (sec, c, p) in enumerate(zip(script["sections"], chosen, found)):
+        src, path = tmp / f"photo{i}.jpg", tmp / f"photo{i}.mp4"
+        src.write_bytes(photos.get(p["url"]).content)
+        frames = int((float(sec.get("duration") or 7) + 2) * FPS)
+        z = f"1+0.14*on/{frames}" if c.get("move", "in") == "in" else f"1.14-0.14*on/{frames}"
+        run(["ffmpeg", "-y", "-i", str(src), "-vf",
+             f"scale={big_w}:{big_h}:force_original_aspect_ratio=increase:flags=lanczos,"
+             f"crop={big_w}:{big_h}:(iw-ow)*{c.get('x', 0.5)}:(ih-oh)/2,"
+             f"zoompan=z='{z}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d={frames}:s={W}x{H}:fps={FPS}",
+             "-frames:v", str(frames), "-c:v", "libx264", "-preset", "fast", "-crf", "14", "-pix_fmt", "yuv420p", str(path)])
+        clips.append({"path": path, "start": 0.0, "photo": p})
+        print(f"  section {sec['id']}: {p['title']} ({p['licence']}, {p['author']})")
+    return clips
+
+
 EDGE_VOICES = [VOICE] + [v for v in ("en-US-GuyNeural", "en-US-ChristopherNeural") if v != VOICE]
 PIPER_MODEL = os.environ.get("PIPER_MODEL", "")
 
@@ -217,7 +244,7 @@ def render(script_id, out):
         used_file = out.parent / ".used_pixabay_ids"
         if used_file.exists():
             used |= {int(x) for x in used_file.read_text().split() if x.isdigit()}
-        clips = pick_clips(script, key, tmp, used=used)
+        clips = photo_clips(script, tmp) if script.get("photos") else pick_clips(script, key, tmp, used=used)
         used_file.write_text("\n".join(str(x) for x in sorted(used)) + "\n")
         aerial = script.get("style") == "aerial"
         sections = script["sections"]
@@ -251,7 +278,10 @@ def render(script_id, out):
         else:
             run(["ffmpeg", "-y", "-i", str(joined), "-c", "copy", "-movflags", "+faststart", str(out)])
     meta = {"id": script_id, "duration": round(total, 1), "music": music.record([(track, start, 0, total)] if track else []),
-            "pixabay_ids": list(dict.fromkeys(c["pixabay_id"] for c in clips))}
+            "pixabay_ids": list(dict.fromkeys(c["pixabay_id"] for c in clips if "pixabay_id" in c))}
+    if script.get("photos"):
+        meta["photo_credits"] = photos.credit_lines([c["photo"] for c in clips])
+        print(meta["photo_credits"])
     out.with_suffix(".music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     out.with_suffix(".json").write_text(json.dumps(meta, indent=2))
     print(f"rendered {out} ({total:.1f}s)")
