@@ -37,8 +37,11 @@ def _photos(params, width):
     r = get(API, params={
         "action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": width, **params})
+    data = r.json()
+    if "error" in data:  # Commons answers 200 even when its search is down
+        raise RuntimeError(f"Commons: {data['error'].get('info')}")
     out = []
-    for p in r.json().get("query", {}).get("pages", []):
+    for p in data.get("query", {}).get("pages", []):
         info = (p.get("imageinfo") or [None])[0]
         if not info or info.get("mime") != "image/jpeg":
             continue

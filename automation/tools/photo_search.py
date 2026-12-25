@@ -43,7 +43,7 @@ def main():
             for p in photos.search(q):
                 found.setdefault(p["title"], p)
         ok = [p for p in found.values() if photos.allowed(p) and p["h"] >= MIN_HEIGHT]
-        print(f"{sid}: {len(found)} photos, {len(ok)} free to use and large enough")
+        print(f"{sid} {place_names(load_script(SCRIPTS / f'{sid}.json'))}: {len(found)} photos, {len(ok)} free to use and large enough")
         print("  licences:", dict(collections.Counter(p["licence"] for p in found.values())))
         report[sid] = ok = ok[:PER_SCRIPT]
         if not ok:
