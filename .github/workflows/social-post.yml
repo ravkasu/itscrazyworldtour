@@ -14,6 +14,9 @@ on:
         type: choice
         options: [check, post]
         default: check
+      count:
+        description: "Most videos to post in this run"
+        default: "5"
 
 concurrency:
   group: social-post
@@ -40,6 +43,7 @@ jobs:
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+          PER_RUN: ${{ inputs.count || '5' }}
           MODE: ${{ inputs.mode || 'post' }}
         shell: bash # pipefail: a failed post must turn the run red
         run: |
