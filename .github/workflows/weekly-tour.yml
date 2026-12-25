@@ -19,7 +19,7 @@ on:
         default: "India"
       min_chapters:
         description: "Build only if at least this many new Shorts"
-        default: "6"
+        default: "4"
       max_chapters:
         description: "Temples per video (3 a week x 7 = the week's 21 Shorts)"
         default: "7"
@@ -72,7 +72,7 @@ jobs:
         working-directory: automation
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '6' }}" --max-chapters "${{ inputs.max_chapters || '7' }}" --out ../out
+        run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '4' }}" --max-chapters "${{ inputs.max_chapters || '7' }}" --out ../out
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.build.outputs.ids != ''
         with:

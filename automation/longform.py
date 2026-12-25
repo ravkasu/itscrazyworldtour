@@ -23,7 +23,8 @@ from datetime import datetime
 import music
 from common import IST, SCRIPTS, gh_output, load_script
 from footage import NoFootage
-from render import clean, pick_clips, probe_duration, render_section, run, tts
+import photos
+from render import photo_clips, clean, pick_clips, probe_duration, render_section, run, tts
 
 W, H = 1920, 1080
 FLAGS = {"Australia": "🇦🇺", "Dubai": "🇦🇪", "UAE": "🇦🇪", "India": "🇮🇳"}
@@ -169,7 +170,20 @@ def main():
                                          prefix=f"c{len(picked)}_", long=True))
                 chapters.append(s)
             except NoFootage as e:
-                print(f"::notice::{s['id']} left out: {e}")
+                if not s.get("photos"):
+                    print(f"::notice::{s['id']} left out: {e}")
+                    continue
+                # No real video of this place: use its checked real photos (the same ones its Short
+                # used), slowly moving, repeated in turn across the longer chapter.
+                secs = chapter_sections(s)
+                ph = s["photos"]
+                cycled = [{**ph[j % len(ph)], "move": "out" if (j // len(ph)) % 2 else ph[j % len(ph)].get("move", "in")}
+                          for j in range(len(secs))]
+                timed = [{**x, "duration": len(x["narration"].split()) / 2.5 + 1.5} for x in secs]
+                picked.append(photo_clips({**s, "sections": timed, "photos": cycled}, tmp, w=W, h=H,
+                                          prefix=f"c{len(picked)}p"))
+                chapters.append(s)
+                print(f"::notice::{s['id']}: no video footage, using its {len(ph)} real photos")
         if len(chapters) < args.min_chapters:
             print(f"::notice::Only {len(chapters)} new {args.country} places with real footage "
                   f"(need {args.min_chapters}); nothing to build.")
@@ -245,6 +259,15 @@ def main():
 
     thumbnail(mp4, out / f"{vid_id}.jpg", args.country, len(chapters), marks)
     meta = build_meta(args.country, chapters, marks, vid_id, total)
+    shown = {}
+    for clips in picked:
+        for c in clips or []:
+            if c.get("photo"):
+                shown.setdefault(c["photo"]["title"], c["photo"])
+    if shown:  # the photos' licences require credit
+        meta["photo_credits"] = photos.credit_lines(list(shown.values()))
+        head, sep, tags = meta["description"].rpartition("\n\n")
+        meta["description"] = f"{head}\n\n{meta['photo_credits']}{sep}{tags}"[:5000]
     meta["music"] = music.record(segments)
     (out / f"{vid_id}.music.txt").write_text(music.sheet(meta["music"]) + "\n", encoding="utf-8")
     (out / f"{vid_id}.meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
