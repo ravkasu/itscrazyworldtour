@@ -116,6 +116,28 @@
     "The temple is designed so that the main images can be seen from every direction.",
     "It is about ninety kilometres from Udaipur; non-Jain visitors are welcome in the afternoon."
   ],
-  "status": "check",
-  "created_at": "2026-12-25"
+  "status": "ready",
+  "created_at": "2026-12-25",
+  "photos": [
+    {
+      "file": "File:India Udaipur Ranakpur Jain Temple.jpg",
+      "x": 0.4,
+      "move": "in"
+    },
+    {
+      "file": "File:Ranakpur Jain Temple (54340858042).jpg",
+      "x": 0.5,
+      "move": "out"
+    },
+    {
+      "file": "File:Interior of Ranakpur Jain Temple, Rajasthan.jpg",
+      "x": 0.5,
+      "move": "in"
+    },
+    {
+      "file": "File:Ranakpur Jain Temple (49205098581).jpg",
+      "x": 0.6,
+      "move": "out"
+    }
+  ]
 }

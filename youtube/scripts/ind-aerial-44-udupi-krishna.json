@@ -116,6 +116,28 @@
     "The temple kitchen feeds thousands of pilgrims a free meal every day.",
     "Udupi is also famous as the home of Udupi cuisine, so stay for a meal after darshan."
   ],
-  "status": "check",
-  "created_at": "2026-12-25"
+  "status": "ready",
+  "created_at": "2026-12-25",
+  "photos": [
+    {
+      "file": "File:Pond In Krishna Math Udupi.JPG",
+      "x": 0.45,
+      "move": "in"
+    },
+    {
+      "file": "File:Decorated chariot1, Udupi, India.jpg",
+      "x": 0.5,
+      "move": "out"
+    },
+    {
+      "file": "File:Drummers, Udupi Krishna temple, Karnataka, India (464052318).jpg",
+      "x": 0.5,
+      "move": "in"
+    },
+    {
+      "file": "File:Riders on the Brahma ratha (chariot), Udupi Krishna temple, Karnataka, India (464060376).jpg",
+      "x": 0.5,
+      "move": "out"
+    }
+  ]
 }

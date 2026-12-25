@@ -116,6 +116,28 @@
     "Its black basalt brackets carry graceful dancers, and in 2021 it became a UNESCO World Heritage Site.",
     "It is about seventy kilometres from Warangal, beside the Ramappa lake."
   ],
-  "status": "check",
-  "created_at": "2026-12-25"
+  "status": "ready",
+  "created_at": "2026-12-25",
+  "photos": [
+    {
+      "file": "File:13th century Ramappa temple and monuments, Palampet Telangana - 09.jpg",
+      "x": 0.55,
+      "move": "in"
+    },
+    {
+      "file": "File:13th century Ramappa temple and monuments, Palampet Telangana - 05.jpg",
+      "x": 0.5,
+      "move": "out"
+    },
+    {
+      "file": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 119.jpg",
+      "x": 0.5,
+      "move": "in"
+    },
+    {
+      "file": "File:13th century Ramappa temple, Rudresvara, Palampet Telangana India - 126.jpg",
+      "x": 0.5,
+      "move": "out"
+    }
+  ]
 }
