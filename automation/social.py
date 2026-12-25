@@ -119,14 +119,17 @@ def send_file(url, token, mp4):
 
 
 def under_limit(mp4):
-    """Instagram refuses video whose bitrate peaks over 25 Mbps; busy scenes such as waves do that."""
-    rate = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=bit_rate",
-                           "-of", "csv=p=0", str(mp4)], check=True, capture_output=True, text=True).stdout.strip()
-    if rate.isdigit() and int(rate) < 10_000_000:
+    """Instagram takes 25 Mbps at most, and its upload has refused files of 70 MB and more
+    ("Request processing failed") while 58 MB went through, so big files are made smaller first."""
+    info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration,size", "-of", "json",
+                                      str(mp4)], check=True, capture_output=True, text=True).stdout)["format"]
+    size, seconds = int(info["size"]), float(info["duration"])
+    if size <= 50_000_000 and size * 8 / seconds < 25_000_000:
         return mp4
+    rate = int(min(16_000_000, 45_000_000 * 8 / seconds))
     out = mp4.with_name(mp4.stem + "-ig.mp4")
     subprocess.run(["ffmpeg", "-y", "-i", str(mp4), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-                    "-maxrate", "16M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                    "-maxrate", str(rate), "-bufsize", str(rate), "-pix_fmt", "yuv420p", "-c:a", "copy",
                     "-movflags", "+faststart", str(out)], check=True, capture_output=True)
     return out
 
