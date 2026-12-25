@@ -56,7 +56,8 @@ def call(method, url, token, **kw):
     if not r.ok or "error" in body:
         err = body.get("error", {})
         err = err if isinstance(err, dict) else {"message": str(err)}
-        raise MetaError(f"HTTP {r.status_code}: {err.get('message', 'no details')} (code {err.get('code')})")
+        detail = err.get("message") or (body.get("debug_info") or {}).get("message") or "no details"
+        raise MetaError(f"HTTP {r.status_code}: {detail} (code {err.get('code')})")
     return body
 
 
@@ -117,7 +118,21 @@ def send_file(url, token, mp4):
             "offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"})
 
 
+def under_limit(mp4):
+    """Instagram refuses video whose bitrate peaks over 25 Mbps; busy scenes such as waves do that."""
+    rate = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=bit_rate",
+                           "-of", "csv=p=0", str(mp4)], check=True, capture_output=True, text=True).stdout.strip()
+    if rate.isdigit() and int(rate) < 10_000_000:
+        return mp4
+    out = mp4.with_name(mp4.stem + "-ig.mp4")
+    subprocess.run(["ffmpeg", "-y", "-i", str(mp4), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                    "-maxrate", "16M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                    "-movflags", "+faststart", str(out)], check=True, capture_output=True)
+    return out
+
+
 def post_instagram(acc, mp4, text):
+    mp4 = under_limit(mp4)
     c = call("POST", f"{API}/{acc['ig']}/media", acc["token"], data={
         "media_type": "REELS", "upload_type": "resumable", "caption": text, "share_to_feed": "true"})["id"]
     send_file(f"https://rupload.facebook.com/ig-api-upload/v25.0/{c}", acc["token"], mp4)
