@@ -17,7 +17,7 @@ import photos  # noqa: E402
 from common import SCRIPTS, load_script  # noqa: E402
 from footage import place_names  # noqa: E402
 
-CELL, COLS, PER_SCRIPT, MIN_HEIGHT = 340, 6, 42, 1900
+CELL, COLS, PER_SCRIPT, MIN_HEIGHT = 340, 6, 36, 1900
 
 
 def picture(p):
@@ -40,7 +40,7 @@ def main():
     for sid in a.ids:
         found = {}
         for q in place_names(load_script(SCRIPTS / f"{sid}.json")):
-            for p in photos.search(q):
+            for p in photos.in_categories(q):
                 found.setdefault(p["title"], p)
         ok = [p for p in found.values() if photos.allowed(p) and p["h"] >= MIN_HEIGHT]
         print(f"{sid} {place_names(load_script(SCRIPTS / f'{sid}.json'))}: {len(found)} photos, {len(ok)} free to use and large enough")

@@ -33,16 +33,17 @@ def _text(meta, key):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", (meta.get(key) or {}).get("value", "")))).strip()
 
 
-def _photos(params, width):
+def _ask(**params):
     for wait in (10, 20, 30, 45, 60, 0):
-        data = get(API, params={
-            "action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
-            "iiprop": "url|size|mime|extmetadata", "iiurlwidth": width, **params}).json()
+        data = get(API, params={"action": "query", "format": "json", "formatversion": 2, **params}).json()
         if "error" not in data:
-            break
-        time.sleep(wait)  # Commons answers 200 with an error when its search is too busy
-    else:
-        raise RuntimeError(f"Commons: {data['error'].get('info')}")
+            return data
+        time.sleep(wait)  # Commons answers 200 with an error when it is too busy
+    raise RuntimeError(f"Commons: {data['error'].get('info')}")
+
+
+def _photos(params, width):
+    data = _ask(prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=width, **params)
     out = []
     for p in data.get("query", {}).get("pages", []):
         info = (p.get("imageinfo") or [None])[0]
@@ -66,6 +67,19 @@ def search(query, width=400):
     return [p for lic in ("unrestricted", "attribution") for p in _photos({
         "generator": "search", "gsrsearch": f"{query} filetype:bitmap haslicense:{lic}",
         "gsrnamespace": 6, "gsrlimit": 50}, width)]
+
+
+def in_categories(name, width=400, most=8):
+    """Photos filed under Commons categories whose name starts with `name`. Works when search is down."""
+    start = name[:1].upper() + name[1:]
+    cats = {c["category"]: c.get("files", 0) for start in dict.fromkeys((start, name.title()))
+            for c in _ask(list="allcategories", acprefix=start, acprop="size", aclimit=60)["query"]["allcategories"]}
+    cats = {c: n for c, n in cats.items() if n}
+    # temple categories first, then the fullest
+    best = sorted(cats, key=lambda c: (not re.search("temple|mandir|kovil|gurdwara|memorial|rock", c, re.I), -cats[c]))[:most]
+    print(f"  {name}: {best}")
+    return [p for c in best for p in _photos({"generator": "categorymembers", "gcmtitle": f"Category:{c}",
+                                              "gcmtype": "file", "gcmlimit": 50}, width)]
 
 
 def fetch(titles):
