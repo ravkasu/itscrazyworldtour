@@ -1,0 +1,121 @@
+{
+  "id": "ind-aerial-46-tawang-monastery",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "tawang-monastery",
+  "angle": "Viral temple aerial Short: one 4K reveal, one devotional hook line, music, loops.",
+  "language": "en",
+  "hook": "India's Largest Monastery",
+  "voice": false,
+  "music_mood": "devotional cinematic",
+  "music_file": "",
+  "title": "🇮🇳 Tawang Monastery 🏔️ | India's Largest Monastery | 4K Cinematic Aerial Views #4k",
+  "description": "Tawang Monastery 🏔️ seen from above in 4K! 🙏✨\n\nTawang Monastery in Arunachal Pradesh is the largest monastery in India, at about 3,000 m.\n\nIt was founded in 1680–81 and is home to hundreds of monks.\n\nExperience the divine energy of India through stunning cinematic aerial views.\n\n📍 Location: Tawang, Arunachal Pradesh, India 🇮🇳\n\n🌍 Travel • Spiritual • Temples • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Tawang #Arunachal #Monastery #Buddhism #Himalayas #IncredibleIndia",
+  "tags": [
+    "Tawang",
+    "Arunachal",
+    "Monastery",
+    "Buddhism",
+    "Himalayas",
+    "NorthEastIndia",
+    "IncredibleIndia",
+    "Temple",
+    "Hindu Temple",
+    "Spiritual India",
+    "Incredible India",
+    "India Travel",
+    "Temple Aerial",
+    "Divine",
+    "Bhakti",
+    "4KVideo",
+    "CinematicTravel",
+    "DronePhotography",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "FORYOU",
+    "MONETIZATION",
+    "VIRALREELS"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Om Mani Padme Hum 🙏"
+      ],
+      "narration": "Tawang Monastery in Arunachal Pradesh is the largest monastery in India, at about 3,000 m.",
+      "footage_query": [
+        "tawang",
+        "arunachal pradesh",
+        "monastery",
+        "himalaya monastery",
+        "buddhist monastery"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Tawang, Arunachal Pradesh 🇮🇳"
+      ],
+      "narration": "It was founded in 1680–81 and is home to hundreds of monks.",
+      "footage_query": [
+        "arunachal pradesh",
+        "monastery",
+        "himalaya monastery",
+        "buddhist monastery",
+        "tawang"
+      ]
+    },
+    {
+      "id": "divine",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "",
+      "footage_query": [
+        "monastery",
+        "himalaya monastery",
+        "buddhist monastery",
+        "tawang",
+        "arunachal pradesh"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Comment Om Mani Padme Hum 🙏👇"
+      ],
+      "narration": "",
+      "footage_query": [
+        "himalaya monastery",
+        "buddhist monastery",
+        "tawang",
+        "arunachal pradesh",
+        "monastery"
+      ]
+    }
+  ],
+  "thumbnail_text": "Om Mani Padme Hum",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Tawang Monastery in Arunachal Pradesh is the largest monastery in India, at about 3,000 m.",
+      "url": "https://en.wikipedia.org/wiki/Tawang_Monastery"
+    }
+  ],
+  "long_narration": [
+    "Tawang Monastery stands at about 3,000 metres in Arunachal Pradesh, overlooking the Tawang valley.",
+    "It was founded in 1680 and 1681 by Merak Lama Lodre Gyatso, in keeping with the wish of the fifth Dalai Lama.",
+    "It is the largest monastery in India and one of the largest in the world.",
+    "Its three-storey assembly hall holds a golden statue of the Buddha about eight metres tall.",
+    "The sixth Dalai Lama was born nearby in 1683.",
+    "The Torgya festival in winter brings masked dances to the courtyard; the road over Sela Pass can close with snow."
+  ],
+  "status": "check",
+  "created_at": "2026-12-25"
+}
