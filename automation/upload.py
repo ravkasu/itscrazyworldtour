@@ -72,7 +72,7 @@ def described(script, meta):
     """The script's description, plus the credits its photos' licences ask for."""
     credits = re.sub(r"[<>]", "", meta.get("photo_credits", ""))  # YouTube refuses angle brackets
     if script.get("photos") and not credits:
-        raise SystemExit(f"{script['id']}: photo credits missing, not uploading.")
+        raise ValueError(f"{script['id']}: photo credits missing, not posting.")
     head, sep, hashtags = script["description"].rpartition("\n\n")
     return f"{head}\n\n{credits}{sep}{hashtags}" if credits else script["description"]
 
@@ -197,6 +197,8 @@ def main():
         vid = send(yt, body, mp4)
         print(f"  uploaded: https://youtube.com/shorts/{vid}")
         script.update(status="uploaded", youtube_id=vid, publish_at=publish_iso)
+        if meta.get("photo_credits"):
+            script["photo_credits"] = meta["photo_credits"]  # social.py needs them for its captions
         save_script(spath, script)
         uploads.append({
             "script_id": sid, "youtube_id": vid, "publish_at": publish_iso,

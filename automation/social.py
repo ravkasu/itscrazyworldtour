@@ -25,6 +25,7 @@ import requests
 
 import music
 from common import ROOT, SCRIPTS, load_script, load_uploads
+from upload import described
 
 API = "https://graph.facebook.com/v25.0"
 CONFIG = ROOT / "youtube" / "social.json"
@@ -76,7 +77,7 @@ def connect(token, cfg):
 def caption(script, tracks):
     """The YouTube description without its YouTube-only lines, plus the music credit."""
     lines = []
-    for line in script["description"].split("\n"):
+    for line in described(script, script).split("\n"):  # with the photo credits, if it is made of photos
         if line.startswith("#"):
             line = " ".join(t for t in line.split() if t.lower() not in YOUTUBE_ONLY)
             if not line:
