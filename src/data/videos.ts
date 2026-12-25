@@ -3,6 +3,10 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: '7a2Ym5MSatw', title: '7 sacred temples of India in 4K', topic: 'India' },
+  { id: 'FHFkNTyOl-E', title: 'Badrinath Temple: Char Dham Temple at 3,300 m', topic: 'India' },
+  { id: '-43YdTHGeZ4', title: 'Triveni Ghat Rishikesh: Ganga Aarti in the Yoga Capital', topic: 'India' },
+  { id: 'M5kaqGNJHqk', title: 'Rameshwaram Temple: Longest Temple Corridor in India', topic: 'India' },
   { id: 'QPZgRXrz8mQ', title: 'Vaishno Devi Temple: Holy Cave in the Trikuta Hills', topic: 'India' },
   { id: 'MJezbDPQ1Hw', title: 'Tirumala Tirupati Balaji: Most Visited Temple on Earth', topic: 'India' },
   { id: '_51bhHfAlT0', title: 'Omkareshwar Jyotirlinga: Island Shaped Like Om', topic: 'India' },
