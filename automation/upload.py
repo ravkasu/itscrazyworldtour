@@ -15,6 +15,7 @@ import argparse
 import json
 import os
 import pathlib
+import re
 from datetime import datetime, timedelta, timezone
 
 import music
@@ -65,6 +66,15 @@ def with_tour_link(description, link, country):
     line = f"▶️ Watch the full {country} tour in 4K: {link}"
     head, sep, rest = description.partition("\n\n")
     return f"{head}\n\n{line}{sep}{rest}" if sep else f"{description}\n\n{line}"
+
+
+def described(script, meta):
+    """The script's description, plus the credits its photos' licences ask for."""
+    credits = re.sub(r"[<>]", "", meta.get("photo_credits", ""))  # YouTube refuses angle brackets
+    if script.get("photos") and not credits:
+        raise SystemExit(f"{script['id']}: photo credits missing, not uploading.")
+    head, sep, hashtags = script["description"].rpartition("\n\n")
+    return f"{head}\n\n{credits}{sep}{hashtags}" if credits else script["description"]
 
 
 def send(yt, body, mp4):
@@ -168,7 +178,7 @@ def main():
             "snippet": {
                 "title": script["title"][:100],
                 "description": music.with_credits(
-                    with_tour_link(script["description"], long_link(uploads, script.get("country", "Australia")),
+                    with_tour_link(described(script, meta), long_link(uploads, script.get("country", "Australia")),
                                    script.get("country", "Australia")), tracks),
                 "tags": safe_tags(script.get("tags", [])),
                 "categoryId": TRAVEL_CATEGORY,

@@ -34,11 +34,14 @@ def _text(meta, key):
 
 
 def _photos(params, width):
-    r = get(API, params={
-        "action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
-        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": width, **params})
-    data = r.json()
-    if "error" in data:  # Commons answers 200 even when its search is down
+    for wait in (10, 20, 30, 45, 60, 0):
+        data = get(API, params={
+            "action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
+            "iiprop": "url|size|mime|extmetadata", "iiurlwidth": width, **params}).json()
+        if "error" not in data:
+            break
+        time.sleep(wait)  # Commons answers 200 with an error when its search is too busy
+    else:
         raise RuntimeError(f"Commons: {data['error'].get('info')}")
     out = []
     for p in data.get("query", {}).get("pages", []):
