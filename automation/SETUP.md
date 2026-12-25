@@ -26,6 +26,8 @@ In https://console.cloud.google.com, pick the **itscrazyworldtour-uploads** proj
 5. Add secret `YT_REFRESH_TOKEN` with that value.
 
 ## 3. Your Approve button
+Not used since 25 Dec 2026: uploads run without approval. To bring it back, see "Choose approval mode" in `daily-shorts.yml` and `weekly-tour.yml`.
+
 https://github.com/ravkasu/itscrazyworldtour/settings/environments/new
 - Name: `youtube-upload` › Configure
 - Tick **Required reviewers**, add `ravkasu`, **Save protection rules**.
