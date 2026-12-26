@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'Cj1HggiHt1s', title: 'Jagannath Temple Puri: Flag Changed Every Single Day', topic: 'India' },
+  { id: 'Q1i2c8PnyPI', title: 'Meenakshi Amman Temple: 14 Towers of Colourful Gods', topic: 'India' },
+  { id: '_DgFJ6AezT4', title: 'Kailasa Temple Ellora: Carved From One Single Rock', topic: 'India' },
   { id: '7a2Ym5MSatw', title: '7 sacred temples of India in 4K', topic: 'India' },
   { id: 'FHFkNTyOl-E', title: 'Badrinath Temple: Char Dham Temple at 3,300 m', topic: 'India' },
   { id: '-43YdTHGeZ4', title: 'Triveni Ghat Rishikesh: Ganga Aarti in the Yoga Capital', topic: 'India' },
