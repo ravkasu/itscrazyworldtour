@@ -117,7 +117,7 @@
       "url": "https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan"
     }
   ],
-  "status": "ready",
+  "status": "uploaded",
   "created_at": "2026-12-22",
   "long_narration": [
     "Prem Mandir, the Temple of Divine Love, stands in Vrindavan, the land of Lord Krishna's childhood.",
@@ -126,5 +126,7 @@
     "At night colour-changing lights wash over the marble, making the whole temple glow.",
     "In the gardens, life-size displays show Krishna lifting Govardhan hill and dancing the raas leela.",
     "Visit after sunset for the light show, and stay for the evening aarti."
-  ]
+  ],
+  "youtube_id": "A-73HaAh50A",
+  "publish_at": "2026-12-29T03:30:00Z"
 }

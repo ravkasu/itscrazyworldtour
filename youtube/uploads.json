@@ -205,5 +205,55 @@
       }
     ],
     "uploaded_at": "2026-12-24T16:48:32Z"
+  },
+  {
+    "script_id": "ind-aerial-16-dev-deepawali-varanasi",
+    "youtube_id": "d_VezLonK_g",
+    "publish_at": "2026-12-29T03:30:00Z",
+    "title": "🇮🇳 Dev Deepawali Varanasi 🪔 | A Million Lamps on the Ganga | 4K Cinematic Aerial Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-golden-hour",
+        "title": "Golden Hour",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/golden-hour/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Golden Hour' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          126.7
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T05:40:42Z"
+  },
+  {
+    "script_id": "ind-aerial-19-prem-mandir-vrindavan",
+    "youtube_id": "A-73HaAh50A",
+    "publish_at": "2026-12-29T03:30:00Z",
+    "title": "🇮🇳 Prem Mandir Vrindavan 💜 | Marble Temple That Glows at Night | 4K Cinematic Aerial Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-ascension",
+        "title": "Ascension",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/ascension/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Ascension' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          282.1
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T05:40:45Z"
   }
 ]
