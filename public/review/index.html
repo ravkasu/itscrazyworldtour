@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Review: ItsCrazyWorldTour</title>
+<style>
+:root{ --bg:#0a1633;--panel:#16254d;--ink:#f6f8ff;--muted:#b4c0de;--accent:#ff9a4d;--onaccent:#1c0d00;--warn:#ffc48a }
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right)) 60px max(16px,env(safe-area-inset-left))}
+.back{display:inline-block;padding:8px 0;font-weight:600}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:6px 0 8px;text-wrap:balance}
+.lead{margin:0;color:var(--muted);max-width:62ch}
+.lead b{color:var(--ink)}
+h2{font-size:21px;margin:34px 0 12px}
+.lock{background:var(--panel);border-radius:14px;padding:18px;margin-top:22px;max-width:480px}
+.lock label{display:block;font-weight:700;margin-bottom:8px}
+.lock div{display:flex;gap:10px}
+.lock input{flex:1;min-width:0;padding:12px;border-radius:10px;border:1px solid var(--muted);background:var(--bg);color:var(--ink)}
+.lock p{margin:10px 0 0;color:var(--muted);font-size:15px}
+.btn{background:var(--accent);color:var(--onaccent);border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:default}
+.grid{display:grid;align-items:start;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.grid.long{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.card{display:block;width:100%;text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.pic{position:relative;display:block;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--panel)}
+.long .pic{aspect-ratio:16/9}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.num{position:absolute;left:8px;top:8px;background:#fff;color:#111;font-weight:800;border-radius:8px;padding:2px 9px}
+.dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.78);color:#fff;border-radius:6px;padding:0 7px;font-size:14px;font-variant-numeric:tabular-nums}
+.t{display:block;margin-top:8px;font-weight:600;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.note{display:block;margin-top:4px;font-size:14px;color:var(--warn)}
+.empty{background:var(--panel);border-radius:14px;padding:22px;margin-top:22px;max-width:62ch}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:100%;max-width:960px;height:100dvh;max-height:100dvh;margin:0 auto;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+.bar{position:sticky;top:0;z-index:2;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--bg);padding:12px 16px}
+.bar .btn{padding:10px 14px}
+.stage{background:#000;display:grid;place-items:center;min-height:220px;color:#fff}
+.stage video{display:block;max-width:100%;max-height:68dvh}
+.info{padding:16px}
+.info h2{margin:0 0 6px}
+.desc{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">Back to ItsCrazyWorldTour</a>
+  <h1 id="head">Videos to review</h1>
+  <p class="lead" id="lead"></p>
+  <form class="lock" id="lock" hidden>
+    <label for="pass">Passcode</label>
+    <div><input id="pass" autocomplete="current-password" autocapitalize="none" spellcheck="false" required><button class="btn">Open</button></div>
+    <p id="lockmsg">These videos are not public yet, so they are locked. You type this once on each phone or computer.</p>
+  </form>
+  <div id="lists"></div>
+</div>
+<dialog id="dlg" aria-labelledby="vt">
+  <div class="bar"><button class="btn" id="prev">Previous</button><button class="btn" id="close">Close</button><button class="btn" id="next">Next</button></div>
+  <div class="stage" id="stage"></div>
+  <div class="info"><h2 id="vt"></h2><p class="note" id="vn"></p><p class="desc" id="vd"></p></div>
+</dialog>
+<script>
+const SAY = 'itscrazy', STORE = 'review-key-v1';
+const $ = (id) => document.getElementById(id);
+let key = null, items = [], details = {}, at = -1, url = null, turn = 0;
+
+const mmss = (s) => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
+const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)));
+const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+const importKey = (raw) => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+
+async function derive(pass) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass.trim().toLowerCase()), 'PBKDF2', false, ['deriveBits']);
+  return crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode('ravkasu-review-v1'), iterations: 600000 }, base, 256);
+}
+async function open(bytes, k) {
+  return crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.slice(0, 12) }, k, bytes.slice(12));
+}
+async function get(path, onProgress) {
+  const r = await fetch(path);
+  if (!r.ok) throw new Error('missing');
+  const total = +r.headers.get('content-length');
+  if (!onProgress || !r.body || !total) return new Uint8Array(await r.arrayBuffer());
+  const reader = r.body.getReader(), parts = []; let n = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); n += value.length; onProgress(Math.min(99, Math.round(n / total * 100))); }
+  const out = new Uint8Array(n); let o = 0; for (const p of parts) { out.set(p, o); o += p.length; } return out;
+}
+async function unlock(raw) {
+  const k = await importKey(raw);
+  details = JSON.parse(new TextDecoder().decode(await open(await get('details.bin?' + items.stamp), k)));
+  key = k; localStorage.setItem(STORE, b64(raw)); $('lock').hidden = true; draw();
+}
+function draw() {
+  $('lists').replaceChildren();
+  for (const [type, label] of [['long', 'Full videos'], ['short', 'Shorts']]) {
+    const set = items.filter((v) => v.type === type); if (!set.length) continue;
+    const h = document.createElement('h2'); h.textContent = label + ' (' + set.length + ')';
+    const g = document.createElement('div'); g.className = 'grid ' + type;
+    for (const v of set) {
+      const b = document.createElement('button'); b.className = 'card'; b.type = 'button';
+      const pic = document.createElement('span'); pic.className = 'pic';
+      const d = details[v.id];
+      if (d) { const i = document.createElement('img'); i.src = d.poster; i.alt = ''; i.loading = 'lazy'; pic.append(i); }
+      const n = document.createElement('span'); n.className = 'num'; n.textContent = v.n;
+      const u = document.createElement('span'); u.className = 'dur'; u.textContent = mmss(v.duration);
+      const t = document.createElement('span'); t.className = 't'; t.textContent = v.title;
+      pic.append(n, u); b.append(pic, t);
+      if (v.note) { const w = document.createElement('span'); w.className = 'note'; w.textContent = v.note; b.append(w); }
+      b.addEventListener('click', () => key ? show(items.indexOf(v)) : $('pass').focus());
+      g.append(b);
+    }
+    $('lists').append(h, g);
+  }
+}
+function stop() { turn++; $('stage').replaceChildren(); if (url) URL.revokeObjectURL(url); url = null; }
+async function show(i) {
+  stop(); const mine = turn; at = i; const v = items[i], d = details[v.id];
+  $('vt').textContent = v.n + '. ' + v.title; $('vn').textContent = v.note || ''; $('vd').textContent = d.description;
+  $('prev').disabled = i === 0; $('next').disabled = i === items.length - 1;
+  const msg = document.createElement('p'); msg.textContent = 'Loading…'; $('stage').append(msg);
+  if (!$('dlg').open) $('dlg').showModal();
+  $('dlg').scrollTop = 0;
+  try {
+    const buf = await open(await get(d.file, (p) => { msg.textContent = 'Loading ' + p + '%'; }), key);
+    if (mine !== turn) return;
+    url = URL.createObjectURL(new Blob([buf], { type: 'video/mp4' }));
+    const el = document.createElement('video'); el.controls = true; el.playsInline = true; el.src = url;
+    $('stage').replaceChildren(el); el.play().catch(() => {});
+  } catch (e) { if (mine === turn) msg.textContent = 'This video did not load. Check your internet and open it again.'; }
+}
+$('prev').onclick = () => show(at - 1);
+$('next').onclick = () => show(at + 1);
+$('close').onclick = () => $('dlg').close();
+$('dlg').addEventListener('close', stop);
+$('lock').addEventListener('submit', async (e) => {
+  e.preventDefault(); $('lockmsg').textContent = 'Opening…';
+  try { await unlock(await derive($('pass').value)); }
+  catch (err) { $('lockmsg').textContent = err.name === 'OperationError' ? 'That passcode is not right. Try again.' : 'The page did not load fully. Check your internet and try again.'; }
+});
+(async () => {
+  const s = await (await fetch('status.json', { cache: 'no-store' })).json();
+  items = s.videos.filter((v) => v.status !== 'approved'); items.stamp = encodeURIComponent(s.updated_at);
+  const when = new Date(s.updated_at).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+  if (!items.length) {
+    $('head').textContent = 'Nothing to review right now'; $('lead').textContent = 'Updated ' + when;
+    const p = document.createElement('p'); p.className = 'empty'; p.textContent = s.note || 'New videos will show here when they are ready.'; $('lists').append(p); return;
+  }
+  $('head').textContent = items.length + ' video' + (items.length === 1 ? '' : 's') + ' to review';
+  const b1 = document.createElement('b'), b2 = document.createElement('b');
+  b1.textContent = SAY + ' - approved'; b2.textContent = SAY + ' - no, number 3 has a problem';
+  $('lead').append('Tap a video to watch it. Then tell Claude in the chat: ', b1, ' or ', b2, '. Nothing uploads before that. Updated ' + when + '.');
+  draw();
+  const m = location.hash.match(/open=([^&]+)/);
+  if (m) history.replaceState(null, '', location.pathname);
+  try {
+    if (m) return await unlock(await derive(decodeURIComponent(m[1])));
+    const saved = localStorage.getItem(STORE); if (saved) return await unlock(unb64(saved));
+  } catch (e) {}
+  $('lock').hidden = false;
+})();
+</script>
+</body>
+</html>
