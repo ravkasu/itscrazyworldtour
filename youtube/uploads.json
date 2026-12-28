@@ -257,5 +257,130 @@
     ],
     "uploaded_at": "2026-12-28T05:40:45Z",
     "private": true
+  },
+  {
+    "script_id": "ind-aerial-47-taj-mahal",
+    "youtube_id": "S_jtspaNue8",
+    "publish_at": "2026-12-29T03:30:00Z",
+    "title": "🇮🇳 Taj Mahal Agra 🤍 | Built by 20,000 Workers | 4K Cinematic Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-ride-the-wind",
+        "title": "Ride The Wind",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/ride-the-wind/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Ride The Wind' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          204.0
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T12:28:00Z"
+  },
+  {
+    "script_id": "ind-aerial-48-jaisalmer-fort",
+    "youtube_id": "tDCJJYtI_20",
+    "publish_at": "2026-12-29T03:30:00Z",
+    "title": "🇮🇳 Jaisalmer Fort 🏜️ | People Still Live Inside This Fort | 4K Cinematic Aerial Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "km-hidden-wonders",
+        "title": "Hidden Wonders",
+        "artist": "Kevin MacLeod",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700006",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "\"Hidden Wonders\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          49.6
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T12:28:00Z"
+  },
+  {
+    "script_id": "ind-aerial-49-dal-lake-srinagar",
+    "youtube_id": "J3TV0iWrhzE",
+    "publish_at": "2026-12-29T03:30:00Z",
+    "title": "🇮🇳 Dal Lake Srinagar 🛶 | A Market That Floats on Water | 4K Cinematic Views #4k",
+    "country": "India",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-aurora",
+        "title": "Aurora",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/aurora/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Aurora' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          283.6
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T12:28:00Z"
+  },
+  {
+    "script_id": "ido-aerial-50-nusa-penida",
+    "youtube_id": "Ly9QeEYy_78",
+    "publish_at": "2026-12-30T03:30:00Z",
+    "title": "🇮🇩 Nusa Penida Bali 🦖 | The Cliff Shaped Like a T-Rex | 4K Cinematic Aerial Views #4k",
+    "country": "Indonesia",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-the-great-sea",
+        "title": "The Great Sea",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/the-great-sea/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'The Great Sea' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          202.6
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T12:28:00Z"
+  },
+  {
+    "script_id": "gre-aerial-51-santorini",
+    "youtube_id": "qULq8yWzic8",
+    "publish_at": "2026-12-30T03:30:00Z",
+    "title": "🇬🇷 Santorini Greece 🌋 | This Island Is a Volcano | 4K Cinematic Aerial Views #4k",
+    "country": "Greece",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-titan",
+        "title": "Titan",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/titan/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Titan' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          140.8
+        ]
+      }
+    ],
+    "uploaded_at": "2026-12-28T12:28:00Z"
   }
 ]
