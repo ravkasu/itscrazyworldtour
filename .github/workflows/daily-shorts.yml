@@ -1,8 +1,8 @@
 name: Daily Shorts
 
 # Every afternoon (3:00 PM IST) render the next 3 Shorts, post previews,
-# then wait for the owner's approval in the GitHub app. On approval they
-# upload as private and go live at 9:00 AM IST the next morning.
+# then stop. Nothing uploads until the owner has watched the videos and approved
+# the channel (owner's choice, 28 Dec 2026).
 on:
   schedule:
     - cron: "30 9 * * *" # 09:30 UTC = 3:00 PM IST
@@ -122,7 +122,10 @@ jobs:
             gh release delete "$old" --yes --cleanup-tag || true
           done
 
+  # PAUSED 28 Dec 2026: the owner approves every video on the review page first.
+  # Do not remove "if: false" without the owner's yes.
   upload:
+    if: false
     needs: render
     runs-on: ubuntu-latest
     timeout-minutes: 30

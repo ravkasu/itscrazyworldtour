@@ -94,9 +94,11 @@ jobs:
           gh release create "$tag" out/*.mp4 out/*.jpg --prerelease --title "Long tour preview $(TZ=Asia/Kolkata date '+%d %b')" --notes-file notes.md
           { echo "## Tour ready for review"; echo "Watch: ${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag"; } >> "$GITHUB_STEP_SUMMARY"
 
+  # PAUSED 28 Dec 2026: the owner approves every video on the review page first.
+  # Do not remove "false &&" without the owner's yes.
   upload:
     needs: render
-    if: needs.render.outputs.ids != ''
+    if: false && needs.render.outputs.ids != ''
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment: ${{ needs.render.outputs.approval_env }}
