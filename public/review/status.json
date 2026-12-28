@@ -2,112 +2,67 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T05:44:04Z",
+ "updated_at": "2026-12-28T07:28:42Z",
  "counts": {
-  "waiting_review": 10,
+  "waiting_review": 6,
   "approved": 0,
-  "problem": 1
+  "problem": 0
  },
  "note": "",
  "videos": [
   {
    "n": 1,
-   "id": "aus-long-2-coast-to-city",
-   "title": "🇦🇺 Australia Coast to City 🌊 | Great Ocean Road to Sydney & Melbourne | 4K Cinematic Aerial Views #4k",
-   "type": "long",
-   "duration": 244,
-   "status": "waiting",
-   "note": ""
-  },
-  {
-   "n": 2,
    "id": "aus-07-harbour-bridge",
    "title": "Sydney Harbour Bridge 🇦🇺 | Why it's called The Coathanger | Sydney 4K",
    "type": "short",
    "duration": 10,
    "status": "waiting",
-   "note": "A different Short about this place is already on YouTube."
+   "note": "A different Short of this bridge is on YouTube. This place is also in your film \"Australia from Above\". The clip may be the same."
   },
   {
-   "n": 3,
+   "n": 2,
    "id": "aus-08-melbourne",
    "title": "Melbourne 🇦🇺 | World's most liveable city from above? | Victoria 4K",
    "type": "short",
    "duration": 11,
    "status": "waiting",
-   "note": ""
+   "note": "This place is also in your film \"Australia from Above\". The clip may be the same."
   },
   {
-   "n": 4,
+   "n": 3,
    "id": "aus-09-blue-mountains",
    "title": "The Blue Mountains 🇦🇺 | Why are these mountains blue? | NSW 4K",
    "type": "short",
    "duration": 10,
    "status": "waiting",
-   "note": "A different Short about this place is already on YouTube."
+   "note": "A different Short of this place is on YouTube. This place is also in your film \"Australia from Above\". The clip may be the same."
   },
   {
-   "n": 5,
-   "id": "aus-10-whitsundays",
-   "title": "Whitsunday Islands 🇦🇺 | Sand swirls in a turquoise sea | Queensland 4K",
-   "type": "short",
-   "duration": 7,
-   "status": "waiting",
-   "note": "A different Short about this place is already on YouTube."
-  },
-  {
-   "n": 6,
-   "id": "aus-11-vivid-sydney",
-   "title": "Vivid Sydney 🇦🇺 | The Opera House turns into art | Sydney 4K",
-   "type": "short",
-   "duration": 11,
-   "status": "waiting",
-   "note": ""
-  },
-  {
-   "n": 7,
+   "n": 4,
    "id": "aus-12-sydney-harbour-night",
    "title": "Sydney Harbour at Night 🇦🇺 | Sydney after dark | Sydney 4K",
    "type": "short",
    "duration": 11,
    "status": "waiting",
-   "note": ""
+   "note": "This place is also in your film \"Australia from Above\". The clip may be the same."
   },
   {
-   "n": 8,
+   "n": 5,
    "id": "aus-13-flinders-street",
    "title": "Flinders Street Station 🇦🇺 | Melbourne's most famous station | Melbourne 4K",
    "type": "short",
    "duration": 10,
    "status": "waiting",
-   "note": "A different Short about this place is already on YouTube."
+   "note": "A different Short about this station is on YouTube. This place is also in your film \"Australia from Above\". The clip may be the same."
   },
   {
-   "n": 9,
+   "n": 6,
    "id": "aus-14-hosier-lane",
    "title": "Hosier Lane 🇦🇺 | Every wall here is a painting | Melbourne 4K",
    "type": "short",
    "duration": 11,
    "status": "waiting",
-   "note": ""
-  },
-  {
-   "n": 10,
-   "id": "aus-5h-twelve-apostles",
-   "title": "The Twelve Apostles from Above 🌊 Great Ocean Road, Australia",
-   "type": "short",
-   "duration": 10,
-   "status": "waiting",
-   "note": "A different Short about this place is already on YouTube."
-  },
-  {
-   "n": 11,
-   "id": "kedarnath-gear-short2-poncho-soap-powerbank-v2",
-   "title": "16 km to Kedarnath ☔ Don't Forget These 3 Things | Poncho, Paper Soap, Power Bank",
-   "type": "short",
-   "duration": 16,
-   "status": "problem",
-   "note": "Problem: no sound in the last 3 seconds. An older version is already on YouTube."
+   "note": "This place is also in your film \"Australia from Above\". The clip may be the same."
   }
  ]
 }
