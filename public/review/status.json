@@ -2,12 +2,31 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T15:20:53Z",
+ "updated_at": "2026-12-28T18:36:17Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 2,
   "approved": 0,
   "problem": 0
  },
- "note": "Your 5 approved Shorts are on YouTube. Taj Mahal, Jaisalmer Fort and Dal Lake come out on 29 December at 9:00 AM. Nusa Penida and Santorini come out on 30 December at 9:00 AM. New videos will show here first.",
- "videos": []
+ "note": "2 new exercise videos to watch: one for women, one for men. Your 5 approved Shorts are on YouTube. Taj Mahal, Jaisalmer Fort and Dal Lake come out on 29 December at 9:00 AM. Nusa Penida and Santorini come out on 30 December at 9:00 AM.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "exercise-women",
+   "title": "Full Body Workout for Women at Home | 15 Exercises, No Equipment | 4K",
+   "type": "long",
+   "duration": 558,
+   "status": "waiting",
+   "note": "Will go up as private, with no publish date."
+  },
+  {
+   "n": 2,
+   "id": "exercise-men",
+   "title": "Full Body Workout for Men at Home | 15 Exercises, No Equipment | 4K",
+   "type": "long",
+   "duration": 567,
+   "status": "waiting",
+   "note": "Will go up as private, with no publish date."
+  }
+ ]
 }
