@@ -2,76 +2,58 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T11:25:45Z",
+ "updated_at": "2026-12-28T11:52:07Z",
  "counts": {
-  "waiting_review": 7,
-  "approved": 0,
+  "waiting_review": 0,
+  "approved": 5,
   "problem": 0
  },
- "note": "Numbers 3 to 7 are new places.",
+ "note": "You approved these 5 Shorts. They will be uploaded next. The Varanasi and Prem Mandir Shorts are not going out.",
  "videos": [
   {
    "n": 1,
-   "id": "ind-aerial-16-dev-deepawali-varanasi",
-   "title": "🇮🇳 Dev Deepawali Varanasi 🪔 | A Million Lamps on the Ganga | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "waiting",
-   "note": "The title says a million lamps, but the video shows daytime boats and sunset, no lamps."
-  },
-  {
-   "n": 2,
-   "id": "ind-aerial-19-prem-mandir-vrindavan",
-   "title": "🇮🇳 Prem Mandir Vrindavan 💜 | Marble Temple That Glows at Night | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "waiting",
-   "note": "The first half is dark, and one part shows a big Shiva statue instead of this temple."
-  },
-  {
-   "n": 3,
    "id": "ind-aerial-47-taj-mahal",
    "title": "🇮🇳 Taj Mahal Agra 🤍 | Built by 20,000 Workers | 4K Cinematic Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this as number 3. Not uploaded yet."
   },
   {
-   "n": 4,
+   "n": 2,
    "id": "ind-aerial-48-jaisalmer-fort",
    "title": "🇮🇳 Jaisalmer Fort 🏜️ | People Still Live Inside This Fort | 4K Cinematic Aerial Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this as number 4. Not uploaded yet."
   },
   {
-   "n": 5,
+   "n": 3,
    "id": "ind-aerial-49-dal-lake-srinagar",
    "title": "🇮🇳 Dal Lake Srinagar 🛶 | A Market That Floats on Water | 4K Cinematic Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this as number 5. Not uploaded yet."
   },
   {
-   "n": 6,
+   "n": 4,
    "id": "ido-aerial-50-nusa-penida",
    "title": "🇮🇩 Nusa Penida Bali 🦖 | The Cliff Shaped Like a T-Rex | 4K Cinematic Aerial Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this as number 6. Not uploaded yet."
   },
   {
-   "n": 7,
+   "n": 5,
    "id": "gre-aerial-51-santorini",
    "title": "🇬🇷 Santorini Greece 🌋 | This Island Is a Volcano | 4K Cinematic Aerial Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this as number 7. Not uploaded yet."
   }
  ]
 }
