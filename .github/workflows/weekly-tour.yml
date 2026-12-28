@@ -65,6 +65,11 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python longform.py --country "${{ inputs.country || 'India' }}" --min-chapters "${{ inputs.min_chapters || '4' }}" --max-chapters "${{ inputs.max_chapters || '7' }}" --out ../out
+      - name: Fail when there was nothing to build
+        if: steps.build.outputs.ids == '' && github.event_name == 'schedule'
+        run: |
+          echo "::error::Not enough new temples with real footage or photos for a long video."
+          exit 1
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.build.outputs.ids != ''
         with:
