@@ -4,6 +4,10 @@ name: Sample Short
 # Never uploads to YouTube. Runs only when started by hand, so outside pull requests can't trigger it.
 on:
   workflow_dispatch:
+    inputs:
+      ids:
+        description: "Script ids, separated by spaces (empty = every sample script)"
+        default: ""
 
 concurrency:
   group: sample-short-${{ github.ref }}
@@ -40,12 +44,13 @@ jobs:
         working-directory: automation
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          IDS: ${{ inputs.ids }}
         run: |
           if [ -z "$PIXABAY_API_KEY" ]; then
             echo "::error::Add the PIXABAY_API_KEY repository secret (see automation/SETUP.md)."
             exit 1
           fi
-          ids=$(python -c "import json,pathlib;print(' '.join(json.loads(p.read_text())['id'] for p in sorted(pathlib.Path('../youtube/scripts').glob('*.json')) if json.loads(p.read_text()).get('status')=='sample'))")
+          ids="$IDS"; [ -n "$ids" ] || ids=$(python -c "import json,pathlib;print(' '.join(json.loads(p.read_text())['id'] for p in sorted(pathlib.Path('../youtube/scripts').glob('*.json')) if json.loads(p.read_text()).get('status')=='sample'))")
           [ -n "$ids" ] || { echo "No sample scripts."; exit 0; }
           for id in $ids; do python render.py "$id" --out "../out/$id.mp4"; done
 

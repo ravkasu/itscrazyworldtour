@@ -1,6 +1,7 @@
 """Pick the next N Shorts from the queue.
 
-Queue = youtube/scripts/*.json with "status": "ready", in file-name order.
+Queue = youtube/scripts/*.json with "status": "ready", in file-name order, without places
+already on the channel (repeats.py).
 If fewer than N are ready and GEMINI_API_KEY is set, new scripts are written
 for the next topics in youtube/topics.txt (one topic per line) and the topic
 line is removed. Writes the chosen ids to picked.txt and the `ids` output.
@@ -14,6 +15,7 @@ import sys
 import requests
 
 from common import SCRIPTS, TOPICS, gh_output, load_script, ready_scripts, save_script
+from repeats import channel_titles, on_channel, waiting
 
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 # "aerial" copies the channel's 1M+ view hits (Amarnath etc.): ~12 s 4K aerial, music, one hook line.
@@ -137,6 +139,21 @@ def pop_topic():
     return None
 
 
+def new_places(titles):
+    """Ready scripts whose place is not on the channel yet and whose video does not wait for approval."""
+    held, out = waiting(), []
+    for p in ready_scripts():
+        s = load_script(p)
+        seen = on_channel(s, titles)
+        if seen:
+            print(f"skip {s['id']}: already on the channel as {seen!r}")
+        elif s["id"] in held:
+            print(f"skip {s['id']}: its video waits for the owner's approval")
+        else:
+            out.append(p)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=3)
@@ -144,7 +161,8 @@ def main():
                     help="extra ids to list, used when a Short is held back for lack of footage")
     args = ap.parse_args()
 
-    ready = ready_scripts()
+    titles = channel_titles()
+    ready = new_places(titles)
     while len(ready) < args.count and os.environ.get("GEMINI_API_KEY"):
         topic = pop_topic()
         if not topic:
@@ -153,7 +171,7 @@ def main():
             write_with_gemini(topic)
         except Exception as e:  # keep going with what we have
             print(f"::warning::could not write a script for {topic!r}: {e}")
-        ready = ready_scripts()
+        ready = new_places(titles)
 
     chosen = [load_script(p)["id"] for p in ready[: args.count + args.spare]]
     if not chosen:

@@ -1,0 +1,118 @@
+{
+  "id": "ido-aerial-50-nusa-penida",
+  "format": "short",
+  "style": "aerial",
+  "country": "Indonesia",
+  "topic": "nusa-penida",
+  "place_tags": [
+    "nusa penida",
+    "kelingking",
+    "bali"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "The Cliff Shaped Like a T-Rex",
+  "voice": false,
+  "music_tags": [
+    "epic",
+    "water",
+    "uplifting"
+  ],
+  "title": "🇮🇩 Nusa Penida Bali 🦖 | The Cliff Shaped Like a T-Rex | 4K Cinematic Aerial Views #4k",
+  "description": "Nusa Penida 🦖 near Bali, with the cliff that looks like a T-Rex, from above in 4K! 🌊✨\n\nKelingking Beach sits under a long green cliff shaped like a dinosaur's head and back.\n\nFast boats from Sanur in Bali reach the island in under an hour.\n\n📍 Location: Nusa Penida, Bali, Indonesia 🇮🇩\n\n🌍 Travel • Nature • Islands • Indonesia\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#NusaPenida #Kelingking #Bali #Indonesia #BaliTravel",
+  "tags": [
+    "Nusa Penida",
+    "Kelingking Beach",
+    "Bali",
+    "T Rex Cliff",
+    "Indonesia",
+    "Bali Travel",
+    "Bali Drone",
+    "Island Life",
+    "Nusa Penida Drone",
+    "Bali Beaches",
+    "Ocean Cliffs",
+    "Indonesia Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Can you see the T-Rex? 🦖"
+      ],
+      "narration": "Kelingking cliff on Nusa Penida looks like a giant T-Rex.",
+      "footage_query": [
+        "kelingking",
+        "nusa penida"
+      ],
+      "clip": {
+        "id": 386063
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Nusa Penida, Bali 🇮🇩"
+      ],
+      "narration": "Nusa Penida is an island off the south-east coast of Bali.",
+      "footage_query": [
+        "kelingking",
+        "nusa penida"
+      ],
+      "clip": {
+        "id": 262603
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Sea stacks and bright blue water line its coast.",
+      "footage_query": [
+        "kelingking",
+        "nusa penida"
+      ],
+      "clip": {
+        "id": 315047
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Did you spot it? 👇"
+      ],
+      "narration": "Fast boats from Sanur in Bali reach the island in under an hour.",
+      "footage_query": [
+        "kelingking",
+        "nusa penida"
+      ],
+      "clip": {
+        "id": 202683
+      }
+    }
+  ],
+  "thumbnail_text": "The Cliff Shaped Like a T-Rex",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Island south-east of Bali; Kelingking cliff likened to a T-Rex",
+      "url": "https://en.wikipedia.org/wiki/Nusa_Penida"
+    }
+  ],
+  "status": "ready"
+}

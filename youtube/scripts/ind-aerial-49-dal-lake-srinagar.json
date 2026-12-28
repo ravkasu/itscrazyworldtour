@@ -1,0 +1,118 @@
+{
+  "id": "ind-aerial-49-dal-lake-srinagar",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "dal-lake-srinagar",
+  "place_tags": [
+    "dal lake",
+    "srinagar"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "A Market That Floats on Water",
+  "voice": false,
+  "music_tags": [
+    "serene",
+    "water",
+    "emotional"
+  ],
+  "title": "🇮🇳 Dal Lake Srinagar 🛶 | A Market That Floats on Water | 4K Cinematic Views #4k",
+  "description": "Dal Lake 🛶 in Srinagar, the jewel of Kashmir, in 4K! ✨\n\nAt the floating market, farmers sell vegetables from their boats just after sunrise.\n\nSee the lake in summer calm and under winter snow, with its famous wooden shikara boats.\n\n📍 Location: Srinagar, Kashmir, India 🇮🇳\n\n🌍 Travel • Nature • Lakes • Kashmir\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#DalLake #Srinagar #Kashmir #Shikara #IncredibleIndia",
+  "tags": [
+    "Dal Lake",
+    "Srinagar",
+    "Kashmir",
+    "Floating Market",
+    "Shikara Ride",
+    "Kashmir Snow",
+    "Houseboat",
+    "Jammu and Kashmir",
+    "Heaven on Earth",
+    "Kashmir Tourism",
+    "Incredible India",
+    "India Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "This market floats 😍"
+      ],
+      "narration": "Farmers sell vegetables from boats at Dal Lake's floating market.",
+      "footage_query": [
+        "dal lake",
+        "srinagar"
+      ],
+      "clip": {
+        "id": 228002
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Srinagar, Kashmir 🇮🇳"
+      ],
+      "narration": "Dal Lake lies in Srinagar, below the mountains of Kashmir.",
+      "footage_query": [
+        "dal lake",
+        "srinagar"
+      ],
+      "clip": {
+        "id": 231291
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "In winter, snow covers the wooden shikara boats.",
+      "footage_query": [
+        "dal lake",
+        "srinagar"
+      ],
+      "clip": {
+        "id": 333037
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Summer or snow? 👇"
+      ],
+      "narration": "The floating market is busiest just after sunrise.",
+      "footage_query": [
+        "dal lake",
+        "srinagar"
+      ],
+      "clip": {
+        "id": 284038
+      }
+    }
+  ],
+  "thumbnail_text": "A Market That Floats on Water",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Floating vegetable market, shikaras",
+      "url": "https://en.wikipedia.org/wiki/Dal_Lake"
+    }
+  ],
+  "status": "ready",
+  "in_long": "left out: the India long videos are about temples"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "gre-aerial-51-santorini",
+  "format": "short",
+  "style": "aerial",
+  "country": "Greece",
+  "topic": "santorini",
+  "place_tags": [
+    "santorini",
+    "oia"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "This Island Is a Volcano",
+  "voice": false,
+  "music_tags": [
+    "uplifting",
+    "water",
+    "majestic"
+  ],
+  "title": "🇬🇷 Santorini Greece 🌋 | This Island Is a Volcano | 4K Cinematic Aerial Views #4k",
+  "description": "Santorini 🌋 in Greece, a white village on the edge of a volcano, in 4K! ✨\n\nAbout 3,600 years ago a giant eruption blew the island apart, and the sea filled the crater.\n\nToday its white houses and blue domes look down on that crater, and people come from everywhere for the sunset.\n\n📍 Location: Santorini, Cyclades, Greece 🇬🇷\n\n🌍 Travel • Islands • Sunset • Greece\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Santorini #Greece #Oia #GreekIslands #SantoriniSunset",
+  "tags": [
+    "Santorini",
+    "Santorini Greece",
+    "Oia",
+    "Greece",
+    "Greek Islands",
+    "Santorini Sunset",
+    "Cyclades",
+    "Aegean Sea",
+    "Caldera",
+    "Santorini Drone",
+    "Greece Travel",
+    "Volcano Island",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "This island is a volcano 🌋"
+      ],
+      "narration": "Santorini is what remains of a huge volcano.",
+      "footage_query": [
+        "santorini",
+        "oia"
+      ],
+      "clip": {
+        "id": 124393,
+        "zoom": 1.12
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Santorini, Cyclades 🇬🇷"
+      ],
+      "narration": "It lies in the Aegean Sea, in the Cyclades islands of Greece.",
+      "footage_query": [
+        "santorini",
+        "oia"
+      ],
+      "clip": {
+        "id": 43232
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "White houses sit along the rim of the sunken crater.",
+      "footage_query": [
+        "santorini",
+        "oia"
+      ],
+      "clip": {
+        "id": 82344
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you go? 👇"
+      ],
+      "narration": "Oia is the most famous place to watch the sunset.",
+      "footage_query": [
+        "santorini",
+        "oia"
+      ],
+      "clip": {
+        "id": 63463
+      }
+    }
+  ],
+  "thumbnail_text": "This Island Is a Volcano",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Caldera left by the Minoan eruption about 3,600 years ago",
+      "url": "https://en.wikipedia.org/wiki/Santorini"
+    }
+  ],
+  "status": "ready"
+}
