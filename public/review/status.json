@@ -2,13 +2,13 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T11:14:03Z",
+ "updated_at": "2026-12-28T11:25:45Z",
  "counts": {
-  "waiting_review": 2,
+  "waiting_review": 7,
   "approved": 0,
   "problem": 0
  },
- "note": "More Shorts of new places are being made and will show here first.",
+ "note": "Numbers 3 to 7 are new places.",
  "videos": [
   {
    "n": 1,
@@ -27,6 +27,51 @@
    "duration": 13,
    "status": "waiting",
    "note": "The first half is dark, and one part shows a big Shiva statue instead of this temple."
+  },
+  {
+   "n": 3,
+   "id": "ind-aerial-47-taj-mahal",
+   "title": "🇮🇳 Taj Mahal Agra 🤍 | Built by 20,000 Workers | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 4,
+   "id": "ind-aerial-48-jaisalmer-fort",
+   "title": "🇮🇳 Jaisalmer Fort 🏜️ | People Still Live Inside This Fort | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 5,
+   "id": "ind-aerial-49-dal-lake-srinagar",
+   "title": "🇮🇳 Dal Lake Srinagar 🛶 | A Market That Floats on Water | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 6,
+   "id": "ido-aerial-50-nusa-penida",
+   "title": "🇮🇩 Nusa Penida Bali 🦖 | The Cliff Shaped Like a T-Rex | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 7,
+   "id": "gre-aerial-51-santorini",
+   "title": "🇬🇷 Santorini Greece 🌋 | This Island Is a Volcano | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
   }
  ]
 }
