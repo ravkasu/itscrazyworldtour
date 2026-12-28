@@ -33,6 +33,9 @@ PLACES = {
     "Australia": """australia|australian|sydney|melbourne|brisbane|perth|adelaide|hobart|tasmania|queensland|victoria|
         new south wales|great barrier reef|whitsunday|whitsundays|whitehaven|bondi|uluru|great ocean road|
         twelve apostles|blue mountains|gold coast|cairns|darwin|canberra""",
+    "Cambodia": "cambodia|cambodian|angkor|angkor wat|siem reap|bayon",
+    "Indonesia": "indonesia|indonesian|bali|java|borobudur|yogyakarta",
+    "Greece": "greece|greek|santorini|oia|fira|athens",
     "UAE": "uae|emirates|dubai|abu dhabi|sharjah|burj khalifa",
 }
 PLACES["Dubai"] = PLACES["UAE"]
