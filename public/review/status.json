@@ -2,12 +2,31 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T11:10:53Z",
+ "updated_at": "2026-12-28T11:14:03Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 2,
   "approved": 0,
   "problem": 0
  },
- "note": "The Australia videos were skipped. New places are being made and will show here first.",
- "videos": []
+ "note": "More Shorts of new places are being made and will show here first.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "ind-aerial-16-dev-deepawali-varanasi",
+   "title": "🇮🇳 Dev Deepawali Varanasi 🪔 | A Million Lamps on the Ganga | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "The title says a million lamps, but the video shows daytime boats and sunset, no lamps."
+  },
+  {
+   "n": 2,
+   "id": "ind-aerial-19-prem-mandir-vrindavan",
+   "title": "🇮🇳 Prem Mandir Vrindavan 💜 | Marble Temple That Glows at Night | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "The first half is dark, and one part shows a big Shiva statue instead of this temple."
+  }
+ ]
 }
