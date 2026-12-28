@@ -2,67 +2,12 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T07:28:42Z",
+ "updated_at": "2026-12-28T11:10:53Z",
  "counts": {
-  "waiting_review": 6,
+  "waiting_review": 0,
   "approved": 0,
   "problem": 0
  },
- "note": "",
- "videos": [
-  {
-   "n": 1,
-   "id": "aus-07-harbour-bridge",
-   "title": "Sydney Harbour Bridge 🇦🇺 | Why it's called The Coathanger | Sydney 4K",
-   "type": "short",
-   "duration": 10,
-   "status": "waiting",
-   "note": "A different Short of this bridge is on YouTube. This place is also in your film \"Australia from Above\". The clip may be the same."
-  },
-  {
-   "n": 2,
-   "id": "aus-08-melbourne",
-   "title": "Melbourne 🇦🇺 | World's most liveable city from above? | Victoria 4K",
-   "type": "short",
-   "duration": 11,
-   "status": "waiting",
-   "note": "This place is also in your film \"Australia from Above\". The clip may be the same."
-  },
-  {
-   "n": 3,
-   "id": "aus-09-blue-mountains",
-   "title": "The Blue Mountains 🇦🇺 | Why are these mountains blue? | NSW 4K",
-   "type": "short",
-   "duration": 10,
-   "status": "waiting",
-   "note": "A different Short of this place is on YouTube. This place is also in your film \"Australia from Above\". The clip may be the same."
-  },
-  {
-   "n": 4,
-   "id": "aus-12-sydney-harbour-night",
-   "title": "Sydney Harbour at Night 🇦🇺 | Sydney after dark | Sydney 4K",
-   "type": "short",
-   "duration": 11,
-   "status": "waiting",
-   "note": "This place is also in your film \"Australia from Above\". The clip may be the same."
-  },
-  {
-   "n": 5,
-   "id": "aus-13-flinders-street",
-   "title": "Flinders Street Station 🇦🇺 | Melbourne's most famous station | Melbourne 4K",
-   "type": "short",
-   "duration": 10,
-   "status": "waiting",
-   "note": "A different Short about this station is on YouTube. This place is also in your film \"Australia from Above\". The clip may be the same."
-  },
-  {
-   "n": 6,
-   "id": "aus-14-hosier-lane",
-   "title": "Hosier Lane 🇦🇺 | Every wall here is a painting | Melbourne 4K",
-   "type": "short",
-   "duration": 11,
-   "status": "waiting",
-   "note": "This place is also in your film \"Australia from Above\". The clip may be the same."
-  }
- ]
+ "note": "The Australia videos were skipped. New places are being made and will show here first.",
+ "videos": []
 }
