@@ -154,7 +154,7 @@ def short_slot(uploads):
     slot = next_publish_time()
     while True:
         iso = slot.strftime("%Y-%m-%dT%H:%M:%SZ")
-        taken = sum(1 for u in uploads if u.get("format") != "long" and u.get("publish_at") == iso)
+        taken = sum(1 for u in uploads if u.get("format") != "long" and not u.get("private") and u.get("publish_at") == iso)
         if taken < SHORTS_PER_DAY:
             return iso
         slot += timedelta(days=1)

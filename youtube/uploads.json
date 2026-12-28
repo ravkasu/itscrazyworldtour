@@ -229,7 +229,8 @@
         ]
       }
     ],
-    "uploaded_at": "2026-12-28T05:40:42Z"
+    "uploaded_at": "2026-12-28T05:40:42Z",
+    "private": true
   },
   {
     "script_id": "ind-aerial-19-prem-mandir-vrindavan",
@@ -254,6 +255,7 @@
         ]
       }
     ],
-    "uploaded_at": "2026-12-28T05:40:45Z"
+    "uploaded_at": "2026-12-28T05:40:45Z",
+    "private": true
   }
 ]

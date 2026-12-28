@@ -1,13 +1,12 @@
 """Add videos whose publish time has passed to the website's video list.
 
 Runs every morning after 9:00 AM IST. Edits src/data/videos.ts and
-youtube/uploads.json; the workflow commits and redeploys the site. Videos named
-under "hold" in youtube/social.json are left out until they are taken off it.
+youtube/uploads.json; the workflow commits and redeploys the site. Videos marked
+"private": true in uploads.json (set back to Private on YouTube) are left out.
 """
-import json
 from datetime import datetime, timezone
 
-from common import ROOT, VIDEOS_TS, load_uploads, save_uploads, gh_output
+from common import VIDEOS_TS, load_uploads, save_uploads, gh_output
 
 
 def site_title(u):
@@ -23,10 +22,9 @@ def main():
     now = datetime.now(timezone.utc)
     uploads = load_uploads()
     ts = VIDEOS_TS.read_text(encoding="utf-8")
-    hold = json.loads((ROOT / "youtube" / "social.json").read_text(encoding="utf-8"))["hold"]
     added = []
     for u in uploads:
-        if u.get("on_site") or u["script_id"] in hold:
+        if u.get("on_site") or u.get("private"):
             continue
         if datetime.strptime(u["publish_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) > now:
             continue
