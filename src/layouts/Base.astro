@@ -60,7 +60,8 @@ const socials = Object.entries(SITE.social).filter(([, u]) => u);
             <strong>{SITE.name}</strong><br />
             {SITE.tagline}<br />
             <a href={SITE.youtube} rel="noopener">YouTube</a>
-            {socials.map(([name, url]) => <> · <a href={url} rel="noopener">{name[0].toUpperCase() + name.slice(1)}</a></>)}
+            {socials.map(([name, url]) => <> · <a href={url} rel="noopener">{name[0].toUpperCase() + name.slice(1)}</a></>)}<br />
+            Our other channels: {SITE.sisterChannels.map((c, i) => <>{i > 0 && ' · '}<a href={c.url} rel="noopener">{c.label}</a></>)}
           </div>
           <nav aria-label="Footer">
             <a href="/links/">Links</a>

@@ -68,6 +68,22 @@ def with_tour_link(description, link, country):
     return f"{head}\n\n{line}{sep}{rest}" if sep else f"{description}\n\n{line}"
 
 
+OTHER_CHANNELS = """✨ Our other channels:
+📖 Animated stories: @Kathaversetvstudio
+🙏 Bhakti: @VISTROch"""
+
+
+def with_channels(description):
+    """Name the owner's other two channels above the hashtags. @handles, because web links are
+    not clickable in Shorts descriptions. YouTube only: social.py builds its captions without it."""
+    if OTHER_CHANNELS in description:
+        return description
+    head, sep, tags = description.rpartition("\n\n")
+    if not (sep and tags.lstrip().startswith("#")):
+        head, tags = description, ""
+    return "\n\n".join(x for x in (head, OTHER_CHANNELS, tags) if x)
+
+
 def described(script, meta):
     """The script's description, plus the credits its photos' licences ask for."""
     credits = re.sub(r"[<>]", "", meta.get("photo_credits", ""))  # YouTube refuses angle brackets
@@ -96,7 +112,7 @@ def upload_long(args, yt, uploads, publish_iso):
             print(f"skip {meta['id']}: already uploaded")
             continue
         body = {
-            "snippet": {"title": meta["title"][:100], "description": music.with_credits(meta["description"], meta.get("music")),
+            "snippet": {"title": meta["title"][:100], "description": music.with_credits(with_channels(meta["description"]), meta.get("music")),
                         "tags": safe_tags(meta["tags"]), "categoryId": TRAVEL_CATEGORY, "defaultLanguage": "en"},
             "status": {"privacyStatus": "private", "publishAt": publish_iso,
                        "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
@@ -178,8 +194,9 @@ def main():
             "snippet": {
                 "title": script["title"][:100],
                 "description": music.with_credits(
-                    with_tour_link(described(script, meta), long_link(uploads, script.get("country", "Australia")),
-                                   script.get("country", "Australia")), tracks),
+                    with_channels(with_tour_link(
+                        described(script, meta), long_link(uploads, script.get("country", "Australia")),
+                        script.get("country", "Australia"))), tracks),
                 "tags": safe_tags(script.get("tags", [])),
                 "categoryId": TRAVEL_CATEGORY,
                 "defaultLanguage": script.get("language", "en"),
