@@ -1,0 +1,118 @@
+{
+  "id": "ind-aerial-48-jaisalmer-fort",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "jaisalmer-fort",
+  "place_tags": [
+    "jaisalmer",
+    "bada bagh"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "People Still Live Inside This Fort",
+  "voice": false,
+  "music_tags": [
+    "indian",
+    "majestic",
+    "mysterious"
+  ],
+  "title": "🇮🇳 Jaisalmer Fort 🏜️ | People Still Live Inside This Fort | 4K Cinematic Aerial Views #4k",
+  "description": "Jaisalmer Fort 🏜️ rising from the Thar Desert, seen from above in 4K! ✨\n\nThis is a living fort: homes, shops and temples still fill its lanes. Rawal Jaisal founded it in 1156.\n\nIts yellow sandstone walls glow gold in the evening sun, so people call it the Golden Fort. The last shot shows the royal memorials at Bada Bagh nearby.\n\n📍 Location: Jaisalmer, Rajasthan, India 🇮🇳\n\n🌍 Travel • History • Desert • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Jaisalmer #JaisalmerFort #Rajasthan #TharDesert #IncredibleIndia",
+  "tags": [
+    "Jaisalmer Fort",
+    "Jaisalmer",
+    "Golden Fort",
+    "Sonar Quila",
+    "Rajasthan",
+    "Thar Desert",
+    "Golden City",
+    "Bada Bagh",
+    "Rajasthan Tourism",
+    "Forts of India",
+    "Incredible India",
+    "India Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "People still live inside 😱"
+      ],
+      "narration": "Thousands of people still live inside Jaisalmer Fort.",
+      "footage_query": [
+        "jaisalmer fort",
+        "jaisalmer"
+      ],
+      "clip": {
+        "id": 344540
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Jaisalmer, Rajasthan 🇮🇳"
+      ],
+      "narration": "The fort rises from the Thar Desert in Rajasthan.",
+      "footage_query": [
+        "jaisalmer fort",
+        "jaisalmer"
+      ],
+      "clip": {
+        "id": 344539
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Rawal Jaisal founded it in the year 1156.",
+      "footage_query": [
+        "jaisalmer fort",
+        "jaisalmer"
+      ],
+      "clip": {
+        "id": 344541
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you live here? 👇"
+      ],
+      "narration": "Come between October and March, when the desert is cooler.",
+      "footage_query": [
+        "jaisalmer fort",
+        "jaisalmer"
+      ],
+      "clip": {
+        "id": 340481
+      }
+    }
+  ],
+  "thumbnail_text": "People Still Live Inside This Fort",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Living fort, founded in 1156 by Rawal Jaisal",
+      "url": "https://en.wikipedia.org/wiki/Jaisalmer_Fort"
+    }
+  ],
+  "status": "ready",
+  "in_long": "left out: the India long videos are about temples"
+}

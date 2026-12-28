@@ -1,0 +1,115 @@
+{
+  "id": "ind-aerial-47-taj-mahal",
+  "format": "short",
+  "style": "aerial",
+  "country": "India",
+  "topic": "taj-mahal",
+  "place_tags": [
+    "taj mahal",
+    "agra"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "Built by 20,000 Workers",
+  "voice": false,
+  "music_tags": [
+    "indian",
+    "majestic",
+    "emotional"
+  ],
+  "title": "🇮🇳 Taj Mahal Agra 🤍 | Built by 20,000 Workers | 4K Cinematic Views #4k",
+  "description": "The Taj Mahal 🤍 in Agra, the world's most famous monument to love, in 4K! ✨\n\nEmperor Shah Jahan built it as a tomb for his wife, Mumtaz Mahal. About 20,000 workers and artisans took part.\n\nIt is a UNESCO World Heritage Site. Tip: it is closed on Fridays, and sunrise is the quietest time.\n\n📍 Location: Agra, Uttar Pradesh, India 🇮🇳\n\n🌍 Travel • History • Architecture • India\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#TajMahal #Agra #IncredibleIndia #India #WondersOfTheWorld",
+  "tags": [
+    "Taj Mahal",
+    "Agra",
+    "Taj Mahal 4K",
+    "Taj Mahal Sunrise",
+    "Shah Jahan",
+    "Mumtaz Mahal",
+    "Uttar Pradesh",
+    "Mughal Architecture",
+    "Wonders of the World",
+    "UNESCO India",
+    "Incredible India",
+    "India Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Built by 20,000 workers 😱"
+      ],
+      "narration": "About 20,000 workers built the Taj Mahal.",
+      "footage_query": [
+        "taj mahal"
+      ],
+      "clip": {
+        "id": 380832
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Agra, Uttar Pradesh 🇮🇳"
+      ],
+      "narration": "It stands beside the Yamuna river in Agra.",
+      "footage_query": [
+        "taj mahal"
+      ],
+      "clip": {
+        "id": 84221,
+        "x": 0.8
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Shah Jahan built it as a tomb for his wife, Mumtaz Mahal.",
+      "footage_query": [
+        "taj mahal"
+      ],
+      "clip": {
+        "id": 203803
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you visit? 👇"
+      ],
+      "narration": "It is closed to visitors every Friday.",
+      "footage_query": [
+        "taj mahal"
+      ],
+      "clip": {
+        "id": 367100
+      }
+    }
+  ],
+  "thumbnail_text": "Built by 20,000 Workers",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "About 20,000 workers; tomb of Mumtaz Mahal; closed on Fridays",
+      "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    }
+  ],
+  "status": "ready",
+  "in_long": "left out: the India long videos are about temples"
+}
