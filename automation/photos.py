@@ -3,14 +3,22 @@
 Only photos under CC0, public domain or CC BY are used: they allow commercial use
 and changes, and CC BY needs a credit line (credit_lines). CC BY-SA is left out because its
 share-alike terms could reach the whole video. A script lists the photos it uses,
-each looked at by eye first, in "photos": ["File:...jpg", ...], one per section.
+each looked at by eye first, in "photos", one per section. tools/photo_store.py saves them in
+youtube/photos, and videos are made only from those saved copies.
 """
+import hashlib
 import html
+import json
 import re
 import time
 
 import requests
 
+from common import ROOT
+from footage import NoFootage
+
+STORE = ROOT / "youtube" / "photos"
+DETAILS = STORE / "photos.json"  # title -> author, licence and page, for the credits
 API = "https://commons.wikimedia.org/w/api.php"
 HEADERS = {"User-Agent": "travel-video-photo-tool/1.0 (python-requests)"}  # Commons refuses requests without one
 FREE = re.compile(r"^(cc0|public domain|pd\b|cc by \d)", re.I)  # "CC BY-SA 4.0" does not match
@@ -82,16 +90,29 @@ def in_categories(name, width=400, most=8):
                                               "gcmtype": "file", "gcmlimit": 50}, width)]
 
 
-def fetch(titles):
-    """The named photos, in order. Stops if one is missing or its licence doesn't allow this use."""
-    found = {p["title"]: p for p in _photos({"titles": "|".join(titles)}, 400)}
-    photos = []
-    for t in titles:
-        p = found.get(t.replace("_", " "))
-        if not p or not allowed(p):
-            raise RuntimeError(f"{t}: missing, or licence not allowed ({p and p['licence']})")
-        photos.append(p)
-    return photos
+def stored_path(title):
+    return STORE / (hashlib.sha1(title.replace("_", " ").encode()).hexdigest()[:16] + ".jpg")
+
+
+def details():
+    return json.loads(DETAILS.read_text(encoding="utf-8")) if DETAILS.exists() else {}
+
+
+def remember(photo):
+    keep = ("title", "page", "licence", "licence_url", "author")
+    known = {**details(), photo["title"]: {k: photo[k] for k in keep}}
+    DETAILS.write_text(json.dumps(known, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def stored(choices):
+    """The saved photos, in order. Holds the video back if one is missing or its licence doesn't allow this use."""
+    known, out = details(), []
+    for c in choices:
+        p, path = known.get(c["file"].replace("_", " ")), stored_path(c["file"])
+        if not p or not path.exists() or not allowed(p):
+            raise NoFootage(f"{c['file']} is not saved in youtube/photos")
+        out.append({**p, "path": path})
+    return out
 
 
 def credit_lines(photos):

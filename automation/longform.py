@@ -180,8 +180,12 @@ def main():
                 cycled = [{**ph[j % len(ph)], "move": "out" if (j // len(ph)) % 2 else ph[j % len(ph)].get("move", "in")}
                           for j in range(len(secs))]
                 timed = [{**x, "duration": len(x["narration"].split()) / 2.5 + 1.5} for x in secs]
-                picked.append(photo_clips({**s, "sections": timed, "photos": cycled}, tmp, w=W, h=H,
-                                          prefix=f"c{len(picked)}p"))
+                try:
+                    picked.append(photo_clips({**s, "sections": timed, "photos": cycled}, tmp, w=W, h=H,
+                                              prefix=f"c{len(picked)}p"))
+                except NoFootage as e:
+                    print(f"::notice::{s['id']} left out: {e}")
+                    continue
                 chapters.append(s)
                 print(f"::notice::{s['id']}: no video footage, using its {len(ph)} real photos")
         if len(chapters) < args.min_chapters:
