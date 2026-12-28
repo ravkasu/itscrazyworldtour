@@ -95,7 +95,7 @@ def find_clips(script, key, portrait, broad=False):
 
 def chosen_clips(script, key, tmp):
     """The clips a script names itself: each section's "clip" is {"id": Pixabay id, "at": start second, "x": 0-1
-    where to crop across}. They were picked by eye, and must still come from the script's own place."""
+    where to crop across, "zoom": over 1 to cut off black edges}. They were picked by eye, and must still come from the script's own place."""
     clips = []
     for i, sec in enumerate(script["sections"]):
         c = sec["clip"]
@@ -114,7 +114,7 @@ def chosen_clips(script, key, tmp):
             with open(path, "wb") as fh:
                 for chunk in r.iter_content(1 << 20):
                     fh.write(chunk)
-        clips.append({"path": path, "pixabay_id": c["id"], "start": float(c.get("at", 0)), "x": c.get("x", 0.5)})
+        clips.append({"path": path, "pixabay_id": c["id"], "start": float(c.get("at", 0)), "x": c.get("x", 0.5), "zoom": c.get("zoom", 1.0)})
         print(f"  section {sec['id']}: pixabay video {c['id']} {v.get('width')}x{v.get('height')} {hit['duration']}s by {hit.get('user')} [{tags}]")
     return clips
 
@@ -219,10 +219,11 @@ def clean(text):
     return re.sub(r"\s+", " ", EMOJI.sub("", text)).strip()
 
 
-def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300, start=0.0, x=0.5):
+def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300, start=0.0, x=0.5, zoom=1.0):
     lines = [clean(t) for t in sec.get("on_screen_text", []) if clean(t)]
     vf = [
-        f"scale={w}:{h}:force_original_aspect_ratio=increase",
+        # out_range: a phone clip with full-range colours would turn the joined video's other scenes pale
+        f"scale={round(w * zoom)}:{round(h * zoom)}:force_original_aspect_ratio=increase:out_range=tv",
         f"crop={w}:{h}:(iw-ow)*{x}:(ih-oh)/2",
         f"fps={FPS}",
         "setsar=1",
@@ -249,7 +250,7 @@ def render_section(sec, clip, voice, dur, tmp, i, w=W, h=H, text_top=300, start=
         "-filter_complex",
         f"[0:v]{','.join(vf)}[v];[1:a]aresample=44100,aformat=channel_layouts=stereo,apad[a]",
         "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-color_range", "tv",
         "-c:a", "aac", "-b:a", "192k", str(out),
     ]
     run(cmd)
@@ -296,7 +297,8 @@ def render(script_id, out):
         start = 0.0
         if track:
             start, durs = music.plan(track, durs, [bool(v) for v in voices])
-        parts = [render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, i, start=clips[i]["start"], x=clips[i].get("x", 0.5))
+        parts = [render_section(sec, clips[i]["path"], voices[i], durs[i], tmp, i, start=clips[i]["start"], x=clips[i].get("x", 0.5),
+                                zoom=clips[i].get("zoom", 1.0))
                  for i, sec in enumerate(sections)]
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{p}'\n" for p in parts))
