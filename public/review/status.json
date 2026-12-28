@@ -2,58 +2,12 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-28T11:52:07Z",
+ "updated_at": "2026-12-28T15:20:53Z",
  "counts": {
   "waiting_review": 0,
-  "approved": 5,
+  "approved": 0,
   "problem": 0
  },
- "note": "You approved these 5 Shorts. They will be uploaded next. The Varanasi and Prem Mandir Shorts are not going out.",
- "videos": [
-  {
-   "n": 1,
-   "id": "ind-aerial-47-taj-mahal",
-   "title": "🇮🇳 Taj Mahal Agra 🤍 | Built by 20,000 Workers | 4K Cinematic Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this as number 3. Not uploaded yet."
-  },
-  {
-   "n": 2,
-   "id": "ind-aerial-48-jaisalmer-fort",
-   "title": "🇮🇳 Jaisalmer Fort 🏜️ | People Still Live Inside This Fort | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this as number 4. Not uploaded yet."
-  },
-  {
-   "n": 3,
-   "id": "ind-aerial-49-dal-lake-srinagar",
-   "title": "🇮🇳 Dal Lake Srinagar 🛶 | A Market That Floats on Water | 4K Cinematic Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this as number 5. Not uploaded yet."
-  },
-  {
-   "n": 4,
-   "id": "ido-aerial-50-nusa-penida",
-   "title": "🇮🇩 Nusa Penida Bali 🦖 | The Cliff Shaped Like a T-Rex | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this as number 6. Not uploaded yet."
-  },
-  {
-   "n": 5,
-   "id": "gre-aerial-51-santorini",
-   "title": "🇬🇷 Santorini Greece 🌋 | This Island Is a Volcano | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this as number 7. Not uploaded yet."
-  }
- ]
+ "note": "Your 5 approved Shorts are on YouTube. Taj Mahal, Jaisalmer Fort and Dal Lake come out on 29 December at 9:00 AM. Nusa Penida and Santorini come out on 30 December at 9:00 AM. New videos will show here first.",
+ "videos": []
 }
