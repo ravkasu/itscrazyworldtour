@@ -98,9 +98,10 @@ def details():
     return json.loads(DETAILS.read_text(encoding="utf-8")) if DETAILS.exists() else {}
 
 
-def remember(photo):
-    keep = ("title", "page", "licence", "licence_url", "author")
-    known = {**details(), photo["title"]: {k: photo[k] for k in keep}}
+def remember(found):
+    keep = ("title", "page", "licence", "licence_url", "author", "url", "w", "h")
+    known = {**details(), **{p["title"]: {k: p[k] for k in keep} for p in found}}
+    STORE.mkdir(exist_ok=True)
     DETAILS.write_text(json.dumps(known, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
 
 

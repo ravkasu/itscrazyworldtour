@@ -4,8 +4,8 @@ Each photo is made a little smaller and kept whole, with its licence details in
 youtube/photos/photos.json. Photos already saved are left alone. Wikimedia limits downloads, so
 this asks for one file at a time, waits as long as it is told to, and can be run again to go on.
 
-Usage: python tools/photo_store.py --details photos.json [...] [--pause 20]
-       (--details: the photos.json files that photo_search.py wrote, so nothing is looked up twice)
+Usage: python tools/photo_store.py [--details photos.json ...] [--pause 20]
+       (--details: photos.json files written by photo_search.py, to take new photos' details from)
 """
 import argparse
 import io
@@ -46,16 +46,15 @@ def smaller(raw):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--details", nargs="+", required=True)
+    ap.add_argument("--details", nargs="+", default=[])
     ap.add_argument("--pause", type=float, default=20)
     a = ap.parse_args()
-    known = {p["title"]: p for f in a.details for ps in json.loads(pathlib.Path(f).read_text(encoding="utf-8")).values() for p in ps}
-    photos.STORE.mkdir(exist_ok=True)
-    left = 0
-    for path in sorted(SCRIPTS.glob("*.json")):
-        script = load_script(path)
-        if script.get("status") not in ("ready", "sample"):
-            continue
+    new = {p["title"]: p for f in a.details for ps in json.loads(pathlib.Path(f).read_text(encoding="utf-8")).values() for p in ps}
+    scripts = [s for s in map(load_script, sorted(SCRIPTS.glob("*.json"))) if s.get("status") in ("ready", "sample")]
+    listed = {c["file"].replace("_", " ") for s in scripts for c in s.get("photos", [])}
+    photos.remember([p for t, p in new.items() if t in listed])
+    known, left = photos.details(), 0
+    for script in scripts:
         for c in script.get("photos", []):
             title = c["file"].replace("_", " ")
             to = photos.stored_path(title)
@@ -69,7 +68,6 @@ def main():
             r = requests.get(address(p), headers=photos.HEADERS, timeout=60)
             if r.ok:
                 smaller(r.content).save(to, quality=84)
-                photos.remember(p)
                 print(f"saved {to.name} {title}", flush=True)
             else:
                 left += 1

@@ -9,7 +9,7 @@ on:
         description: "Script ids, separated by spaces (empty = every ready script)"
         default: ""
       source:
-        description: "pixabay (video clips) or photos (Wikimedia Commons; needs ids)"
+        description: "pixabay (video clips), photos (Wikimedia Commons; needs ids) or save-photos (the photos scripts already list)"
         default: "pixabay"
 
 permissions:
@@ -18,7 +18,7 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -36,6 +36,7 @@ jobs:
         run: |
           # shellcheck disable=SC2086
           [ "$SOURCE" = photos ] && { python tools/photo_search.py --out ../audit --ids $IDS; exit; }
+          [ "$SOURCE" = save-photos ] && { python tools/photo_store.py --pause 5; mkdir ../audit; tar -C ../youtube -cf ../audit/saved-photos.tar photos; exit; }
           # shellcheck disable=SC2086
           python tools/footage_audit.py --out ../audit ${IDS:+--ids $IDS}
       - name: Save as a draft release (only repository members can see it)
