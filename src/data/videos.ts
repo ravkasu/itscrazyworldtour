@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'J3TV0iWrhzE', title: 'Dal Lake Srinagar: A Market That Floats on Water', topic: 'India' },
+  { id: 'tDCJJYtI_20', title: 'Jaisalmer Fort: People Still Live Inside This Fort', topic: 'India' },
+  { id: 'S_jtspaNue8', title: 'Taj Mahal Agra: Built by 20,000 Workers', topic: 'India' },
   { id: 'Cj1HggiHt1s', title: 'Jagannath Temple Puri: Flag Changed Every Single Day', topic: 'India' },
   { id: 'Q1i2c8PnyPI', title: 'Meenakshi Amman Temple: 14 Towers of Colourful Gods', topic: 'India' },
   { id: '_DgFJ6AezT4', title: 'Kailasa Temple Ellora: Carved From One Single Rock', topic: 'India' },

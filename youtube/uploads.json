@@ -265,7 +265,7 @@
     "title": "🇮🇳 Taj Mahal Agra 🤍 | Built by 20,000 Workers | 4K Cinematic Views #4k",
     "country": "India",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-ride-the-wind",
@@ -290,7 +290,7 @@
     "title": "🇮🇳 Jaisalmer Fort 🏜️ | People Still Live Inside This Fort | 4K Cinematic Aerial Views #4k",
     "country": "India",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "km-hidden-wonders",
@@ -315,7 +315,7 @@
     "title": "🇮🇳 Dal Lake Srinagar 🛶 | A Market That Floats on Water | 4K Cinematic Views #4k",
     "country": "India",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-aurora",
