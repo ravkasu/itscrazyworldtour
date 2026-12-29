@@ -100,14 +100,14 @@ def already_there(title, captions):
     return bool(place) and any(place in words(c) for c in captions)
 
 
-def recent_captions(acc, platform):
+def recent_captions(acc, platform, days=7):
     """Captions of the last week's posts; an older post of the same temple is a different video."""
     if platform == "instagram":
         url, text, when = f"{API}/{acc['ig']}/media", "caption", "timestamp"
     else:
         url, text, when = f"{API}/{acc['page']}/video_reels", "description", "created_time"
     rows = call("GET", url, acc["token"], params={"fields": f"{text},{when}", "limit": 50}).get("data", [])
-    since = datetime.now(timezone.utc) - timedelta(days=7)
+    since = datetime.now(timezone.utc) - timedelta(days=days)
     return [r.get(text) or "" for r in rows if datetime.strptime(r[when], "%Y-%m-%dT%H:%M:%S%z") > since]
 
 
@@ -188,10 +188,10 @@ def due(uploads, posts, cfg, now, backlog):
 
 
 def download(script_id, folder):
-    """The rendered file from the newest preview release that has it (the same file YouTube got)."""
+    """The rendered file from the newest preview or sample release that has it (the same file YouTube got)."""
     rows = json.loads(subprocess.run(["gh", "api", f"repos/{REPO}/releases?per_page=100"],
                                      check=True, capture_output=True, text=True).stdout)
-    rows = [r for r in rows if r["tag_name"].startswith("preview-")]
+    rows = [r for r in rows if r["tag_name"].startswith(("preview-", "sample-"))]
     for r in sorted(rows, key=lambda r: r["created_at"], reverse=True):
         for a in r["assets"]:
             if a["name"] == f"{script_id}.mp4":
@@ -200,7 +200,7 @@ def download(script_id, folder):
                     subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream",
                                     f"repos/{REPO}/releases/assets/{a['id']}"], check=True, stdout=fh)
                 return out
-    raise FileNotFoundError(f"no preview release has {script_id}.mp4")
+    raise FileNotFoundError(f"no preview or sample release has {script_id}.mp4")
 
 
 def voiced(script_id):
@@ -241,7 +241,10 @@ def main():
     print(f"Connected: Facebook Page {acc['page_name']}, Instagram @{acc['ig_name']}")
     if args.check:
         for p in PLATFORMS:
-            print(f"{p}: {len(recent_captions(acc, p))} recent posts readable")
+            rows = recent_captions(acc, p, days=3650)
+            print(f"{p}: {len(rows)} newest posts readable")
+            for c in rows:
+                print("  " + c.strip().split("\n")[0][:90])
         return
 
     failed = False
