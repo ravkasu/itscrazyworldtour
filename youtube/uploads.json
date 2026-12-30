@@ -340,7 +340,7 @@
     "title": "🇮🇩 Nusa Penida Bali 🦖 | The Cliff Shaped Like a T-Rex | 4K Cinematic Aerial Views #4k",
     "country": "Indonesia",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-the-great-sea",
@@ -365,7 +365,7 @@
     "title": "🇬🇷 Santorini Greece 🌋 | This Island Is a Volcano | 4K Cinematic Aerial Views #4k",
     "country": "Greece",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-titan",

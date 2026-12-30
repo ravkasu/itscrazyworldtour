@@ -3,6 +3,8 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'qULq8yWzic8', title: 'Santorini Greece: This Island Is a Volcano', topic: 'Greece' },
+  { id: 'Ly9QeEYy_78', title: 'Nusa Penida Bali: The Cliff Shaped Like a T-Rex', topic: 'Indonesia' },
   { id: 'J3TV0iWrhzE', title: 'Dal Lake Srinagar: A Market That Floats on Water', topic: 'India' },
   { id: 'tDCJJYtI_20', title: 'Jaisalmer Fort: People Still Live Inside This Fort', topic: 'India' },
   { id: 'S_jtspaNue8', title: 'Taj Mahal Agra: Built by 20,000 Workers', topic: 'India' },
