@@ -1,0 +1,25 @@
+{
+  "id": "jap-idea-fuji",
+  "format": "short",
+  "style": "aerial",
+  "country": "Japan",
+  "topic": "mount-fuji",
+  "place_tags": [
+    "mount fuji",
+    "fuji",
+    "mt fuji",
+    "fujisan"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "mount fuji",
+        "fuji",
+        "mt fuji",
+        "fujisan"
+      ]
+    }
+  ],
+  "status": "idea"
+}

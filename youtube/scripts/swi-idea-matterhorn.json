@@ -1,0 +1,23 @@
+{
+  "id": "swi-idea-matterhorn",
+  "format": "short",
+  "style": "aerial",
+  "country": "Switzerland",
+  "topic": "matterhorn",
+  "place_tags": [
+    "matterhorn",
+    "zermatt",
+    "lauterbrunnen"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "matterhorn",
+        "zermatt",
+        "lauterbrunnen"
+      ]
+    }
+  ],
+  "status": "idea"
+}

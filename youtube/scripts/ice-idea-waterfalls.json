@@ -1,0 +1,27 @@
+{
+  "id": "ice-idea-waterfalls",
+  "format": "short",
+  "style": "aerial",
+  "country": "Iceland",
+  "topic": "seljalandsfoss",
+  "place_tags": [
+    "seljalandsfoss",
+    "skogafoss",
+    "gullfoss",
+    "godafoss",
+    "waterfall"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "seljalandsfoss",
+        "skogafoss",
+        "gullfoss",
+        "godafoss",
+        "waterfall"
+      ]
+    }
+  ],
+  "status": "idea"
+}

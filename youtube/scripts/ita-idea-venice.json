@@ -1,0 +1,21 @@
+{
+  "id": "ita-idea-venice",
+  "format": "short",
+  "style": "aerial",
+  "country": "Italy",
+  "topic": "venice",
+  "place_tags": [
+    "venice",
+    "grand canal"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "venice",
+        "grand canal"
+      ]
+    }
+  ],
+  "status": "idea"
+}

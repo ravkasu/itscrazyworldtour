@@ -1,0 +1,21 @@
+{
+  "id": "tur-idea-cappadocia",
+  "format": "short",
+  "style": "aerial",
+  "country": "Turkey",
+  "topic": "cappadocia",
+  "place_tags": [
+    "cappadocia",
+    "goreme"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "cappadocia",
+        "goreme"
+      ]
+    }
+  ],
+  "status": "idea"
+}

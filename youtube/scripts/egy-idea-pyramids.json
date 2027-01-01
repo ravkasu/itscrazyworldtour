@@ -1,0 +1,25 @@
+{
+  "id": "egy-idea-pyramids",
+  "format": "short",
+  "style": "aerial",
+  "country": "Egypt",
+  "topic": "pyramids",
+  "place_tags": [
+    "pyramids",
+    "giza",
+    "pyramid",
+    "sphinx"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "pyramids",
+        "giza",
+        "pyramid",
+        "sphinx"
+      ]
+    }
+  ],
+  "status": "idea"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mal-idea-maldives",
+  "format": "short",
+  "style": "aerial",
+  "country": "Maldives",
+  "topic": "maldives",
+  "place_tags": [
+    "maldives"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "maldives"
+      ]
+    }
+  ],
+  "status": "idea"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "bra-idea-christ",
+  "format": "short",
+  "style": "aerial",
+  "country": "Brazil",
+  "topic": "christ-the-redeemer",
+  "place_tags": [
+    "christ the redeemer",
+    "corcovado",
+    "sugarloaf",
+    "rio de janeiro"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "christ the redeemer",
+        "corcovado",
+        "sugarloaf",
+        "rio de janeiro"
+      ]
+    }
+  ],
+  "status": "idea"
+}

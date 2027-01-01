@@ -1,0 +1,25 @@
+{
+  "id": "nor-idea-lofoten",
+  "format": "short",
+  "style": "aerial",
+  "country": "Norway",
+  "topic": "lofoten",
+  "place_tags": [
+    "lofoten",
+    "reine",
+    "geirangerfjord",
+    "preikestolen"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "footage_query": [
+        "lofoten",
+        "reine",
+        "geirangerfjord",
+        "preikestolen"
+      ]
+    }
+  ],
+  "status": "idea"
+}
