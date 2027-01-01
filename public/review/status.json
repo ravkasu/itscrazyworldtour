@@ -2,12 +2,67 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2027-01-01T07:14:27Z",
+ "updated_at": "2027-01-01T07:39:02Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 6,
   "approved": 0,
   "problem": 0
  },
- "note": "Cappadocia, Lofoten and Niagara Falls are public on YouTube. Ha Long Bay, Seljalandsfoss and Venice come out on 2 January at 9:00 AM. New videos will show here first.",
- "videos": []
+ "note": "6 new places: 3 for 3 January and 3 for 4 January. Ha Long Bay, Seljalandsfoss and Venice come out on 2 January at 9:00 AM.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "jap-aerial-58-mount-fuji",
+   "title": "🇯🇵 Mount Fuji Japan 🗻 | This Quiet Mountain Is a Volcano | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place. Planned for 3 January at 9:00 AM if you approve it."
+  },
+  {
+   "n": 2,
+   "id": "fra-aerial-59-eiffel-tower",
+   "title": "🇫🇷 Eiffel Tower Paris 🗼 | This Tower Grows in Summer | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place. Planned for 3 January at 9:00 AM if you approve it."
+  },
+  {
+   "n": 3,
+   "id": "mal-aerial-62-maldives",
+   "title": "🇲🇻 Maldives 🏝️ | This Country Is Almost at Sea Level | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place. Planned for 3 January at 9:00 AM if you approve it."
+  },
+  {
+   "n": 4,
+   "id": "ger-aerial-60-neuschwanstein",
+   "title": "🇩🇪 Neuschwanstein Castle 🏰 | The Fairy Tale Castle Nobody Finished | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place. Planned for 4 January at 9:00 AM if you approve it."
+  },
+  {
+   "n": 5,
+   "id": "swi-aerial-61-matterhorn",
+   "title": "🇨🇭 Matterhorn Switzerland 🏔️ | Its Top Came From Africa | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 12,
+   "status": "waiting",
+   "note": "New place. Planned for 4 January at 9:00 AM if you approve it."
+  },
+  {
+   "n": 6,
+   "id": "chn-aerial-63-great-wall",
+   "title": "🇨🇳 Great Wall of China 🐲 | This Wall Was Built With Rice | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place. Planned for 4 January at 9:00 AM if you approve it."
+  }
+ ]
 }
