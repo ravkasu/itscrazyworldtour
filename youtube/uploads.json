@@ -382,5 +382,130 @@
       }
     ],
     "uploaded_at": "2026-12-28T12:28:00Z"
+  },
+  {
+    "script_id": "tur-aerial-52-cappadocia",
+    "youtube_id": "p1i-wry8F_A",
+    "publish_at": "2027-01-01T06:48:00Z",
+    "title": "🇹🇷 Cappadocia Turkey 🎈 | People Lived Inside These Rocks | 4K Cinematic Views #4k",
+    "country": "Turkey",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-wayfarer",
+        "title": "Wayfarer",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/wayfarer/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Wayfarer' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          170.2
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T06:43:00Z"
+  },
+  {
+    "script_id": "nor-aerial-53-lofoten",
+    "youtube_id": "7b8uDwH8MPE",
+    "publish_at": "2027-01-01T06:48:00Z",
+    "title": "🇳🇴 Lofoten Norway ❄️ | A Beach Inside the Arctic | 4K Cinematic Aerial Views #4k",
+    "country": "Norway",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-age-of-wonder",
+        "title": "Age of Wonder",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/age-of-wonder/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Age of Wonder' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          326.2
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T06:43:00Z"
+  },
+  {
+    "script_id": "can-aerial-54-niagara-falls",
+    "youtube_id": "KcPuYtgJmbU",
+    "publish_at": "2027-01-01T06:48:00Z",
+    "title": "🇨🇦 Niagara Falls 🌊 | This Waterfall Is Moving | 4K Cinematic Aerial Views #4k",
+    "country": "Canada",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-discovery",
+        "title": "Discovery",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/discovery/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Discovery' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          177.7
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T06:43:00Z"
+  },
+  {
+    "script_id": "vie-aerial-55-ha-long-bay",
+    "youtube_id": "h3uUi4mnb9w",
+    "publish_at": "2027-01-02T03:30:00Z",
+    "title": "🇻🇳 Ha Long Bay Vietnam 🐉 | The Bay of the Dragon | 4K Cinematic Aerial Views #4k",
+    "country": "Vietnam",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-path-through-the-mountains",
+        "title": "Path Through The Mountains",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/path-through-the-mountains/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Path Through The Mountains' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          300.2
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T06:43:00Z"
+  },
+  {
+    "script_id": "ice-aerial-56-seljalandsfoss",
+    "youtube_id": "Wdj_wgsWbAU",
+    "publish_at": "2027-01-02T03:30:00Z",
+    "title": "🇮🇸 Seljalandsfoss Iceland 💧 | You Can Walk Behind This Waterfall | 4K Cinematic Views #4k",
+    "country": "Iceland",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-memories-of-stone",
+        "title": "Memories Of Stone",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/memories-of-stone/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Memories Of Stone' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          284.4
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T06:43:00Z"
   }
 ]

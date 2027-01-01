@@ -13,7 +13,7 @@ https://youtube.com/shorts/crqShR3s6eE (Great Barrier Reef).
 5. `📍 Location: <Region>, <Country> <flag>`
 6. `🌍 Travel • Nature • Adventure • Wildlife`
 7. `Subscribe to itscrazyworldtour for more incredible destinations around the world!`
-8. `#monetization #shorts #4k #viral`
+8. `#monetization #shorts #4k #viral`, and a last line `#Worldwide #GlobalReach #WorldTour #travel #nature` (the owner asked for worldwide hashtags on 1 Jan 2027)
 9. `#<Place> #<Country> #<Region> #4KTravel #Nature`
 
 **Tags:** about 30: place/country/region specific first, then the channel's generic set.
