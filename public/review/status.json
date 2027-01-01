@@ -2,7 +2,7 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2027-01-01T05:46:47Z",
+ "updated_at": "2027-01-01T05:48:43Z",
  "counts": {
   "waiting_review": 0,
   "approved": 5,
@@ -35,7 +35,8 @@
    "type": "short",
    "duration": 13,
    "status": "approved",
-   "note": "You approved this. It has new music now. Not on YouTube yet."
+   "note": "You approved this. It has new music now. Not on YouTube yet.",
+   "play": true
   },
   {
    "n": 4,
@@ -44,7 +45,8 @@
    "type": "short",
    "duration": 13,
    "status": "approved",
-   "note": "You approved this. It has new music now. Not on YouTube yet."
+   "note": "You approved this. It has new music now. Not on YouTube yet.",
+   "play": true
   },
   {
    "n": 5,

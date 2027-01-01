@@ -145,16 +145,18 @@ $('lock').addEventListener('submit', async (e) => {
 });
 (async () => {
   const s = await (await fetch('status.json', { cache: 'no-store' })).json();
-  items = s.videos.filter((v) => v.status !== 'approved'); items.stamp = encodeURIComponent(s.updated_at);
+  items = s.videos.filter((v) => v.status !== 'approved' || v.play); items.stamp = encodeURIComponent(s.updated_at);
   const when = new Date(s.updated_at).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
   if (!items.length) {
     $('head').textContent = 'Nothing to review right now'; $('lead').textContent = 'Updated ' + when;
     const p = document.createElement('p'); p.className = 'empty'; p.textContent = s.note || 'New videos will show here when they are ready.'; $('lists').append(p); return;
   }
-  $('head').textContent = items.length + ' video' + (items.length === 1 ? '' : 's') + ' to review';
+  const due = items.filter((v) => v.status !== 'approved').length;
+  $('head').textContent = due ? due + ' video' + (due === 1 ? '' : 's') + ' to review' : 'Nothing to review right now';
   const b1 = document.createElement('b'), b2 = document.createElement('b');
   b1.textContent = SAY + ' - approved'; b2.textContent = SAY + ' - no, number 3 has a problem';
-  $('lead').append('Tap a video to watch it. Then tell Claude in the chat: ', b1, ' or ', b2, '. Nothing uploads before that. Updated ' + when + '.');
+  if (!due) $('lead').textContent = (s.note ? s.note + ' ' : '') + 'You can still play the videos below. Updated ' + when + '.';
+  else $('lead').append('Tap a video to watch it. Then tell Claude in the chat: ', b1, ' or ', b2, '. Nothing uploads before that. Updated ' + when + '.');
   draw();
   const m = location.hash.match(/open=([^&]+)/);
   if (m) history.replaceState(null, '', location.pathname);
