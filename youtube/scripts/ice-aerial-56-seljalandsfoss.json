@@ -1,0 +1,111 @@
+{
+  "id": "ice-aerial-56-seljalandsfoss",
+  "format": "short",
+  "style": "aerial",
+  "country": "Iceland",
+  "topic": "seljalandsfoss",
+  "place_tags": [
+    "seljalandsfoss"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "You Can Walk Behind This Waterfall",
+  "voice": false,
+  "music_tags": [
+    "serene",
+    "water",
+    "emotional"
+  ],
+  "title": "🇮🇸 Seljalandsfoss Iceland 💧 | You Can Walk Behind This Waterfall | 4K Cinematic Views #4k",
+  "description": "Seljalandsfoss 💧 in Iceland, a waterfall you can walk all the way around, in 4K! ✨\n\nThe water drops about 60 m from a cliff that was once the edge of the sea. A path goes behind the falling water.\n\nTip: wear a raincoat, you will get wet. The path behind it can close in winter because of ice.\n\n📍 Location: Seljalandsfoss, South Iceland 🇮🇸\n\n🌍 Travel • Nature • Waterfalls • Iceland\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Seljalandsfoss #Iceland #Waterfall #IcelandTravel #SouthIceland",
+  "tags": [
+    "Seljalandsfoss",
+    "Iceland",
+    "Iceland Waterfall",
+    "Waterfall",
+    "South Iceland",
+    "Iceland Travel",
+    "Walk Behind Waterfall",
+    "Iceland Drone",
+    "Iceland Road Trip",
+    "Nordic Nature",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "You can walk behind it 💧"
+      ],
+      "narration": "A path goes behind this waterfall.",
+      "footage_query": [
+        "seljalandsfoss"
+      ],
+      "clip": {
+        "id": 305871
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Seljalandsfoss, Iceland 🇮🇸"
+      ],
+      "narration": "This is Seljalandsfoss, in the south of Iceland.",
+      "footage_query": [
+        "seljalandsfoss"
+      ],
+      "clip": {
+        "id": 333937
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "The water drops about 60 metres.",
+      "footage_query": [
+        "seljalandsfoss"
+      ],
+      "clip": {
+        "id": 316014
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you walk behind it? 👇"
+      ],
+      "narration": "It falls from an old sea cliff.",
+      "footage_query": [
+        "seljalandsfoss"
+      ],
+      "clip": {
+        "id": 316014,
+        "at": 15
+      }
+    }
+  ],
+  "thumbnail_text": "You Can Walk Behind This Waterfall",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "About 60 m high, former sea cliff, path behind the falls",
+      "url": "https://en.wikipedia.org/wiki/Seljalandsfoss"
+    }
+  ],
+  "status": "ready"
+}

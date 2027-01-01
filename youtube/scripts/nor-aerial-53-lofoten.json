@@ -1,0 +1,116 @@
+{
+  "id": "nor-aerial-53-lofoten",
+  "format": "short",
+  "style": "aerial",
+  "country": "Norway",
+  "topic": "lofoten",
+  "place_tags": [
+    "lofoten",
+    "reine"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "A Beach Inside the Arctic",
+  "voice": false,
+  "music_tags": [
+    "majestic",
+    "serene",
+    "epic"
+  ],
+  "title": "🇳🇴 Lofoten Norway ❄️ | A Beach Inside the Arctic | 4K Cinematic Aerial Views #4k",
+  "description": "Lofoten ❄️ in Norway, white sand and blue water under snowy peaks, from above in 4K! ✨\n\nThese islands lie north of the Arctic Circle, but the sea here does not freeze, because a warm current flows past.\n\nThe red cabins are called rorbuer. Fishermen stayed in them during the winter cod season, and today visitors can sleep in them.\n\n📍 Location: Lofoten Islands, Norway 🇳🇴\n\n🌍 Travel • Nature • Islands • Norway\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Lofoten #Norway #Arctic #Reine #LofotenIslands",
+  "tags": [
+    "Lofoten",
+    "Lofoten Islands",
+    "Norway",
+    "Reine",
+    "Arctic Beach",
+    "Norway Travel",
+    "Norway Drone",
+    "Fishing Village",
+    "Red Cabins",
+    "Arctic Circle",
+    "Winter Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "A beach inside the Arctic ❄️"
+      ],
+      "narration": "White sand and blue water, north of the Arctic Circle.",
+      "footage_query": [
+        "lofoten",
+        "reine"
+      ],
+      "clip": {
+        "id": 362639
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Lofoten, Norway 🇳🇴"
+      ],
+      "narration": "These are the Lofoten Islands of Norway.",
+      "footage_query": [
+        "lofoten",
+        "reine"
+      ],
+      "clip": {
+        "id": 385518
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Fishermen stayed in these red cabins.",
+      "footage_query": [
+        "lofoten",
+        "reine"
+      ],
+      "clip": {
+        "id": 105121
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you go? 👇"
+      ],
+      "narration": "The peaks rise straight out of the sea.",
+      "footage_query": [
+        "lofoten",
+        "reine"
+      ],
+      "clip": {
+        "id": 388401
+      }
+    }
+  ],
+  "thumbnail_text": "A Beach Inside the Arctic",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Lofoten lies north of the Arctic Circle with a mild climate; rorbuer are fishermen's cabins",
+      "url": "https://en.wikipedia.org/wiki/Lofoten"
+    }
+  ],
+  "status": "ready"
+}
