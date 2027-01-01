@@ -2,22 +2,12 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2027-01-01T06:55:41Z",
+ "updated_at": "2027-01-01T07:14:27Z",
  "counts": {
-  "waiting_review": 1,
+  "waiting_review": 0,
   "approved": 0,
   "problem": 0
  },
- "note": "Cappadocia, Lofoten and Niagara Falls are public on YouTube. Ha Long Bay and Seljalandsfoss come out on 2 January at 9:00 AM.",
- "videos": [
-  {
-   "n": 1,
-   "id": "ita-aerial-57-venice",
-   "title": "🇮🇹 Venice Italy 🛶 | This City Stands on Wood | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 12,
-   "status": "waiting",
-   "note": "New place. Planned for 2 January at 9:00 AM if you approve it."
-  }
- ]
+ "note": "Cappadocia, Lofoten and Niagara Falls are public on YouTube. Ha Long Bay, Seljalandsfoss and Venice come out on 2 January at 9:00 AM. New videos will show here first.",
+ "videos": []
 }
