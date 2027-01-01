@@ -2,13 +2,13 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2027-01-01T05:23:05Z",
+ "updated_at": "2027-01-01T05:46:47Z",
  "counts": {
-  "waiting_review": 5,
-  "approved": 0,
+  "waiting_review": 0,
+  "approved": 5,
   "problem": 0
  },
- "note": "5 new places. Nusa Penida and Santorini are public on YouTube now.",
+ "note": "You approved all 5 new Shorts. Niagara Falls and Ha Long Bay have new music, so no two share the same song. They will be uploaded next.",
  "videos": [
   {
    "n": 1,
@@ -16,8 +16,8 @@
    "title": "🇹🇷 Cappadocia Turkey 🎈 | People Lived Inside These Rocks | 4K Cinematic Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this. Not on YouTube yet."
   },
   {
    "n": 2,
@@ -25,8 +25,8 @@
    "title": "🇳🇴 Lofoten Norway ❄️ | A Beach Inside the Arctic | 4K Cinematic Aerial Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this. Not on YouTube yet."
   },
   {
    "n": 3,
@@ -34,8 +34,8 @@
    "title": "🇨🇦 Niagara Falls 🌊 | This Waterfall Is Moving | 4K Cinematic Aerial Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this. It has new music now. Not on YouTube yet."
   },
   {
    "n": 4,
@@ -43,8 +43,8 @@
    "title": "🇻🇳 Ha Long Bay Vietnam 🐉 | The Bay of the Dragon | 4K Cinematic Aerial Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this. It has new music now. Not on YouTube yet."
   },
   {
    "n": 5,
@@ -52,8 +52,8 @@
    "title": "🇮🇸 Seljalandsfoss Iceland 💧 | You Can Walk Behind This Waterfall | 4K Cinematic Views #4k",
    "type": "short",
    "duration": 13,
-   "status": "waiting",
-   "note": "New place."
+   "status": "approved",
+   "note": "You approved this. Not on YouTube yet."
   }
  ]
 }
