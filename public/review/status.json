@@ -2,12 +2,58 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2026-12-29T05:44:31Z",
+ "updated_at": "2027-01-01T05:23:05Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 5,
   "approved": 0,
   "problem": 0
  },
- "note": "The women's and men's exercise videos are on YouTube as private. Taj Mahal, Jaisalmer Fort and Dal Lake are public. Nusa Penida and Santorini come out on 30 December at 9:00 AM. New videos will show here first.",
- "videos": []
+ "note": "5 new places. Nusa Penida and Santorini are public on YouTube now.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "tur-aerial-52-cappadocia",
+   "title": "🇹🇷 Cappadocia Turkey 🎈 | People Lived Inside These Rocks | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 2,
+   "id": "nor-aerial-53-lofoten",
+   "title": "🇳🇴 Lofoten Norway ❄️ | A Beach Inside the Arctic | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 3,
+   "id": "can-aerial-54-niagara-falls",
+   "title": "🇨🇦 Niagara Falls 🌊 | This Waterfall Is Moving | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 4,
+   "id": "vie-aerial-55-ha-long-bay",
+   "title": "🇻🇳 Ha Long Bay Vietnam 🐉 | The Bay of the Dragon | 4K Cinematic Aerial Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  },
+  {
+   "n": 5,
+   "id": "ice-aerial-56-seljalandsfoss",
+   "title": "🇮🇸 Seljalandsfoss Iceland 💧 | You Can Walk Behind This Waterfall | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "New place."
+  }
+ ]
 }
