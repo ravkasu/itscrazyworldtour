@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: 'KcPuYtgJmbU', title: 'Niagara Falls: This Waterfall Is Moving', topic: 'Canada' },
+  { id: '7b8uDwH8MPE', title: 'Lofoten Norway: A Beach Inside the Arctic', topic: 'Norway' },
+  { id: 'p1i-wry8F_A', title: 'Cappadocia Turkey: People Lived Inside These Rocks', topic: 'Turkey' },
   { id: 'qULq8yWzic8', title: 'Santorini Greece: This Island Is a Volcano', topic: 'Greece' },
   { id: 'Ly9QeEYy_78', title: 'Nusa Penida Bali: The Cliff Shaped Like a T-Rex', topic: 'Indonesia' },
   { id: 'J3TV0iWrhzE', title: 'Dal Lake Srinagar: A Market That Floats on Water', topic: 'India' },

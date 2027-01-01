@@ -390,7 +390,7 @@
     "title": "🇹🇷 Cappadocia Turkey 🎈 | People Lived Inside These Rocks | 4K Cinematic Views #4k",
     "country": "Turkey",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-wayfarer",
@@ -415,7 +415,7 @@
     "title": "🇳🇴 Lofoten Norway ❄️ | A Beach Inside the Arctic | 4K Cinematic Aerial Views #4k",
     "country": "Norway",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-age-of-wonder",
@@ -440,7 +440,7 @@
     "title": "🇨🇦 Niagara Falls 🌊 | This Waterfall Is Moving | 4K Cinematic Aerial Views #4k",
     "country": "Canada",
     "site_title": "",
-    "on_site": false,
+    "on_site": true,
     "music": [
       {
         "id": "sb-discovery",
