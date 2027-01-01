@@ -532,5 +532,155 @@
       }
     ],
     "uploaded_at": "2027-01-01T07:14:00Z"
+  },
+  {
+    "script_id": "jap-aerial-58-mount-fuji",
+    "youtube_id": "brPAgVoZdCg",
+    "publish_at": "2027-01-03T03:30:00Z",
+    "title": "🇯🇵 Mount Fuji Japan 🗻 | This Quiet Mountain Is a Volcano | 4K Cinematic Views #4k",
+    "country": "Japan",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-soul-searcher",
+        "title": "Soul Searcher",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/soul-searcher/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Soul Searcher' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          164.6
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T17:55:00Z"
+  },
+  {
+    "script_id": "fra-aerial-59-eiffel-tower",
+    "youtube_id": "19_hG0FDgNQ",
+    "publish_at": "2027-01-03T03:30:00Z",
+    "title": "🇫🇷 Eiffel Tower Paris 🗼 | This Tower Grows in Summer | 4K Cinematic Views #4k",
+    "country": "France",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-journeys",
+        "title": "Journeys",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/journeys/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Journeys' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          73.8
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T17:55:00Z"
+  },
+  {
+    "script_id": "mal-aerial-62-maldives",
+    "youtube_id": "OmZN-HBnmS8",
+    "publish_at": "2027-01-03T03:30:00Z",
+    "title": "🇲🇻 Maldives 🏝️ | This Country Is Almost at Sea Level | 4K Cinematic Aerial Views #4k",
+    "country": "Maldives",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-hymn-to-the-dawn",
+        "title": "Hymn to the Dawn",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/hymn-to-the-dawn/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Hymn to the Dawn' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          259.6
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T17:55:00Z"
+  },
+  {
+    "script_id": "ger-aerial-60-neuschwanstein",
+    "youtube_id": "nxptjJQEp_E",
+    "publish_at": "2027-01-04T03:30:00Z",
+    "title": "🇩🇪 Neuschwanstein Castle 🏰 | The Fairy Tale Castle Nobody Finished | 4K Cinematic Aerial Views #4k",
+    "country": "Germany",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-shadows-and-dust",
+        "title": "Shadows and Dust",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/shadows-and-dust/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Shadows and Dust' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          150.2
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T17:55:00Z"
+  },
+  {
+    "script_id": "swi-aerial-61-matterhorn",
+    "youtube_id": "J0sOmnxfDMY",
+    "publish_at": "2027-01-04T03:30:00Z",
+    "title": "🇨🇭 Matterhorn Switzerland 🏔️ | Its Top Came From Africa | 4K Cinematic Views #4k",
+    "country": "Switzerland",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-patagonia",
+        "title": "Patagonia",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/patagonia/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Patagonia' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          87.0
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T17:55:00Z"
+  },
+  {
+    "script_id": "chn-aerial-63-great-wall",
+    "youtube_id": "8jkTu0YaRs8",
+    "publish_at": "2027-01-04T03:30:00Z",
+    "title": "🇨🇳 Great Wall of China 🐲 | This Wall Was Built With Rice | 4K Cinematic Aerial Views #4k",
+    "country": "China",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-beyond-these-walls",
+        "title": "Beyond These Walls",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/beyond-these-walls/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Beyond These Walls' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          351.5
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T17:55:00Z"
   }
 ]
