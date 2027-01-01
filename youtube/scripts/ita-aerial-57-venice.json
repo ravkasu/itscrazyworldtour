@@ -1,0 +1,114 @@
+{
+  "id": "ita-aerial-57-venice",
+  "format": "short",
+  "style": "aerial",
+  "country": "Italy",
+  "topic": "venice",
+  "place_tags": [
+    "venice"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "This City Stands on Wood",
+  "voice": false,
+  "music_tags": [
+    "emotional",
+    "city",
+    "serene"
+  ],
+  "music_track": "sb-chasing-daylight",
+  "title": "🇮🇹 Venice Italy 🛶 | This City Stands on Wood | 4K Cinematic Aerial Views #4k",
+  "description": "Venice 🛶 in Italy, the city where streets are made of water, from above in 4K! ✨\n\nThe old city stands on wooden poles pushed deep into the mud. Under the water there is very little air, so the wood lasts for hundreds of years.\n\nThere are no cars in the old city. People walk over the bridges or go by boat.\n\n📍 Location: Venice, Italy 🇮🇹\n\n🌍 Travel • History • Islands • Italy\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Venice #Italy #GrandCanal #Gondola #VeniceItaly\n#Worldwide #GlobalReach #WorldTour #travel #nature",
+  "tags": [
+    "Venice",
+    "Venice Italy",
+    "Italy",
+    "Grand Canal",
+    "Gondola",
+    "Rialto Bridge",
+    "Venice Drone",
+    "Italy Travel",
+    "Venezia",
+    "Floating City",
+    "Europe Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "This city stands on wood 🛶"
+      ],
+      "narration": "The old city stands on wooden poles in the mud.",
+      "footage_query": [
+        "venice"
+      ],
+      "clip": {
+        "id": 240575
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Venice, Italy 🇮🇹"
+      ],
+      "narration": "This is Venice, in the north of Italy.",
+      "footage_query": [
+        "venice"
+      ],
+      "clip": {
+        "id": 41831,
+        "x": 0.85
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Here the streets are made of water.",
+      "footage_query": [
+        "venice"
+      ],
+      "clip": {
+        "id": 41832,
+        "x": 0.45
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you ride here? 👇"
+      ],
+      "narration": "People walk or go by boat.",
+      "footage_query": [
+        "venice"
+      ],
+      "clip": {
+        "id": 240573
+      }
+    }
+  ],
+  "thumbnail_text": "This City Stands on Wood",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Venice stands on wooden piles that last because there is little oxygen under water",
+      "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering"
+    }
+  ],
+  "status": "ready"
+}
