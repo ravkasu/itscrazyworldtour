@@ -1,0 +1,120 @@
+{
+  "id": "chn-aerial-63-great-wall",
+  "format": "short",
+  "style": "aerial",
+  "country": "China",
+  "topic": "great-wall",
+  "place_tags": [
+    "great wall",
+    "great wall of china"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "This Wall Was Built With Rice",
+  "voice": false,
+  "music_tags": [
+    "mysterious",
+    "emotional",
+    "epic"
+  ],
+  "music_track": "sb-beyond-these-walls",
+  "title": "🇨🇳 Great Wall of China 🐲 | This Wall Was Built With Rice | 4K Cinematic Aerial Views #4k",
+  "description": "Great Wall of China 🐲, old towers on wild green hills, from above in 4K! ✨\n\nIn the Ming dynasty, builders mixed sticky rice into the mortar between the stones. Tests show it made the mortar stronger and helped the walls last.\n\nAll the parts ever built add up to about 21,000 km. Many of them are gone today.\n\n📍 Location: Great Wall, China 🇨🇳\n\n🌍 Travel • History • Mountains • China\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#GreatWall #China #GreatWallOfChina #Beijing #ChinaTravel\n#Worldwide #GlobalReach #WorldTour #travel #nature",
+  "tags": [
+    "Great Wall of China",
+    "Great Wall",
+    "China",
+    "Beijing",
+    "Ming Dynasty",
+    "China Travel",
+    "Watchtower",
+    "Great Wall Drone",
+    "Wonder of the World",
+    "UNESCO World Heritage",
+    "Asia Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Built with sticky rice 🍚"
+      ],
+      "narration": "Builders used sticky rice in this wall.",
+      "footage_query": [
+        "great wall",
+        "great wall of china"
+      ],
+      "clip": {
+        "id": 172545,
+        "x": 0.53
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Great Wall of China 🇨🇳"
+      ],
+      "narration": "This is the Great Wall of China.",
+      "footage_query": [
+        "great wall",
+        "great wall of china"
+      ],
+      "clip": {
+        "id": 198984,
+        "x": 0.47
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "The rice made the mortar stronger.",
+      "footage_query": [
+        "great wall",
+        "great wall of china"
+      ],
+      "clip": {
+        "id": 366057,
+        "x": 0.28
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you walk here? 👇"
+      ],
+      "narration": "Many parts of the wall are gone.",
+      "footage_query": [
+        "great wall",
+        "great wall of china"
+      ],
+      "clip": {
+        "id": 199199
+      }
+    }
+  ],
+  "thumbnail_text": "This Wall Was Built With Rice",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Sticky rice mortar; official length 13,170 miles including lost sections",
+      "url": "https://www.smithsonianmag.com/history/sticky-rice-mortar-view-space-and-more-fun-facts-about-chinas-great-wall-180962197/"
+    }
+  ],
+  "status": "ready"
+}
