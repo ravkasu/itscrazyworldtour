@@ -507,5 +507,30 @@
       }
     ],
     "uploaded_at": "2027-01-01T06:43:00Z"
+  },
+  {
+    "script_id": "ita-aerial-57-venice",
+    "youtube_id": "19EiTtjvVp8",
+    "publish_at": "2027-01-02T03:30:00Z",
+    "title": "🇮🇹 Venice Italy 🛶 | This City Stands on Wood | 4K Cinematic Aerial Views #4k",
+    "country": "Italy",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-chasing-daylight",
+        "title": "Chasing Daylight",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/chasing-daylight/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2026-12-24",
+        "credit": "'Chasing Daylight' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          224.6
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-01T07:14:00Z"
   }
 ]
