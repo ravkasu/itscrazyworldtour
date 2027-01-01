@@ -2,60 +2,22 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2027-01-01T05:48:43Z",
+ "updated_at": "2027-01-01T06:55:41Z",
  "counts": {
-  "waiting_review": 0,
-  "approved": 5,
+  "waiting_review": 1,
+  "approved": 0,
   "problem": 0
  },
- "note": "You approved all 5 new Shorts. Niagara Falls and Ha Long Bay have new music, so no two share the same song. They will be uploaded next.",
+ "note": "Cappadocia, Lofoten and Niagara Falls are public on YouTube. Ha Long Bay and Seljalandsfoss come out on 2 January at 9:00 AM.",
  "videos": [
   {
    "n": 1,
-   "id": "tur-aerial-52-cappadocia",
-   "title": "🇹🇷 Cappadocia Turkey 🎈 | People Lived Inside These Rocks | 4K Cinematic Views #4k",
+   "id": "ita-aerial-57-venice",
+   "title": "🇮🇹 Venice Italy 🛶 | This City Stands on Wood | 4K Cinematic Aerial Views #4k",
    "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this. Not on YouTube yet."
-  },
-  {
-   "n": 2,
-   "id": "nor-aerial-53-lofoten",
-   "title": "🇳🇴 Lofoten Norway ❄️ | A Beach Inside the Arctic | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this. Not on YouTube yet."
-  },
-  {
-   "n": 3,
-   "id": "can-aerial-54-niagara-falls",
-   "title": "🇨🇦 Niagara Falls 🌊 | This Waterfall Is Moving | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this. It has new music now. Not on YouTube yet.",
-   "play": true
-  },
-  {
-   "n": 4,
-   "id": "vie-aerial-55-ha-long-bay",
-   "title": "🇻🇳 Ha Long Bay Vietnam 🐉 | The Bay of the Dragon | 4K Cinematic Aerial Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this. It has new music now. Not on YouTube yet.",
-   "play": true
-  },
-  {
-   "n": 5,
-   "id": "ice-aerial-56-seljalandsfoss",
-   "title": "🇮🇸 Seljalandsfoss Iceland 💧 | You Can Walk Behind This Waterfall | 4K Cinematic Views #4k",
-   "type": "short",
-   "duration": 13,
-   "status": "approved",
-   "note": "You approved this. Not on YouTube yet."
+   "duration": 12,
+   "status": "waiting",
+   "note": "New place. Planned for 2 January at 9:00 AM if you approve it."
   }
  ]
 }
