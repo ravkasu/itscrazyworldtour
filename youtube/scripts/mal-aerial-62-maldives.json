@@ -1,0 +1,116 @@
+{
+  "id": "mal-aerial-62-maldives",
+  "format": "short",
+  "style": "aerial",
+  "country": "Maldives",
+  "topic": "maldives",
+  "place_tags": [
+    "maldives"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "This Country Is Almost at Sea Level",
+  "voice": false,
+  "music_tags": [
+    "serene",
+    "uplifting",
+    "water"
+  ],
+  "music_track": "sb-hymn-to-the-dawn",
+  "title": "🇲🇻 Maldives 🏝️ | This Country Is Almost at Sea Level | 4K Cinematic Aerial Views #4k",
+  "description": "Maldives 🏝️, tiny coral islands in the Indian Ocean, from above in 4K! ✨\n\nMost of these islands are only about 1 to 1.5 m above the sea. That is lower than a grown person is tall.\n\nThere are about 1,190 islands, built by coral in big rings called atolls. Most of them have no people.\n\n📍 Location: Maldives, Indian Ocean 🇲🇻\n\n🌍 Travel • Islands • Beaches • Maldives\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Maldives #MaldivesIslands #Atoll #IndianOcean #Beach\n#Worldwide #GlobalReach #WorldTour #travel #nature",
+  "tags": [
+    "Maldives",
+    "Maldives Islands",
+    "Maldives Drone",
+    "Atoll",
+    "Coral Reef",
+    "Indian Ocean",
+    "Water Villa",
+    "Island",
+    "Beach",
+    "Maldives Travel",
+    "Maldives 4K",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Almost at sea level 🏝️"
+      ],
+      "narration": "This country is almost at sea level.",
+      "footage_query": [
+        "maldives"
+      ],
+      "clip": {
+        "id": 306068,
+        "x": 0.55
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Maldives, Indian Ocean 🇲🇻"
+      ],
+      "narration": "These are the Maldives.",
+      "footage_query": [
+        "maldives"
+      ],
+      "clip": {
+        "id": 143868,
+        "x": 0.6
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Coral built these islands.",
+      "footage_query": [
+        "maldives"
+      ],
+      "clip": {
+        "id": 219992,
+        "x": 0.86
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Who would you take here? 👇"
+      ],
+      "narration": "Most islands have no people.",
+      "footage_query": [
+        "maldives"
+      ],
+      "clip": {
+        "id": 253907,
+        "x": 0.87
+      }
+    }
+  ],
+  "thumbnail_text": "This Country Is Almost at Sea Level",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Most islands 1 to 1.5 m above sea level; about 1,190 islands, mostly uninhabited",
+      "url": "https://en.wikipedia.org/wiki/Geography_of_the_Maldives"
+    }
+  ],
+  "status": "ready"
+}

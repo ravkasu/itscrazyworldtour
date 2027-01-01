@@ -1,0 +1,117 @@
+{
+  "id": "jap-aerial-58-mount-fuji",
+  "format": "short",
+  "style": "aerial",
+  "country": "Japan",
+  "topic": "mount-fuji",
+  "place_tags": [
+    "mount fuji",
+    "fuji"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "This Quiet Mountain Is a Volcano",
+  "voice": false,
+  "music_tags": [
+    "mountain",
+    "serene",
+    "mysterious"
+  ],
+  "music_track": "sb-soul-searcher",
+  "title": "🇯🇵 Mount Fuji Japan 🗻 | This Quiet Mountain Is a Volcano | 4K Cinematic Views #4k",
+  "description": "Mount Fuji 🗻 in Japan, one mountain in autumn, spring and winter, in 4K! ✨\n\nIt looks calm, but it is an active volcano. The last eruption began in December 1707, and it has been quiet since.\n\nAt 3,776 m it is the highest mountain in Japan. On still mornings you can see it twice, once in the sky and once in the lake.\n\n📍 Location: Mount Fuji, Japan 🇯🇵\n\n🌍 Travel • Nature • Mountains • Japan\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#MountFuji #Japan #Fujisan #JapanTravel #CherryBlossom\n#Worldwide #GlobalReach #WorldTour #travel #nature",
+  "tags": [
+    "Mount Fuji",
+    "Mt Fuji",
+    "Fujisan",
+    "Japan",
+    "Japan Travel",
+    "Lake Kawaguchi",
+    "Cherry Blossom",
+    "Sakura",
+    "Japan Autumn",
+    "Volcano",
+    "Japan 4K",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "This mountain is a volcano 🗻"
+      ],
+      "narration": "It looks calm, but it is a volcano.",
+      "footage_query": [
+        "mount fuji",
+        "fuji"
+      ],
+      "clip": {
+        "id": 142396
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Mount Fuji, Japan 🇯🇵"
+      ],
+      "narration": "This is Mount Fuji, the highest mountain in Japan.",
+      "footage_query": [
+        "mount fuji",
+        "fuji"
+      ],
+      "clip": {
+        "id": 139431
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "It last erupted in 1707.",
+      "footage_query": [
+        "mount fuji",
+        "fuji"
+      ],
+      "clip": {
+        "id": 114484
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Which season would you pick? 👇"
+      ],
+      "narration": "Every season looks different.",
+      "footage_query": [
+        "mount fuji",
+        "fuji"
+      ],
+      "clip": {
+        "id": 148911
+      }
+    }
+  ],
+  "thumbnail_text": "This Quiet Mountain Is a Volcano",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "3,776 m, active, last eruption December 1707",
+      "url": "https://www.worldatlas.com/mountains/mount-fuji.html"
+    }
+  ],
+  "status": "ready"
+}

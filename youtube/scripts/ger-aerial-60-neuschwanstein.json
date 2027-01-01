@@ -1,0 +1,116 @@
+{
+  "id": "ger-aerial-60-neuschwanstein",
+  "format": "short",
+  "style": "aerial",
+  "country": "Germany",
+  "topic": "neuschwanstein",
+  "place_tags": [
+    "neuschwanstein"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "The Fairy Tale Castle Nobody Finished",
+  "voice": false,
+  "music_tags": [
+    "mysterious",
+    "serene"
+  ],
+  "music_track": "sb-shadows-and-dust",
+  "title": "🇩🇪 Neuschwanstein Castle 🏰 | The Fairy Tale Castle Nobody Finished | 4K Cinematic Aerial Views #4k",
+  "description": "Neuschwanstein Castle 🏰 in Germany, a white castle in front of the Alps, from above in 4K! ✨\n\nKing Ludwig II planned about 200 rooms here. When he died in 1886, only 14 were finished.\n\nSeven weeks later the castle opened to visitors, and people have come to see it ever since.\n\n📍 Location: Neuschwanstein Castle, Bavaria, Germany 🇩🇪\n\n🌍 Travel • Castles • History • Germany\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Neuschwanstein #Germany #Bavaria #Castle #FairyTale\n#Worldwide #GlobalReach #WorldTour #travel #nature",
+  "tags": [
+    "Neuschwanstein Castle",
+    "Neuschwanstein",
+    "Germany",
+    "Bavaria",
+    "Fairy Tale Castle",
+    "German Castle",
+    "King Ludwig II",
+    "Alps",
+    "Germany Travel",
+    "Castle Drone",
+    "Europe Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Nobody finished this castle 🏰"
+      ],
+      "narration": "This fairy tale castle was never finished.",
+      "footage_query": [
+        "neuschwanstein"
+      ],
+      "clip": {
+        "id": 120404,
+        "at": 1.8,
+        "x": 0.37
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Neuschwanstein, Germany 🇩🇪"
+      ],
+      "narration": "This is Neuschwanstein in the south of Germany.",
+      "footage_query": [
+        "neuschwanstein"
+      ],
+      "clip": {
+        "id": 299717,
+        "x": 0.62
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Only 14 of about 200 rooms were finished.",
+      "footage_query": [
+        "neuschwanstein"
+      ],
+      "clip": {
+        "id": 48881,
+        "x": 0.64
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you live here? 👇"
+      ],
+      "narration": "The king died in 1886.",
+      "footage_query": [
+        "neuschwanstein"
+      ],
+      "clip": {
+        "id": 127797,
+        "x": 0.6
+      }
+    }
+  ],
+  "thumbnail_text": "The Fairy Tale Castle Nobody Finished",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "14 of 200 planned rooms finished; opened seven weeks after the king's death in 1886",
+      "url": "https://www.nationalgeographic.com/history/article/neuschwanstein-castle-fairy-tale-king-ludwig"
+    }
+  ],
+  "status": "ready"
+}
