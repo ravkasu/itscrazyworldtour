@@ -1,0 +1,115 @@
+{
+  "id": "can-aerial-54-niagara-falls",
+  "format": "short",
+  "style": "aerial",
+  "country": "Canada",
+  "topic": "niagara-falls",
+  "place_tags": [
+    "niagara falls",
+    "niagara"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "This Waterfall Is Moving",
+  "voice": false,
+  "music_tags": [
+    "epic",
+    "water",
+    "majestic"
+  ],
+  "title": "🇨🇦 Niagara Falls 🌊 | This Waterfall Is Moving | 4K Cinematic Aerial Views #4k",
+  "description": "Niagara Falls 🌊, the giant curve of water between Canada and the USA, in 4K! ✨\n\nThe falls are slowly moving. The water wears away the rock, and since they formed, over 12,000 years ago, the falls have moved back about 11 km.\n\nThe biggest part is Horseshoe Falls, more than 50 m high. Boats take visitors right into the mist.\n\n📍 Location: Niagara Falls, Ontario, Canada 🇨🇦\n\n🌍 Travel • Nature • Waterfalls • Canada\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#NiagaraFalls #Niagara #Canada #Waterfall #HorseshoeFalls",
+  "tags": [
+    "Niagara Falls",
+    "Niagara",
+    "Horseshoe Falls",
+    "Canada",
+    "Ontario",
+    "Waterfall",
+    "Niagara Falls Drone",
+    "Niagara Boat",
+    "Canada Travel",
+    "Biggest Waterfalls",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "This waterfall is moving 🌊"
+      ],
+      "narration": "The water wears the rock away, so the falls move back.",
+      "footage_query": [
+        "niagara falls",
+        "niagara"
+      ],
+      "clip": {
+        "id": 28707
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Niagara Falls, Canada 🇨🇦"
+      ],
+      "narration": "Niagara Falls sits between Canada and the USA.",
+      "footage_query": [
+        "niagara falls",
+        "niagara"
+      ],
+      "clip": {
+        "id": 139475
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Boats go right into the mist.",
+      "footage_query": [
+        "niagara falls",
+        "niagara"
+      ],
+      "clip": {
+        "id": 371956
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you get this close? 👇"
+      ],
+      "narration": "This is the edge of Horseshoe Falls.",
+      "footage_query": [
+        "niagara falls",
+        "niagara"
+      ],
+      "clip": {
+        "id": 8602
+      }
+    }
+  ],
+  "thumbnail_text": "This Waterfall Is Moving",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "The falls have receded 11 km since they formed; Horseshoe Falls is 54 m high",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/niagara-falls"
+    }
+  ],
+  "status": "ready"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "tur-aerial-52-cappadocia",
+  "format": "short",
+  "style": "aerial",
+  "country": "Turkey",
+  "topic": "cappadocia",
+  "place_tags": [
+    "cappadocia",
+    "goreme",
+    "göreme"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "People Lived Inside These Rocks",
+  "voice": false,
+  "music_tags": [
+    "uplifting",
+    "majestic",
+    "emotional"
+  ],
+  "title": "🇹🇷 Cappadocia Turkey 🎈 | People Lived Inside These Rocks | 4K Cinematic Views #4k",
+  "description": "Cappadocia 🎈 in Turkey, where balloons float over a valley of stone towers, in 4K! ✨\n\nVolcanoes covered this land in soft rock, and wind and rain carved it into tall towers called fairy chimneys.\n\nPeople cut homes, churches and even whole underground cities into the rock. Balloons fly at sunrise when the wind is calm.\n\n📍 Location: Göreme, Cappadocia, Turkey 🇹🇷\n\n🌍 Travel • Nature • History • Turkey\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Cappadocia #Turkey #Goreme #HotAirBalloon #FairyChimneys",
+  "tags": [
+    "Cappadocia",
+    "Cappadocia Balloons",
+    "Goreme",
+    "Turkey",
+    "Turkiye",
+    "Hot Air Balloon",
+    "Fairy Chimneys",
+    "Cave Houses",
+    "Turkey Travel",
+    "Cappadocia Sunrise",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "People lived inside these rocks 🎈"
+      ],
+      "narration": "People cut homes into these soft rocks.",
+      "footage_query": [
+        "cappadocia",
+        "goreme",
+        "göreme"
+      ],
+      "clip": {
+        "id": 235241
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Cappadocia, Turkey 🇹🇷"
+      ],
+      "narration": "This is Cappadocia, in the middle of Turkey.",
+      "footage_query": [
+        "cappadocia",
+        "goreme",
+        "göreme"
+      ],
+      "clip": {
+        "id": 396308
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Goreme is built among the stone towers.",
+      "footage_query": [
+        "cappadocia",
+        "goreme",
+        "göreme"
+      ],
+      "clip": {
+        "id": 204778
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you fly here? 👇"
+      ],
+      "narration": "Balloons rise at sunrise.",
+      "footage_query": [
+        "cappadocia",
+        "goreme",
+        "göreme"
+      ],
+      "clip": {
+        "id": 386852
+      }
+    }
+  ],
+  "thumbnail_text": "People Lived Inside These Rocks",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Fairy chimneys of volcanic rock, with homes, churches and underground cities cut into them",
+      "url": "https://whc.unesco.org/en/list/357/"
+    }
+  ],
+  "status": "ready"
+}

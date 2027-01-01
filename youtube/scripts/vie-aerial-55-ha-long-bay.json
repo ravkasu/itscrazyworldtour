@@ -1,0 +1,122 @@
+{
+  "id": "vie-aerial-55-ha-long-bay",
+  "format": "short",
+  "style": "aerial",
+  "country": "Vietnam",
+  "topic": "ha-long-bay",
+  "place_tags": [
+    "ha long bay",
+    "halong bay",
+    "halong"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "A Dragon Made This Bay, People Say",
+  "voice": false,
+  "music_tags": [
+    "mysterious",
+    "water",
+    "majestic"
+  ],
+  "title": "🇻🇳 Ha Long Bay Vietnam 🐉 | The Bay of the Dragon | 4K Cinematic Aerial Views #4k",
+  "description": "Ha Long Bay 🐉 in Vietnam, more than a thousand green islands in one bay, in 4K! ✨\n\nHa Long means \"descending dragon\". In the old story, dragons came down from the sky to protect the land, and the jewels they dropped became the islands.\n\nThe islands are limestone, shaped by the sea and rain over millions of years. It is a UNESCO World Heritage Site.\n\n📍 Location: Ha Long Bay, Quang Ninh, Vietnam 🇻🇳\n\n🌍 Travel • Nature • Islands • Vietnam\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#HaLongBay #Vietnam #HalongBay #VietnamTravel #UNESCO",
+  "tags": [
+    "Ha Long Bay",
+    "Halong Bay",
+    "Vietnam",
+    "Quang Ninh",
+    "Vietnam Travel",
+    "Ha Long Cruise",
+    "Limestone Islands",
+    "Dragon Bay",
+    "Vietnam Drone",
+    "UNESCO World Heritage",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "The bay of the dragon 🐉"
+      ],
+      "narration": "Its name means descending dragon.",
+      "footage_query": [
+        "ha long bay",
+        "halong bay",
+        "halong"
+      ],
+      "clip": {
+        "id": 183315
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Ha Long Bay, Vietnam 🇻🇳"
+      ],
+      "narration": "This is Ha Long Bay, in the north of Vietnam.",
+      "footage_query": [
+        "ha long bay",
+        "halong bay",
+        "halong"
+      ],
+      "clip": {
+        "id": 231906,
+        "x": 0.31
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "More than a thousand islands rise from the water.",
+      "footage_query": [
+        "ha long bay",
+        "halong bay",
+        "halong"
+      ],
+      "clip": {
+        "id": 215778
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you sail here? 👇"
+      ],
+      "narration": "Boats sail between the islands all year.",
+      "footage_query": [
+        "ha long bay",
+        "halong bay",
+        "halong"
+      ],
+      "clip": {
+        "id": 382556,
+        "x": 0.62
+      }
+    }
+  ],
+  "thumbnail_text": "A Dragon Made This Bay, People Say",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Ha Long means descending dragon; limestone islands; World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+    }
+  ],
+  "status": "ready"
+}

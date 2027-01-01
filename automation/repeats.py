@@ -2,7 +2,7 @@
 
 A queued script is skipped when a video on the channel already names its place, or when its
 video is made and waits for the owner's approval (youtube/waiting_review.json).
-youtube/on_channel.json lists the videos public on 28 Dec 2026, most of them older than this
+youtube/on_channel.json lists the videos public on 1 Jan 2027, most of them older than this
 pipeline; later ones come from uploads.json and the channel's own feed.
 """
 import difflib

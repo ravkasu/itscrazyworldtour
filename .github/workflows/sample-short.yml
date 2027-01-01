@@ -52,7 +52,8 @@ jobs:
           fi
           ids="$IDS"; [ -n "$ids" ] || ids=$(python -c "import json,pathlib;print(' '.join(json.loads(p.read_text())['id'] for p in sorted(pathlib.Path('../youtube/scripts').glob('*.json')) if json.loads(p.read_text()).get('status')=='sample'))")
           [ -n "$ids" ] || { echo "No sample scripts."; exit 0; }
-          for id in $ids; do python render.py "$id" --out "../out/$id.mp4"; done
+          for id in $ids; do python render.py "$id" --out "../out/$id.mp4" || echo "::warning::$id was not made"; done
+          ls ../out/*.mp4
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
