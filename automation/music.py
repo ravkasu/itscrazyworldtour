@@ -90,12 +90,26 @@ def recent_tracks():
     """Track ids of past videos, newest first."""
     f = SCRIPTS.parent / "uploads.json"
     rows = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-    return [i for r in reversed(rows) for i in reversed([m["id"] for m in r.get("music", [])])]
+    return waiting_tracks() + [i for r in reversed(rows) for i in reversed([m["id"] for m in r.get("music", [])])]
+
+
+def waiting_tracks():
+    """Tracks named ("music_track") by Shorts that wait for the owner's review, so no other video takes them."""
+    f = SCRIPTS.parent / "waiting_review.json"
+    scripts = [SCRIPTS / f"{i}.json" for i in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else [])]
+    tracks = [json.loads(p.read_text(encoding="utf-8")).get("music_track") for p in scripts if p.exists()]
+    return [t for t in tracks if t]
 
 
 def choose(script, need, taken=()):
-    """Best track for this script lasting `need` seconds, or None. `taken`: ids used in this batch."""
+    """Best track for this script lasting `need` seconds, or None. `taken`: ids used in this batch.
+    A script can name its own track ("music_track")."""
     want, tracks = profile(script), library()
+    if script.get("music_track"):
+        track = next(t for t in tracks if t["id"] == script["music_track"])
+        fetch(track)
+        print(f"  music: {track['title']} by {track['artist']} (named by the script)")
+        return track
     history = list(reversed(list(taken))) + recent_tracks()
     resting = set(history[:min(REST, len(tracks) // 2)])
     found = []
