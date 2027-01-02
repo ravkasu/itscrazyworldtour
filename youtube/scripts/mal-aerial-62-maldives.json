@@ -105,7 +105,7 @@
     }
   ],
   "thumbnail_text": "This Country Is Almost at Sea Level",
-  "contains_synthetic_media": true,
+  "contains_synthetic_media": false,
   "sources": [
     {
       "claim": "Most islands 1 to 1.5 m above sea level; about 1,190 islands, mostly uninhabited",
