@@ -3,6 +3,9 @@
 export type Video = { id: string; title: string; views?: string; topic: string; guide?: string };
 
 export const VIDEOS: Video[] = [
+  { id: '19EiTtjvVp8', title: 'Venice Italy: This City Stands on Wood', topic: 'Italy' },
+  { id: 'Wdj_wgsWbAU', title: 'Seljalandsfoss Iceland: You Can Walk Behind This Waterfall', topic: 'Iceland' },
+  { id: 'h3uUi4mnb9w', title: 'Ha Long Bay Vietnam: The Bay of the Dragon', topic: 'Vietnam' },
   { id: 'KcPuYtgJmbU', title: 'Niagara Falls: This Waterfall Is Moving', topic: 'Canada' },
   { id: '7b8uDwH8MPE', title: 'Lofoten Norway: A Beach Inside the Arctic', topic: 'Norway' },
   { id: 'p1i-wry8F_A', title: 'Cappadocia Turkey: People Lived Inside These Rocks', topic: 'Turkey' },
