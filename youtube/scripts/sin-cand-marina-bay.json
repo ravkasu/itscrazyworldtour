@@ -1,0 +1,103 @@
+{
+  "id": "sin-cand-marina-bay",
+  "format": "short",
+  "style": "aerial",
+  "country": "Singapore",
+  "topic": "marina bay",
+  "place_tags": [
+    "marina bay",
+    "singapore"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "marina-bay",
+  "voice": false,
+  "music_tags": [
+    "mountain",
+    "epic",
+    "uplifting"
+  ],
+  "title": "marina-bay",
+  "description": "Matterhorn 🏔️ in Switzerland, the sharp peak above the village of Zermatt, in 4K! ✨\n\nIts upper rocks were once part of Africa's edge. Long ago, moving land pushed them over Europe and lifted the Alps.\n\nThe peak is 4,478 m high and stands on the border of Switzerland and Italy.\n\n📍 Location: Matterhorn, Zermatt, Switzerland 🇨🇭\n\n🌍 Travel • Mountains • Alps • Switzerland\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Matterhorn #Switzerland #Zermatt #SwissAlps #Alps\n#Worldwide #GlobalReach #WorldTour #travel #nature",
+  "tags": [
+    "Matterhorn",
+    "Zermatt",
+    "Switzerland",
+    "Swiss Alps",
+    "Alps",
+    "Switzerland Travel",
+    "Matterhorn 4K",
+    "Mountain",
+    "Snow Mountain",
+    "Europe Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Its top came from Africa 🏔️"
+      ],
+      "narration": "The top of this mountain came from Africa.",
+      "footage_query": [
+        "marina bay",
+        "singapore"
+      ]
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Matterhorn, Switzerland 🇨🇭"
+      ],
+      "narration": "This is the Matterhorn in Switzerland.",
+      "footage_query": [
+        "marina bay",
+        "singapore"
+      ]
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Moving land pushed the rock up here.",
+      "footage_query": [
+        "marina bay",
+        "singapore"
+      ]
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you climb it? 👇"
+      ],
+      "narration": "It is 4,478 metres high.",
+      "footage_query": [
+        "marina bay",
+        "singapore"
+      ]
+    }
+  ],
+  "thumbnail_text": "The Top of This Mountain Came From Africa",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Upper rocks are old African (Apulian) crust; 4,478 m",
+      "url": "https://www.earthmagazine.org/article/travels-geology-zermatt-europe-meets-africa-switzerlands-iconic-alps/"
+    }
+  ],
+  "status": "candidate"
+}
