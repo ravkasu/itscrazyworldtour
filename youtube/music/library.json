@@ -512,6 +512,158 @@
       "loudness": -17.7,
       "sha256": "7e4b1082894152588912177cba33ac99dd6f79b9473fbc4873a67210f1c7da11",
       "audio_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lotus.mp3"
+    },
+    {
+      "id": "sb-phoenix-2026",
+      "title": "Phoenix",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/phoenix-2026/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Phoenix' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "emotional",
+        "mysterious"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/03/Phoenix2026.mp3",
+      "duration": 354.37,
+      "loudness": -14.1,
+      "sha256": "5d3c89bbb925895b9b5628c80b7d51a3f16c892d3f45e75ee599ba539823000e",
+      "file": "tracks/sb-phoenix-2026.opus"
+    },
+    {
+      "id": "sb-starfire",
+      "title": "Starfire",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/starfire/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Starfire' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "epic",
+        "uplifting",
+        "city"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/01/Starfire.mp3",
+      "duration": 341.01,
+      "loudness": -14.7,
+      "sha256": "29bdf407da02050288bc88467c7df6acf348279f7c395b392fcbdd5d7e48cf5a",
+      "file": "tracks/sb-starfire.opus"
+    },
+    {
+      "id": "sb-convergence",
+      "title": "Convergence",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/convergence/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Convergence' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "epic",
+        "city",
+        "majestic"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Convergence.mp3",
+      "duration": 219.58,
+      "loudness": -14.5,
+      "sha256": "a7f9da10777c17043a257d0db69d759aaeac45865d484ac3a288d9073ba6daea",
+      "file": "tracks/sb-convergence.opus"
+    },
+    {
+      "id": "sb-wildflowers",
+      "title": "Wildflowers",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/wildflowers/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Wildflowers' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "uplifting",
+        "mountain"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/12/Wildflowers.mp3",
+      "duration": 322.17,
+      "loudness": -14.3,
+      "sha256": "c2807659f21df60f39c7335ee537ea235767bd91f55b77a493e5add126b10581",
+      "file": "tracks/sb-wildflowers.opus"
+    },
+    {
+      "id": "sb-born-of-the-sky",
+      "title": "Born Of The Sky",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/born-of-the-sky/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Born Of The Sky' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "epic",
+        "uplifting",
+        "festive",
+        "mountain"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/08/BornOfTheSky.mp3",
+      "duration": 187.5,
+      "loudness": -14.0,
+      "sha256": "fca9d91bfca783e85f384a5ae1b5f145887f3a885c3bf7020e6a90bc33b311ea",
+      "file": "tracks/sb-born-of-the-sky.opus"
+    },
+    {
+      "id": "sb-home-was-you",
+      "title": "Home Was You",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/home-was-you/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Home Was You' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "emotional",
+        "serene",
+        "city"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/07/HomeWasYou.mp3",
+      "duration": 269.4,
+      "loudness": -14.4,
+      "sha256": "c583dbd0a7190133c65f1711fdbf545191b5cee8d8d89e269f241f67fa717ecc",
+      "file": "tracks/sb-home-was-you.opus"
+    },
+    {
+      "id": "sb-with-these-hands",
+      "title": "With These Hands",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/with-these-hands/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'With These Hands' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "serene",
+        "emotional"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/06/WithTheseHands.mp3",
+      "duration": 305.7,
+      "loudness": -14.5,
+      "sha256": "b4f4fba48ad6e02e8602e23231feb23ab48f85eb9528dfe869acd6ef24611c9b",
+      "file": "tracks/sb-with-these-hands.opus"
+    },
+    {
+      "id": "sb-aphelion",
+      "title": "Aphelion",
+      "artist": "Scott Buckley",
+      "source": "https://www.scottbuckley.com.au/library/aphelion/",
+      "licence": "CC BY 4.0",
+      "verified_on": "2027-01-02",
+      "credit": "'Aphelion' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+      "tags": [
+        "mysterious",
+        "epic",
+        "majestic"
+      ],
+      "audio_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Aphelion.mp3",
+      "duration": 422.25,
+      "loudness": -14.1,
+      "sha256": "cb4410b7ee3f315a0150906808a9bec63a1c4a39e913b5b1ea5e27dbb02cf314",
+      "file": "tracks/sb-aphelion.opus"
     }
   ]
 }

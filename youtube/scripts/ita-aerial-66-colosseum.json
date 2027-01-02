@@ -1,0 +1,115 @@
+{
+  "id": "ita-aerial-66-colosseum",
+  "format": "short",
+  "style": "aerial",
+  "country": "Italy",
+  "topic": "colosseum",
+  "place_tags": [
+    "colosseum"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "80 Doors for 50,000 People",
+  "voice": false,
+  "music_tags": [
+    "epic",
+    "majestic",
+    "festive"
+  ],
+  "music_track": "sb-born-of-the-sky",
+  "title": "🇮🇹 Colosseum Rome 🏛️ | 80 Doors for 50,000 People | 4K Cinematic Views #4k",
+  "description": "The Colosseum 🏛️ in Rome, the giant arena that opened almost 2,000 years ago, in 4K! ✨\n\nIt had 80 entrances and room for about 50,000 people.\n\nIt opened in the year 80. A huge cloth roof kept the sun off the crowd, and sailors worked the ropes.\n\n📍 Location: Colosseum, Rome, Italy 🇮🇹\n\n🌍 Travel • History • Cities • Italy\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Colosseum #Rome #Italy #AncientRome #ItalyTravel\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Colosseum",
+    "Rome",
+    "Italy",
+    "Ancient Rome",
+    "Roman Empire",
+    "Gladiator",
+    "Colosseum Rome",
+    "Italy Travel",
+    "Rome Travel",
+    "World Heritage",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "80 doors for 50,000 people 🏛️"
+      ],
+      "narration": "80 Doors for 50,000 People",
+      "footage_query": [
+        "colosseum"
+      ],
+      "clip": {
+        "id": 272520,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Colosseum, Rome 🇮🇹"
+      ],
+      "narration": "🇮🇹 Colosseum Rome 🏛️",
+      "footage_query": [
+        "colosseum"
+      ],
+      "clip": {
+        "id": 204384,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "It had 80 entrances and room for about 50,000 people.",
+      "footage_query": [
+        "colosseum"
+      ],
+      "clip": {
+        "id": 68343,
+        "x": 0.45
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you sit in the front row? 👇"
+      ],
+      "narration": "Would you sit in the front row? 👇",
+      "footage_query": [
+        "colosseum"
+      ],
+      "clip": {
+        "id": 204383,
+        "x": 0.35
+      }
+    }
+  ],
+  "thumbnail_text": "80 Doors for 50,000 People",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "80 entrances, 50,000 spectators, opened 80 CE, awning handled by sailors",
+      "url": "https://www.worldhistory.org/Colosseum/"
+    }
+  ],
+  "status": "sample"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "spa-aerial-68-sagrada-familia",
+  "format": "short",
+  "style": "aerial",
+  "country": "Spain",
+  "topic": "sagrada familia",
+  "place_tags": [
+    "sagrada familia",
+    "barcelona"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "144 Years to Reach the Top",
+  "voice": false,
+  "music_tags": [
+    "emotional",
+    "serene",
+    "city"
+  ],
+  "music_track": "sb-home-was-you",
+  "title": "🇪🇸 Sagrada Família Barcelona ⛪ | 144 Years to Reach the Top | 4K Cinematic Views #4k",
+  "description": "The Sagrada Família ⛪ in Barcelona, the church that took 144 years to reach its full height, in 4K! ✨\n\nIts tallest tower was finished in February 2026. At 172.5 m it is the tallest church in the world.\n\nWork inside still goes on. Some of these scenes were filmed before the last tower was done.\n\nAntoni Gaudí designed it, and Park Güell too, in the last scene.\n\n📍 Location: Sagrada Família, Barcelona, Spain 🇪🇸\n\n🌍 Travel • Architecture • Cities • Spain\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#SagradaFamilia #Barcelona #Spain #Gaudi #SpainTravel\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Sagrada Familia",
+    "Barcelona",
+    "Spain",
+    "Gaudi",
+    "Antoni Gaudi",
+    "Park Guell",
+    "Tallest Church",
+    "Basilica",
+    "Spain Travel",
+    "Barcelona Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "144 years to reach the top ⛪"
+      ],
+      "narration": "144 Years to Reach the Top",
+      "footage_query": [
+        "sagrada familia",
+        "barcelona"
+      ],
+      "clip": {
+        "id": 237121,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Sagrada Família, Barcelona 🇪🇸"
+      ],
+      "narration": "🇪🇸 Sagrada Família Barcelona ⛪",
+      "footage_query": [
+        "sagrada familia",
+        "barcelona"
+      ],
+      "clip": {
+        "id": 381257,
+        "x": 0.47
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "Its tallest tower was finished in February 2026. At 172.5 m it is the tallest church in the world.",
+      "footage_query": [
+        "sagrada familia",
+        "barcelona"
+      ],
+      "clip": {
+        "id": 381267,
+        "x": 0.6
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Have you been to Barcelona? 👇"
+      ],
+      "narration": "Have you been to Barcelona? 👇",
+      "footage_query": [
+        "sagrada familia",
+        "barcelona"
+      ],
+      "clip": {
+        "id": 382923,
+        "x": 0.95
+      }
+    }
+  ],
+  "thumbnail_text": "144 Years to Reach the Top",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Full height 172.5 m in February 2026 after 144 years; interior still unfinished",
+      "url": "https://www.timeout.com/news/is-the-sagrada-familia-finally-complete-heres-what-visitors-can-expect-in-2026-061126"
+    }
+  ],
+  "status": "sample"
+}

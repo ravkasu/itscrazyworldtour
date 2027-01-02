@@ -1,0 +1,115 @@
+{
+  "id": "sin-aerial-69-singapore",
+  "format": "short",
+  "style": "aerial",
+  "country": "Singapore",
+  "topic": "singapore",
+  "place_tags": [
+    "singapore"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "The Tallest Indoor Waterfall on Earth",
+  "voice": false,
+  "music_tags": [
+    "city",
+    "epic",
+    "majestic"
+  ],
+  "music_track": "sb-convergence",
+  "title": "🇸🇬 Singapore 💦 | The Tallest Indoor Waterfall on Earth | 4K Cinematic Views #4k",
+  "description": "Singapore 💦, the city with a 40 m waterfall inside its airport, in 4K! ✨\n\nIt is the tallest indoor waterfall in the world. It uses rainwater, and thousands of trees grow around it.\n\nOutside, giant metal trees stand in the gardens, and the towers of Marina Bay light up every night.\n\n📍 Location: Changi Airport and Marina Bay, Singapore 🇸🇬\n\n🌍 Travel • Cities • Architecture • Singapore\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Singapore #ChangiAirport #MarinaBay #JewelChangi #VisitSingapore\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Singapore",
+    "Jewel Changi",
+    "Changi Airport",
+    "Marina Bay Sands",
+    "Rain Vortex",
+    "Gardens by the Bay",
+    "Indoor Waterfall",
+    "Supertrees",
+    "Singapore Travel",
+    "Asia Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "A waterfall inside an airport 💦"
+      ],
+      "narration": "The Tallest Indoor Waterfall on Earth",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 230078,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Singapore 🇸🇬"
+      ],
+      "narration": "🇸🇬 Singapore 💦",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 198477,
+        "x": 0.08
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "It is the tallest indoor waterfall in the world. It uses rainwater, and thousands of trees grow around it.",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 236053,
+        "x": 0.75
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you miss your flight for this? 👇"
+      ],
+      "narration": "Would you miss your flight for this? 👇",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 256520,
+        "x": 0.6
+      }
+    }
+  ],
+  "thumbnail_text": "The Tallest Indoor Waterfall on Earth",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Rain Vortex 40 m, tallest indoor waterfall, rainwater, about 3,000 trees",
+      "url": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+    }
+  ],
+  "status": "sample"
+}

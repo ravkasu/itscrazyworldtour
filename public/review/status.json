@@ -2,12 +2,67 @@
  "channel": "ItsCrazyWorldTour",
  "site_url": "https://ravkasu.github.io/itscrazyworldtour/",
  "review_url": "https://ravkasu.github.io/itscrazyworldtour/review/",
- "updated_at": "2027-01-01T17:55:36Z",
+ "updated_at": "2027-01-02T04:15:24Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 6,
   "approved": 0,
   "problem": 0
  },
- "note": "Coming out at 9:00 AM: Ha Long Bay, Seljalandsfoss and Venice on 2 January. Mount Fuji, Eiffel Tower and Maldives on 3 January. Neuschwanstein, Matterhorn and Great Wall on 4 January. New videos will show here first.",
- "videos": []
+ "note": "6 new Shorts, all real footage, each with its own song. Moraine Lake, Mont Saint-Michel and Colosseum are for 5 January. Dolomites, Sagrada Família and Singapore are for 6 January. Already set for 9:00 AM: 3 on 3 January and 3 on 4 January.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "can-aerial-64-moraine-lake",
+   "title": "🇨🇦 Moraine Lake Canada 💙 | The Lake on the $20 Note | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "Song: Wildflowers"
+  },
+  {
+   "n": 2,
+   "id": "fra-aerial-65-mont-saint-michel",
+   "title": "🇫🇷 Mont Saint-Michel France 🏰 | The Sea Makes It an Island | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "Song: Phoenix"
+  },
+  {
+   "n": 3,
+   "id": "ita-aerial-66-colosseum",
+   "title": "🇮🇹 Colosseum Rome 🏛️ | 80 Doors for 50,000 People | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "Song: Born Of The Sky"
+  },
+  {
+   "n": 4,
+   "id": "ita-aerial-67-dolomites",
+   "title": "🇮🇹 Dolomites Italy ⛰️ | They Were Once Under the Sea | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "Song: Starfire"
+  },
+  {
+   "n": 5,
+   "id": "spa-aerial-68-sagrada-familia",
+   "title": "🇪🇸 Sagrada Família Barcelona ⛪ | 144 Years to Reach the Top | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "Song: Home Was You"
+  },
+  {
+   "n": 6,
+   "id": "sin-aerial-69-singapore",
+   "title": "🇸🇬 Singapore 💦 | The Tallest Indoor Waterfall on Earth | 4K Cinematic Views #4k",
+   "type": "short",
+   "duration": 13,
+   "status": "waiting",
+   "note": "Song: Convergence"
+  }
+ ]
 }
