@@ -682,5 +682,130 @@
       }
     ],
     "uploaded_at": "2027-01-01T17:55:00Z"
+  },
+  {
+    "script_id": "can-aerial-64-moraine-lake",
+    "youtube_id": "HKzwiZOvJn0",
+    "publish_at": "2027-01-05T03:30:00Z",
+    "title": "🇨🇦 Moraine Lake Canada 💙 | The Lake on the $20 Note | 4K Cinematic Views #4k",
+    "country": "Canada",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-wildflowers",
+        "title": "Wildflowers",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/wildflowers/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2027-01-02",
+        "credit": "'Wildflowers' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          265.6
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-02T04:25:00Z"
+  },
+  {
+    "script_id": "fra-aerial-65-mont-saint-michel",
+    "youtube_id": "WedxAtDu2hE",
+    "publish_at": "2027-01-05T03:30:00Z",
+    "title": "🇫🇷 Mont Saint-Michel France 🏰 | The Sea Makes It an Island | 4K Cinematic Views #4k",
+    "country": "France",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-phoenix-2026",
+        "title": "Phoenix",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/phoenix-2026/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2027-01-02",
+        "credit": "'Phoenix' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          278.2
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-02T04:25:00Z"
+  },
+  {
+    "script_id": "ita-aerial-66-colosseum",
+    "youtube_id": "6O-A6ttIOVw",
+    "publish_at": "2027-01-05T03:30:00Z",
+    "title": "🇮🇹 Colosseum Rome 🏛️ | 80 Doors for 50,000 People | 4K Cinematic Views #4k",
+    "country": "Italy",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-born-of-the-sky",
+        "title": "Born Of The Sky",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/born-of-the-sky/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2027-01-02",
+        "credit": "'Born Of The Sky' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          136.5
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-02T04:25:00Z"
+  },
+  {
+    "script_id": "ita-aerial-67-dolomites",
+    "youtube_id": "w_thSI9HY40",
+    "publish_at": "2027-01-06T03:30:00Z",
+    "title": "🇮🇹 Dolomites Italy ⛰️ | They Were Once Under the Sea | 4K Cinematic Views #4k",
+    "country": "Italy",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-starfire",
+        "title": "Starfire",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/starfire/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2027-01-02",
+        "credit": "'Starfire' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          252.0
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-02T04:25:00Z"
+  },
+  {
+    "script_id": "spa-aerial-68-sagrada-familia",
+    "youtube_id": "3Ufejv-8_OM",
+    "publish_at": "2027-01-06T03:30:00Z",
+    "title": "🇪🇸 Sagrada Família Barcelona ⛪ | 144 Years to Reach the Top | 4K Cinematic Views #4k",
+    "country": "Spain",
+    "site_title": "",
+    "on_site": false,
+    "music": [
+      {
+        "id": "sb-home-was-you",
+        "title": "Home Was You",
+        "artist": "Scott Buckley",
+        "source": "https://www.scottbuckley.com.au/library/home-was-you/",
+        "licence": "CC BY 4.0",
+        "verified_on": "2027-01-02",
+        "credit": "'Home Was You' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "starts": [
+          174.1
+        ]
+      }
+    ],
+    "uploaded_at": "2027-01-02T04:25:00Z"
   }
 ]
