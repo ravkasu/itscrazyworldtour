@@ -1,0 +1,115 @@
+{
+  "id": "can-aerial-64-moraine-lake",
+  "format": "short",
+  "style": "aerial",
+  "country": "Canada",
+  "topic": "moraine lake",
+  "place_tags": [
+    "moraine lake"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "Canada Put This Lake on Its $20 Note",
+  "voice": false,
+  "music_tags": [
+    "serene",
+    "uplifting",
+    "mountain"
+  ],
+  "music_track": "sb-wildflowers",
+  "title": "🇨🇦 Moraine Lake Canada 💙 | The Lake on the $20 Note | 4K Cinematic Views #4k",
+  "description": "Moraine Lake 💙 in Canada, a bright blue lake under ten tall peaks, in 4K! ✨\n\nThe blue comes from fine rock dust. Glaciers grind the rock, and melting water carries it into the lake every summer.\n\nThis view was on the back of Canada's old $20 note, printed in 1969 and 1979.\n\nTip: private cars can't drive up here any more. Take a shuttle bus, or go by bike.\n\n📍 Location: Moraine Lake, Banff National Park, Canada 🇨🇦\n\n🌍 Travel • Lakes • Mountains • Canada\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#MoraineLake #Canada #Banff #Alberta #CanadianRockies\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Moraine Lake",
+    "Banff",
+    "Canada",
+    "Banff National Park",
+    "Canadian Rockies",
+    "Alberta",
+    "Lake Louise",
+    "Blue Lake",
+    "Canada Travel",
+    "Valley of the Ten Peaks",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "This lake was on Canada's $20 💙"
+      ],
+      "narration": "Canada Put This Lake on Its $20 Note",
+      "footage_query": [
+        "moraine lake"
+      ],
+      "clip": {
+        "id": 385164,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Moraine Lake, Canada 🇨🇦"
+      ],
+      "narration": "🇨🇦 Moraine Lake Canada 💙",
+      "footage_query": [
+        "moraine lake"
+      ],
+      "clip": {
+        "id": 292827,
+        "x": 0.45
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "The blue comes from fine rock dust. Glaciers grind the rock, and melting water carries it into the lake every summer.",
+      "footage_query": [
+        "moraine lake"
+      ],
+      "clip": {
+        "id": 204095,
+        "x": 0.6
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you swim here? 👇"
+      ],
+      "narration": "Would you swim here? 👇",
+      "footage_query": [
+        "moraine lake"
+      ],
+      "clip": {
+        "id": 203872,
+        "x": 0.6
+      }
+    }
+  ],
+  "thumbnail_text": "Canada Put This Lake on Its $20 Note",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "1,884 m; rock flour; 1969 and 1979 $20 notes; no private cars since 2023",
+      "url": "https://en.wikipedia.org/wiki/Moraine_Lake"
+    }
+  ],
+  "status": "sample"
+}

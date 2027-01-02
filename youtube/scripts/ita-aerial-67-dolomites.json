@@ -1,0 +1,115 @@
+{
+  "id": "ita-aerial-67-dolomites",
+  "format": "short",
+  "style": "aerial",
+  "country": "Italy",
+  "topic": "dolomites",
+  "place_tags": [
+    "dolomites"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "These Mountains Were Once Under the Sea",
+  "voice": false,
+  "music_tags": [
+    "mountain",
+    "epic",
+    "uplifting"
+  ],
+  "music_track": "sb-starfire",
+  "title": "🇮🇹 Dolomites Italy ⛰️ | They Were Once Under the Sea | 4K Cinematic Views #4k",
+  "description": "The Dolomites ⛰️ in Italy, sharp pale peaks above green valleys, in 4K! ✨\n\nThis rock was made in a shallow sea, from shells, corals and algae. Later, moving land pushed it up more than 3,000 m.\n\nAt sunrise and sunset the peaks turn pink and red. People here call it enrosadira.\n\nIt is a UNESCO World Heritage Site since 2009.\n\n📍 Location: Dolomites, Northern Italy 🇮🇹\n\n🌍 Travel • Mountains • Nature • Italy\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Dolomites #Italy #SouthTyrol #Alps #ItalyTravel\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Dolomites",
+    "Dolomiti",
+    "Italy",
+    "South Tyrol",
+    "Seceda",
+    "Alps",
+    "Italian Alps",
+    "Mountains",
+    "Val di Funes",
+    "Italy Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "Once under the sea 🌊⛰️"
+      ],
+      "narration": "These Mountains Were Once Under the Sea",
+      "footage_query": [
+        "dolomites"
+      ],
+      "clip": {
+        "id": 103779,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Dolomites, Italy 🇮🇹"
+      ],
+      "narration": "🇮🇹 Dolomites Italy ⛰️",
+      "footage_query": [
+        "dolomites"
+      ],
+      "clip": {
+        "id": 173742,
+        "x": 0.55
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "This rock was made in a shallow sea, from shells, corals and algae. Later, moving land pushed it up more than 3,000 m.",
+      "footage_query": [
+        "dolomites"
+      ],
+      "clip": {
+        "id": 222632,
+        "x": 0.69
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Summer or winter here? 👇"
+      ],
+      "narration": "Summer or winter here? 👇",
+      "footage_query": [
+        "dolomites"
+      ],
+      "clip": {
+        "id": 228920,
+        "x": 0.45
+      }
+    }
+  ],
+  "thumbnail_text": "These Mountains Were Once Under the Sea",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Formed in ancient seas; enrosadira; UNESCO 2009",
+      "url": "https://www.visittrentino.info/en/articles/unesco-dolomiti/dolomiti/10-questions-and-answers"
+    }
+  ],
+  "status": "sample"
+}

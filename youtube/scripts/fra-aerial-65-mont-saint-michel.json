@@ -1,0 +1,115 @@
+{
+  "id": "fra-aerial-65-mont-saint-michel",
+  "format": "short",
+  "style": "aerial",
+  "country": "France",
+  "topic": "mont saint michel",
+  "place_tags": [
+    "mont saint michel"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "The Sea Turns This Village Into an Island",
+  "voice": false,
+  "music_tags": [
+    "mysterious",
+    "emotional",
+    "serene"
+  ],
+  "music_track": "sb-phoenix-2026",
+  "title": "🇫🇷 Mont Saint-Michel France 🏰 | The Sea Makes It an Island | 4K Cinematic Views #4k",
+  "description": "Mont Saint-Michel 🏰 in France, an old abbey on a rock that the sea can surround, in 4K! ✨\n\nThe bay has the highest tides in continental Europe. The water comes in at about 6 km an hour.\n\nOn the biggest tides the sea covers the road, and for a few hours it is a real island.\n\nTip: check the tide times before you visit.\n\n📍 Location: Mont Saint-Michel, Normandy, France 🇫🇷\n\n🌍 Travel • History • Islands • France\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#MontSaintMichel #France #Normandy #Abbey #FranceTravel\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Mont Saint-Michel",
+    "Mont Saint Michel",
+    "Normandy",
+    "France",
+    "Abbey",
+    "Tide",
+    "Tidal Island",
+    "France Travel",
+    "Castle",
+    "Medieval Village",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "The sea makes it an island 🌊"
+      ],
+      "narration": "The Sea Turns This Village Into an Island",
+      "footage_query": [
+        "mont saint michel"
+      ],
+      "clip": {
+        "id": 255420,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Mont Saint-Michel, France 🇫🇷"
+      ],
+      "narration": "🇫🇷 Mont Saint-Michel France 🏰",
+      "footage_query": [
+        "mont saint michel"
+      ],
+      "clip": {
+        "id": 70541,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "The bay has the highest tides in continental Europe. The water comes in at about 6 km an hour.",
+      "footage_query": [
+        "mont saint michel"
+      ],
+      "clip": {
+        "id": 259879,
+        "x": 0.5
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Would you stay here at high tide? 👇"
+      ],
+      "narration": "Would you stay here at high tide? 👇",
+      "footage_query": [
+        "mont saint michel"
+      ],
+      "clip": {
+        "id": 251314,
+        "x": 0.2
+      }
+    }
+  ],
+  "thumbnail_text": "The Sea Turns This Village Into an Island",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Highest tides in continental Europe, 6 km/h, island for a few hours from coefficient 110",
+      "url": "https://en.normandie-tourisme.fr/unmissable-sites/the-mont-saint-michel/high-tides-mont-saint-michel/"
+    }
+  ],
+  "status": "sample"
+}
