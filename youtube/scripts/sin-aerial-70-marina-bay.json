@@ -1,0 +1,119 @@
+{
+  "id": "sin-aerial-70-marina-bay",
+  "format": "short",
+  "style": "aerial",
+  "country": "Singapore",
+  "topic": "marina bay",
+  "place_tags": [
+    "singapore"
+  ],
+  "angle": "Viral aerial Short (Amarnath style): one jaw-dropping reveal, one hook line, music, loops. Every clip was picked by eye.",
+  "language": "en",
+  "hook": "A Garden on Top of Three Towers",
+  "voice": false,
+  "music_tags": [
+    "city",
+    "epic",
+    "majestic"
+  ],
+  "music_track": "sb-convergence",
+  "title": "🇸🇬 Marina Bay Singapore 🌃 | A Garden on Top of 3 Towers | 4K Cinematic Views #4k",
+  "description": "Marina Bay 🌃 in Singapore, where a garden sits on top of three towers, in 4K! ✨\n\nThe roof garden of Marina Bay Sands is 340 m long and about 200 m above the ground. It has a 150 m pool.\n\nClose by stand 18 giant metal trees, up to 50 m tall. Real plants grow on them, and some make power from the sun.\n\n📍 Location: Marina Bay, Singapore 🇸🇬\n\n🌍 Travel • Cities • Architecture • Singapore\n\nSubscribe to itscrazyworldtour for more incredible destinations around the world!\n\n#monetization #shorts #4k #viral\n#Singapore #MarinaBay #MarinaBaySands #GardensByTheBay #VisitSingapore\n#Worldwide #GlobalReach #WorldTour #travel #nature\n#reels #trending #fyp #explorepage #foryourpage",
+  "tags": [
+    "Marina Bay",
+    "Marina Bay Sands",
+    "Singapore",
+    "Gardens by the Bay",
+    "Supertrees",
+    "Singapore Skyline",
+    "Singapore Night",
+    "Infinity Pool",
+    "Singapore Travel",
+    "Asia Travel",
+    "Travel",
+    "TravelTheWorld",
+    "BeautifulDestinations",
+    "BucketListTravel",
+    "4KVideo",
+    "CinematicTravel",
+    "ViralShorts",
+    "Shorts",
+    "Reels",
+    "ExplorePage",
+    "Trending",
+    "itscrazyworldtour"
+  ],
+  "sections": [
+    {
+      "id": "reveal",
+      "duration": 3.5,
+      "on_screen_text": [
+        "A garden on top of 3 towers 🌃"
+      ],
+      "narration": "A garden on top of three towers.",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 198477,
+        "x": 0.08
+      }
+    },
+    {
+      "id": "where",
+      "duration": 3.5,
+      "on_screen_text": [
+        "📍 Marina Bay, Singapore 🇸🇬"
+      ],
+      "narration": "This is Marina Bay in Singapore.",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 308609,
+        "x": 0.3
+      }
+    },
+    {
+      "id": "wow",
+      "duration": 3.5,
+      "on_screen_text": [],
+      "narration": "These metal trees are up to 50 metres tall.",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 236053,
+        "x": 0.75
+      }
+    },
+    {
+      "id": "loop",
+      "duration": 2.5,
+      "on_screen_text": [
+        "Day or night here? 👇"
+      ],
+      "narration": "Day or night here?",
+      "footage_query": [
+        "singapore"
+      ],
+      "clip": {
+        "id": 256520,
+        "x": 0.6
+      }
+    }
+  ],
+  "thumbnail_text": "A Garden on Top of Three Towers",
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "SkyPark 340 m long, about 200 m up, 150 m pool",
+      "url": "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+    },
+    {
+      "claim": "18 Supertrees, 25 to 50 m",
+      "url": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+    }
+  ],
+  "status": "sample"
+}
