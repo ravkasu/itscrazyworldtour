@@ -36,6 +36,9 @@ PER_RUN = int(os.environ.get("PER_RUN", "5"))  # videos per run, so a backlog go
 CAPTION_LIMIT = 2200  # Instagram
 HASHTAG_LIMIT = 30  # Instagram
 YOUTUBE_ONLY = {"#shorts", "#monetization"}
+# Meta stops recommending realistic AI videos that don't carry its "AI info" label. Scripts say so with
+# "contains_synthetic_media": true. The label can only be set while posting, not added later through the API.
+AI_LABEL = {True: {"is_ai_generated": "true"}, False: {}}
 
 
 class MetaError(RuntimeError):
@@ -134,10 +137,11 @@ def under_limit(mp4):
     return out
 
 
-def post_instagram(acc, mp4, text):
+def post_instagram(acc, mp4, text, ai=False):
     mp4 = under_limit(mp4)
     c = call("POST", f"{API}/{acc['ig']}/media", acc["token"], data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": text, "share_to_feed": "true"})["id"]
+        "media_type": "REELS", "upload_type": "resumable", "caption": text, "share_to_feed": "true",
+        **AI_LABEL[ai]})["id"]
     send_file(f"https://rupload.facebook.com/ig-api-upload/v25.0/{c}", acc["token"], mp4)
     for _ in range(20):
         status = call("GET", f"{API}/{c}", acc["token"], params={"fields": "status_code"}).get("status_code")
@@ -151,12 +155,13 @@ def post_instagram(acc, mp4, text):
     return call("POST", f"{API}/{acc['ig']}/media_publish", acc["token"], data={"creation_id": c})["id"]
 
 
-def post_facebook(acc, mp4, text):
+def post_facebook(acc, mp4, text, ai=False):
     url = f"{API}/{acc['page']}/video_reels"
     vid = call("POST", url, acc["token"], data={"upload_phase": "start"})["video_id"]
     send_file(f"https://rupload.facebook.com/video-upload/v25.0/{vid}", acc["token"], mp4)
     call("POST", url, acc["token"], data={
-        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": text})
+        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": text,
+        **AI_LABEL[ai]})
     return vid
 
 
@@ -260,12 +265,13 @@ def main():
                         print(f"{sid}: already on {platform}, skipped")
                         row["skipped"] = "already on the account"
                     else:
-                        text = caption(load_script(SCRIPTS / f"{sid}.json"), u["music"])
+                        script = load_script(SCRIPTS / f"{sid}.json")
+                        text = caption(script, u["music"])
                         if mp4 is None:
                             mp4 = download(sid, tmp)
                             if u.get("remix"):
                                 mp4 = remix(mp4, u["music"][0], voiced(sid))
-                        row["post_id"] = PLATFORMS[platform](acc, mp4, text)
+                        row["post_id"] = PLATFORMS[platform](acc, mp4, text, bool(script.get("contains_synthetic_media")))
                         print(f"{sid}: posted to {platform}")
                 except (MetaError, OSError, ValueError, RuntimeError, StopIteration, subprocess.CalledProcessError) as e:
                     failed = True

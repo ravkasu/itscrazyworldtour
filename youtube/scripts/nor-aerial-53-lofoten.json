@@ -106,7 +106,7 @@
     }
   ],
   "thumbnail_text": "A Beach Inside the Arctic",
-  "contains_synthetic_media": false,
+  "contains_synthetic_media": true,
   "sources": [
     {
       "claim": "Lofoten lies north of the Arctic Circle with a mild climate; rorbuer are fishermen's cabins",
