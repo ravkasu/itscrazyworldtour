@@ -34,8 +34,11 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "ravkasu/itscrazyworldtour")
 BACKLOG = ROOT / "youtube" / "social_backlog.json"  # older Shorts to post too, with their new music
 PER_RUN = int(os.environ.get("PER_RUN", "5"))  # videos per run, so a backlog goes out over a day or two and not all at once
 CAPTION_LIMIT = 2200  # Instagram
-HASHTAG_LIMIT = 30  # Instagram
+HASHTAG_LIMIT = 5  # Instagram, per post or reel since December 2025
 YOUTUBE_ONLY = {"#shorts", "#monetization"}
+# From the owner's list of popular hashtags (2 Jan 2027), only those that are true for a travel video.
+POPULAR = ["#viral", "#reels", "#trending", "#fyp", "#explorepage", "#foryourpage"]
+GENERAL = {"#4k", "#4ktravel", "#worldwide", "#globalreach", "#worldtour", "#travel", "#nature", *POPULAR}
 # Meta stops recommending realistic AI videos that don't carry its "AI info" label. Scripts say so with
 # "contains_synthetic_media": true. The label can only be set while posting, not added later through the API.
 AI_LABEL = {True: {"is_ai_generated": "true"}, False: {}}
@@ -78,18 +81,31 @@ def connect(token, cfg):
             "ig": ig["id"], "ig_name": ig["username"]}
 
 
-def caption(script, tracks):
+def hashtags(tags, platform, script_id):
+    """Instagram: 3 about the video and 2 popular ones that change from Short to Short. Facebook: all of them."""
+    tags = list({t.lower(): t for t in reversed(tags)}.values())[::-1]  # no tag twice
+    if platform == "facebook":
+        have = {t.lower() for t in tags}
+        return tags + [t for t in POPULAR if t not in have]
+    about = sorted(tags, key=lambda t: t.lower() in GENERAL)[:HASHTAG_LIMIT - 2]  # the place first
+    have = {t.lower() for t in about}
+    popular = [t for t in POPULAR if t not in have]
+    start = sum(map(ord, script_id)) % len(popular)
+    return about + (popular + popular)[start:start + 2]
+
+
+def caption(script, tracks, platform):
     """The YouTube description without its YouTube-only lines, plus the music credit."""
-    lines = []
+    lines, tags = [], []
     for line in described(script, script).split("\n"):  # with the photo credits, if it is made of photos
         if line.startswith("#"):
-            line = " ".join(t for t in line.split() if t.lower() not in YOUTUBE_ONLY)
-            if not line:
-                continue
+            tags += [t for t in line.split() if t.lower() not in YOUTUBE_ONLY]
+            continue
         lines.append(line.replace("Subscribe to itscrazyworldtour", "Follow itscrazyworldtour"))
-    text = music.with_credits("\n".join(lines), tracks, limit=CAPTION_LIMIT)
-    if len(re.findall(r"#\w+", text)) > HASHTAG_LIMIT:
-        raise ValueError("more than 30 hashtags")
+    body = "\n".join(lines).rstrip() + "\n\n" + " ".join(hashtags(tags, platform, script["id"]))
+    text = music.with_credits(body, tracks, limit=CAPTION_LIMIT)
+    if platform == "instagram" and len(re.findall(r"#\w+", text)) > HASHTAG_LIMIT:
+        raise ValueError(f"more than {HASHTAG_LIMIT} hashtags")
     return text
 
 
@@ -234,7 +250,9 @@ def main():
     backlog = json.loads(BACKLOG.read_text(encoding="utf-8"))
     if args.dry_run:
         for u, missing in due(load_uploads(), posts, cfg, datetime.now(timezone.utc), backlog):
-            print(f"\n{u['script_id']} -> {', '.join(missing)}\n{caption(load_script(SCRIPTS / (u['script_id'] + '.json')), u['music'])}")
+            script = load_script(SCRIPTS / f"{u['script_id']}.json")
+            for platform in missing:
+                print(f"\n{u['script_id']} -> {platform}\n{caption(script, u['music'], platform)}")
         return
     token = os.environ.get("META_ACCESS_TOKEN", "").strip()
     if not (token and cfg["facebook_page_id"] and cfg["instagram_username"]):
@@ -266,7 +284,7 @@ def main():
                         row["skipped"] = "already on the account"
                     else:
                         script = load_script(SCRIPTS / f"{sid}.json")
-                        text = caption(script, u["music"])
+                        text = caption(script, u["music"], platform)
                         if mp4 is None:
                             mp4 = download(sid, tmp)
                             if u.get("remix"):
